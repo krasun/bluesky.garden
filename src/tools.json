@@ -1304,6 +1304,51 @@
     "archived": true
   },
   {
+    "name": "ScreenshotOne",
+    "url": "https://screenshotone.com",
+    "description": "A screenshot API that turns any URL, including Bluesky posts and profiles, into an image or PDF, with ad and cookie banner blocking.",
+    "screenshotPath": "assets/screenshots/tools/screenshotone.webp",
+    "faviconPath": "assets/favicons/tools/screenshotone.png",
+    "categories": [
+      "Developer"
+    ],
+    "seoTitle": "ScreenshotOne: Screenshot API for Bluesky Posts & Profiles",
+    "faq": [
+      {
+        "question": "What is ScreenshotOne?",
+        "answer": "ScreenshotOne is a screenshot API: you send it a URL or HTML and get back an image (PNG, JPEG, WebP and more) or a PDF. It blocks ads and cookie banners, renders full-page screenshots and can crop to a single element."
+      },
+      {
+        "question": "Can ScreenshotOne screenshot a Bluesky post?",
+        "answer": "Yes. Pass the bsky.app post URL with a CSS selector to crop to the post, or pass the post's embed.bsky.app URL to get a clean card. Our guide on how to screenshot a Bluesky post has tested TypeScript examples."
+      },
+      {
+        "question": "Is ScreenshotOne free?",
+        "answer": "There is a free plan with 100 screenshots per month. Paid plans start at $17 per month for 2,000 screenshots, and only successful screenshots count."
+      },
+      {
+        "question": "Does ScreenshotOne work with AI agents?",
+        "answer": "Yes. It has an MCP server, so agents in tools like Claude can take screenshots directly, plus SDKs for popular languages and no-code integrations such as Zapier, Make and n8n."
+      },
+      {
+        "question": "Which screenshot API should I choose?",
+        "answer": "It depends on your volume, budget and features you need. screenshotapis.com compares 38 screenshot and browser APIs on pricing, features and formats."
+      },
+      {
+        "question": "Who makes ScreenshotOne?",
+        "answer": "ScreenshotOne is made by Dmytro Krasun, who also maintains Bluesky.Garden. Bluesky.Garden uses it to capture the tool screenshots in this directory."
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "Compare 38 screenshot APIs on screenshotapis.com",
+        "url": "https://screenshotapis.com/",
+        "labelJa": "screenshotapis.comで38のスクリーンショットAPIを比較"
+      }
+    ],
+    "slug": "screenshotone"
+  },
+  {
     "name": "skeeter-deleter",
     "url": "https://github.com/Gorcenski/skeeter-deleter",
     "description": "An open-source command-line tool that archives your Bluesky data, then deletes old or viral posts and removes likes.",

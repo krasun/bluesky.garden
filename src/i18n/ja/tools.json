@@ -1348,5 +1348,34 @@
         "answer": "いいえ。完全なハンドル、または投稿・プロフィールのリンクで調べるツールで、表示名・キーワード・ハッシュタグでの検索には対応していません。"
       }
     ]
+  },
+  "screenshotone": {
+    "description": "Blueskyの投稿やプロフィールを含む任意のURLを画像やPDFに変換できるスクリーンショットAPI。広告やCookieバナーのブロックにも対応。",
+    "faq": [
+      {
+        "question": "ScreenshotOneとは？",
+        "answer": "URLやHTMLを送ると、画像（PNG・JPEG・WebPなど）やPDFを返すスクリーンショットAPIです。広告やCookieバナーのブロック、フルページのスクリーンショット、特定の要素だけの切り抜きに対応しています。"
+      },
+      {
+        "question": "Blueskyの投稿をスクリーンショットできますか？",
+        "answer": "はい。bsky.appの投稿URLとCSSセレクターを渡すと投稿部分だけを切り抜けます。embed.bsky.appの埋め込みURLを渡すと、すっきりしたカード画像になります。動作確認済みのTypeScriptの例は、Blueskyの投稿をスクリーンショットする方法のガイドにあります。"
+      },
+      {
+        "question": "ScreenshotOneは無料ですか？",
+        "answer": "毎月100枚まで使える無料プランがあります。有料プランは月額17ドル（2,000枚）からで、成功したスクリーンショットだけがカウントされます。"
+      },
+      {
+        "question": "AIエージェントで使えますか？",
+        "answer": "はい。MCPサーバーがあり、ClaudeなどのAIエージェントから直接スクリーンショットを撮れます。主要言語のSDKや、Zapier・Make・n8nなどのノーコード連携もあります。"
+      },
+      {
+        "question": "どのスクリーンショットAPIを選べばいいですか？",
+        "answer": "利用量、予算、必要な機能によります。screenshotapis.comでは38のスクリーンショット・ブラウザAPIを料金、機能、形式で比較できます。"
+      },
+      {
+        "question": "ScreenshotOneは誰が作っていますか？",
+        "answer": "Bluesky.Gardenの運営者でもあるDmytro Krasunが作っています。Bluesky.Gardenでは、このディレクトリのツールのスクリーンショットの撮影に使っています。"
+      }
+    ]
   }
 }

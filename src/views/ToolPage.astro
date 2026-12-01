@@ -198,6 +198,11 @@ const jsonLd: Record<string, unknown>[] = [
             <ToolCard tool={alternative} locale={locale} />
           ))}
         </Grid>
+        {tool.relatedLinks?.map((link) => (
+          <a href={link.url} target="_blank" rel="noopener" class="underline hover:no-underline text-secondary w-fit">
+            {(locale === "ja" && link.labelJa) || link.label} →
+          </a>
+        ))}
       </section>
     )
   }

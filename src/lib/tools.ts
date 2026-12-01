@@ -1,17 +1,21 @@
 import { type Locale, t } from "~/i18n/ui";
 import jaCategories from "~/i18n/ja/categories.json";
 import jaTools from "~/i18n/ja/tools.json";
-import { toSlug, truncate } from "~/lib/seo";
+import { toolSlugFromName, truncate } from "~/lib/seo";
 import categories from "~/categories.json";
 import tools from "~/tools.json";
 
 export type Faq = { question: string; answer: string };
 
 export type Tool = (typeof tools)[number] & {
+  /** Optional URL slug; defaults to the slugified name. */
+  slug?: string;
   seoTitle?: string;
   /** Discontinued tools: hidden from listings, shown only on /categories/archived. */
   archived?: boolean;
   faq?: Faq[];
+  /** Optional extra links shown under the alternatives (e.g. comparison sites). */
+  relatedLinks?: { label: string; labelJa?: string; url: string }[];
 };
 
 export type Category = (typeof categories)[number];
@@ -42,7 +46,7 @@ export const getToolsInCategory = (category: string) =>
       ? activeTools
       : activeTools.filter(({ categories }) => categories.includes(category));
 
-export const toolSlug = (tool: Tool) => toSlug(tool.name);
+export const toolSlug = (tool: Tool) => toolSlugFromName(tool.name);
 
 /** Tool text in the given locale, falling back to English. */
 export const getToolText = (tool: Tool, locale: Locale) => {

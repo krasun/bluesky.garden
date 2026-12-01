@@ -1,14 +1,23 @@
 import slugify from "@sindresorhus/slugify";
+import tools from "~/tools.json";
 
 export const SITE_URL = "https://bluesky.garden";
 export const SITE_NAME = "Bluesky.Garden";
 
 export const toSlug = (value: string) => slugify(value, { decamelize: true });
 
-export const toolPath = (name: string) => `/tools/${toSlug(name)}`;
+/** Tool slug: the optional `slug` field in tools.json, otherwise derived from the name. */
+const slugOverrides = new Map(
+  (tools as { name: string; slug?: string }[])
+    .filter((tool) => tool.slug)
+    .map((tool) => [tool.name, tool.slug as string])
+);
+export const toolSlugFromName = (name: string) => slugOverrides.get(name) ?? toSlug(name);
+
+export const toolPath = (name: string) => `/tools/${toolSlugFromName(name)}`;
 export const categoryPath = (name: string) => `/categories/${toSlug(name)}`;
 export const guidePath = (slug: string) => `/guides/${slug}`;
-export const alternativesPath = (name: string) => `/alternatives/${toSlug(name)}`;
+export const alternativesPath = (name: string) => `/alternatives/${toolSlugFromName(name)}`;
 
 /** Absolute URL without a trailing slash (except for the site root). */
 export const absoluteUrl = (path: string) => {

@@ -22,6 +22,7 @@ To submit your tool, please open a pull request with your changes to `src/tools.
 - `categories` must match a `name` in `src/categories.json`: Analytics, Scheduling, Feeds, Moderation, Handles, Followers, Profile Fun, Developer, Discovery, Cleanup, Extensions, Starter Packs, Marketing. ("Tools" lists every tool automatically; "Archived" lists tools with `"archived": true`.)
 - `archived` (optional) marks a discontinued tool: it's hidden from listings, its page loses the outbound link, and it appears on `/categories/archived`.
 - `faq` (optional, 3–5 items) is shown on the tool page and as FAQ structured data. Keep answers factual, 1–3 sentences, plain text.
+- `slug` (optional) overrides the URL slug, which is otherwise derived from the name (e.g. `"slug": "screenshotone"`).
 - `seoTitle` (optional) overrides the page `<title>`. By default it's built from the name and description.
 - Alternatives on each tool page, and the `/alternatives/<tool>` comparison pages, are generated automatically from shared categories.
 
@@ -78,6 +79,8 @@ npm run process-tools
 ```
 
 ### Generate screenshots for tools
+
+Tool screenshots are captured with [ScreenshotOne](https://screenshotone.com) (made by the maintainer). Comparing options? See [screenshotapis.com](https://screenshotapis.com/).
 
 To generate screenshots for all tools, run the following command:
 
