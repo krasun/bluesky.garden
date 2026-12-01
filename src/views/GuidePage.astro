@@ -1,0 +1,116 @@
+---
+import { render } from "astro:content";
+
+import Breadcrumbs from "~/components/Breadcrumbs.astro";
+import ToolCard from "~/components/ToolCard.astro";
+import Grid from "~/components/ui/Grid.astro";
+import { type Locale, formatDate, localizePath, t } from "~/i18n/ui";
+import Layout from "~/layouts/Layout.astro";
+import { type Guide, hasTranslation } from "~/lib/guides";
+import {
+  type Faq,
+  SITE_NAME,
+  SITE_URL,
+  absoluteUrl,
+  breadcrumbJsonLd,
+  faqJsonLd,
+  guidePath,
+} from "~/lib/seo";
+import { allTools, toolSlug } from "~/lib/tools";
+
+type Props = { guide: Guide; locale: Locale };
+const { guide, locale } = Astro.props;
+const l = (path: string) => localizePath(path, locale);
+
+const { Content } = await render(guide);
+const { title, description, publishedAt, updatedAt, relatedTools } = guide.data;
+const translated = await hasTranslation(guide.slug, locale === "en" ? "ja" : "en");
+
+const tools = relatedTools
+  .map((slug) => allTools.find((tool) => toolSlug(tool) === slug))
+  .filter((tool) => tool !== undefined && !tool.archived);
+
+const crumbs = [
+  { name: t(locale, "breadcrumb.home"), path: l("/") },
+  { name: t(locale, "breadcrumb.guides"), path: l("/guides") },
+  { name: title, path: l(guidePath(guide.slug)) },
+];
+
+const modified = updatedAt ?? publishedAt;
+
+/** Reads "### Question?" + answer paragraphs from the guide's "## FAQ" section. */
+const parseFaq = (markdown = ""): Faq[] => {
+  const section = markdown.split(/^## FAQ\s*$/m)[1]?.split(/^## /m)[0] ?? "";
+  return section
+    .split(/^### /m)
+    .slice(1)
+    .map((block) => {
+      const [question, ...rest] = block.split("\n");
+      const answer = rest
+        .join(" ")
+        .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+        .replace(/[*_`]/g, "")
+        .replace(/\s+/g, " ")
+        .trim();
+      return { question: question.trim(), answer };
+    })
+    .filter(({ question, answer }) => question && answer);
+};
+const faq = parseFaq(guide.body);
+
+const jsonLd: Record<string, unknown>[] = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: title,
+    description,
+    inLanguage: locale,
+    datePublished: publishedAt.toISOString(),
+    dateModified: modified.toISOString(),
+    mainEntityOfPage: absoluteUrl(l(guidePath(guide.slug))),
+    author: { "@type": "Organization", name: SITE_NAME, url: `${SITE_URL}/` },
+    publisher: { "@type": "Organization", name: SITE_NAME, url: `${SITE_URL}/` },
+  },
+  breadcrumbJsonLd(crumbs),
+  ...(faq.length ? [faqJsonLd(faq)] : []),
+];
+---
+
+<Layout
+  title={`${title} — ${SITE_NAME}`}
+  description={description}
+  ogType="article"
+  translated={translated}
+  jsonLd={jsonLd}
+>
+  <Breadcrumbs crumbs={crumbs} />
+
+  <article class="flex flex-col gap-6 max-w-3xl">
+    <header class="flex flex-col gap-3">
+      <h1 class="text-4xl/[1.1em] font-bold tracking-tight text-pretty lg:text-5xl/[1.1em]">
+        {title}
+      </h1>
+      <p class="text-sm text-muted">
+        {t(locale, "guide.updated")}
+        <time datetime={modified.toISOString()}>{formatDate(modified, locale)}</time>
+      </p>
+    </header>
+
+    <div class="prose">
+      <Content />
+    </div>
+  </article>
+
+  {
+    tools.length > 0 && (
+      <section class="flex flex-col gap-6 sm:gap-4">
+        <h2 class="text-2xl font-bold lg:text-3xl">{t(locale, "guide.tools")}</h2>
+        <Grid>
+          {tools.map((tool) => (
+            <ToolCard tool={tool!} locale={locale} />
+          ))}
+        </Grid>
+      </section>
+    )
+  }
+</Layout>
