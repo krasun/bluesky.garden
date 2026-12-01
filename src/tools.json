@@ -643,4 +643,11 @@
     ],
     "faviconPath": "assets/favicons/tools/bluesky-wrapped-madebyolof.png"
   }
+,
+  {
+    "name": "BskyViewer.app",
+    "url": "https://bskyviewer.app/",
+    "description": "View public Bluesky posts and profiles without signing in, check likes on public posts, and download supported images, videos, or GIFs.",
+    "categories": ["Tools"]
+  }
 ]
