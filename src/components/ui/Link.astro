@@ -11,7 +11,8 @@ const { href, ...props } = Astro.props as Props;
 <a
   href={href}
   class:list={[
-    href === pathname || (href !== "/" && pathname.startsWith(href as string))
+    href === pathname ||
+    (href !== "/" && href !== "/ja" && pathname.startsWith(href as string))
       ? "text-foreground underline"
       : "text-muted hover:text-foreground",
   ]}

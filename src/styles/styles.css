@@ -62,3 +62,48 @@ label[for],
   @apply duration-150;
   @apply cursor-pointer;
 }
+
+/* Long-form guide content */
+.prose {
+  @apply flex flex-col gap-4 text-lg/relaxed text-secondary text-pretty;
+}
+.prose h2 {
+  @apply mt-6 text-2xl font-bold text-foreground lg:text-3xl;
+}
+.prose h3 {
+  @apply mt-2 text-xl font-semibold text-foreground;
+}
+.prose a {
+  @apply text-primary underline hover:no-underline;
+}
+.prose strong {
+  @apply font-semibold text-foreground;
+}
+.prose ul {
+  @apply flex flex-col gap-2 pl-6 list-disc;
+}
+.prose ol {
+  @apply flex flex-col gap-2 pl-6 list-decimal;
+}
+.prose code {
+  @apply px-1 py-0.5 rounded bg-card text-[0.9em] text-foreground;
+}
+.prose pre {
+  @apply p-4 overflow-x-auto rounded-lg border bg-card text-base;
+}
+.prose pre code {
+  @apply p-0 bg-transparent;
+}
+.prose blockquote {
+  @apply pl-4 border-l-4 italic;
+}
+.prose table {
+  @apply block w-full overflow-x-auto border-collapse text-base;
+}
+.prose th,
+.prose td {
+  @apply px-3 py-2 border text-left align-top;
+}
+.prose th {
+  @apply bg-card font-semibold text-foreground;
+}

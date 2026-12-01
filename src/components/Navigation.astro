@@ -1,19 +1,37 @@
 ---
 import Link from "~/components/ui/Link.astro";
+import { getLocaleFromPath, localizePath, t } from "~/i18n/ui";
+
+type Props = {
+  /** Path of the same page in the other language, when it exists. */
+  alternatePath?: string;
+};
+
+const locale = getLocaleFromPath(Astro.url.pathname);
+const otherLocale = locale === "en" ? "ja" : "en";
+const { alternatePath = localizePath("/", otherLocale) } = Astro.props;
 ---
 
 <div class="flex flex-wrap items-center justify-between gap-4 md:gap-6">
-    <a href="/" class="font-display font-medium hover:opacity-80">
+    <a href={localizePath("/", locale)} class="font-display font-medium hover:opacity-80">
         <span class="text-[1.25em] mr-1">🌱</span>
         Bluesky.Garden
     </a>
 
     <nav class="flex flex-wrap items-center gap-4 md:gap-6">
-        <Link href="/">Home</Link>
-        <Link href="/categories">Categories</Link>
+        <Link href={localizePath("/", locale)}>{t(locale, "nav.home")}</Link>
+        <Link href={localizePath("/categories", locale)}>{t(locale, "nav.categories")}</Link>
+        <Link href={localizePath("/guides", locale)}>{t(locale, "nav.guides")}</Link>
         <Link
             href="https://github.com/krasun/bluesky.garden?tab=readme-ov-file#submit-your-tool"
-            >Submit</Link
+            >{t(locale, "nav.submit")}</Link
+        >
+        <a
+            href={alternatePath}
+            hreflang={otherLocale}
+            lang={otherLocale}
+            class="text-muted hover:text-foreground"
+            >{t(locale, "lang.switch")}</a
         >
     </nav>
 </div>

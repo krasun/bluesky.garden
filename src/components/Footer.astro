@@ -1,5 +1,8 @@
 ---
 import Link from "~/components/ui/Link.astro";
+import { getLocaleFromPath, localizePath, t } from "~/i18n/ui";
+
+const locale = getLocaleFromPath(Astro.url.pathname);
 ---
 
 <footer class="mt-auto">
@@ -12,17 +15,21 @@ import Link from "~/components/ui/Link.astro";
       GitHub
     </Link>
 
+    <Link href={localizePath("/categories/archived", locale)}>{t(locale, "footer.archived")}</Link>
+
+    <Link href={localizePath("/bluesky-statistics", locale)}>{t(locale, "stats.nav")}</Link>
+
     <Link
       href="https://blueskygarden.pirsch.io/"
       target="_blank"
       rel="noopener noreferrer"
     >
-      Analytics
+      {t(locale, "footer.analytics")}
     </Link>
 
     <div>
-      Made by <Link href="https://kulpinski.dev/">Piotr Kulpinski</Link> and <Link
-        href="https://dmytrokrasun.com/">Dmytro Krasun</Link><span>.</span>
+      {t(locale, "footer.madeBy")} <Link href="https://kulpinski.dev/">Piotr Kulpinski</Link>
+      {t(locale, "footer.and")} <Link href="https://dmytrokrasun.com/">Dmytro Krasun</Link><span>.</span>
     </div>
   </nav>
 </footer>
