@@ -1,7 +1,195 @@
 [
-  { "name": "Analytics" },
-  { "name": "Scheduling" },
-  { "name": "Tools" },
-  { "name": "Extensions" },
-  { "name": "Starter Packs" }
+  {
+    "name": "Analytics",
+    "title": "Bluesky Analytics Tools: Follower, Post & Engagement Stats",
+    "heading": "Bluesky Analytics Tools",
+    "description": "Compare Bluesky analytics tools to track followers, post engagement, posting streaks and network-wide stats. Free and paid options, all in one list.",
+    "intro": [
+      "Bluesky's official app shows like, repost and reply counts on each post, but it has no analytics dashboard: no follower history, no engagement rate, no best-time-to-post report. These third-party tools fill that gap.",
+      "Most of them only need your public handle, because Bluesky profiles and posts are public through the AT Protocol API. Some track your follower growth over time, some chart engagement per post, and a few show network-wide statistics such as total users and daily activity.",
+      "When choosing one, check what history it keeps (many tools only start tracking after you first sign up), whether it needs an app password, and whether the free plan covers what you need."
+    ],
+    "relatedGuides": [
+      "how-to-check-bluesky-user-count",
+      "best-time-to-post-on-bluesky"
+    ]
+  },
+  {
+    "name": "Scheduling",
+    "title": "Bluesky Schedulers: Tools to Schedule Posts & Threads",
+    "heading": "Bluesky Scheduling Tools",
+    "description": "Compare tools to schedule Bluesky posts and threads, plan a content calendar and cross-post to X, Threads and Mastodon. Free and paid schedulers.",
+    "intro": [
+      "The official Bluesky app can't schedule posts. To queue posts, threads or images for later, you need a third-party scheduler that publishes on your behalf, usually connected with a Bluesky app password.",
+      "The tools below range from simple single-account Bluesky schedulers to social media suites that also post to X, Threads, Mastodon and LinkedIn. Some add drafts, a content calendar, AI writing help or analytics.",
+      "Use an app password (Settings → Privacy and security → App passwords) rather than your main password when you connect a scheduler, so you can revoke access at any time."
+    ],
+    "relatedGuides": [
+      "how-to-schedule-bluesky-posts",
+      "best-time-to-post-on-bluesky"
+    ]
+  },
+  {
+    "name": "Feeds",
+    "title": "Bluesky Custom Feed Tools: Build & Discover Feeds",
+    "heading": "Bluesky Custom Feed Tools",
+    "description": "No-code builders and directories for Bluesky custom feeds. Create a feed from keywords, hashtags and accounts, or find feeds worth pinning.",
+    "intro": [
+      "Custom feeds are one of Bluesky's defining features: anyone can publish an algorithm that others can pin next to their Following timeline.",
+      "The tools below let you build a feed without writing code, usually by combining keywords, hashtags, accounts and filters, or help you discover popular feeds that other people have built."
+    ],
+    "relatedGuides": [
+      "how-to-create-bluesky-custom-feed",
+      "bluesky-search-operators"
+    ]
+  },
+  {
+    "name": "Moderation",
+    "title": "Bluesky Moderation Tools: Label Checkers, Labelers & Blocking",
+    "heading": "Bluesky Moderation & Label Tools",
+    "description": "Check which moderation labels are applied to a Bluesky account, browse labelers you can subscribe to, and block or mute faster.",
+    "intro": [
+      "Bluesky uses composable moderation: besides Bluesky's own moderation team, independent labelers can attach labels to posts and accounts, and you choose which labelers to subscribe to.",
+      "These tools show which labels are on an account (including your own), list the labelers you can subscribe to, and make blocking quicker."
+    ],
+    "relatedGuides": []
+  },
+  {
+    "name": "Handles",
+    "title": "Bluesky Handle Tools: Custom Domains & Free Handles",
+    "heading": "Bluesky Custom Handle Tools",
+    "description": "Get a custom Bluesky handle, browse handles by domain, claim a bot handle or turn your handle into a link-in-bio page.",
+    "intro": [
+      "Every Bluesky handle is a domain name. Instead of name.bsky.social you can use a domain you own, or claim a free handle on a community domain.",
+      "These tools give you a custom handle without buying a domain, list accounts by domain, or build pages on top of your handle."
+    ],
+    "relatedGuides": [
+      "bluesky-custom-domain-handle"
+    ]
+  },
+  {
+    "name": "Followers",
+    "title": "Bluesky Follower Tools: Find, Manage & Clean Up Follows",
+    "heading": "Bluesky Follower Tools",
+    "description": "Find people you followed on X, manage and bulk-unfollow accounts, organize follows into lists and track who follows you on Bluesky.",
+    "intro": [
+      "Bluesky's app makes it easy to follow people but offers few tools to manage who you follow at scale.",
+      "These tools help you find accounts you already know from X, clean up inactive or unwanted follows, sort follows into lists and keep track of your followers."
+    ],
+    "relatedGuides": []
+  },
+  {
+    "name": "Profile Fun",
+    "title": "Fun Bluesky Tools: Interaction Circles, Wrapped & Profile Scores",
+    "heading": "Fun Bluesky Profile Tools",
+    "description": "Fun tools for your Bluesky profile: interaction circles of your closest friends, a Bluesky Wrapped year in review, AI profile cards and profile scores.",
+    "intro": [
+      "Share-friendly tools that turn your Bluesky activity into something visual: a circle of the people you interact with most, a year-in-review, an AI-made profile card or a score for your profile.",
+      "Most of them only need your public handle and produce an image you can post back to Bluesky."
+    ],
+    "relatedGuides": []
+  },
+  {
+    "name": "Developer",
+    "title": "Bluesky Developer Tools & APIs",
+    "heading": "Bluesky Developer Tools",
+    "description": "Developer tools for Bluesky and the AT Protocol: data APIs, real-time firehose visualizers, bot handles and tools for posting code.",
+    "intro": [
+      "Bluesky is built on the AT Protocol, an open protocol with a public API and a real-time firehose of events, so developers can build apps, bots and feeds without asking for access.",
+      "This category lists APIs, data tools and utilities for developers and technical users. For running your own server, see the guide to self-hosting a PDS."
+    ],
+    "relatedGuides": [
+      "how-to-check-bluesky-user-count",
+      "how-to-host-bluesky-pds",
+      "how-to-create-bluesky-custom-feed"
+    ]
+  },
+  {
+    "name": "Discovery",
+    "title": "Bluesky Directories & Discovery Tools",
+    "heading": "Bluesky Discovery Tools",
+    "description": "Discover what is happening on Bluesky: trending content rankings, directories of Bluesky apps and handles, and other ways to find people and posts.",
+    "intro": [
+      "Bluesky's built-in Discover feed is only one way to find content. These tools rank popular posts, list apps built on the AT Protocol and index accounts, so you can explore beyond your own timeline."
+    ],
+    "relatedGuides": [
+      "bluesky-search-operators"
+    ]
+  },
+  {
+    "name": "Cleanup",
+    "title": "Bluesky Cleanup Tools: Bulk & Auto-Delete Posts and Likes",
+    "heading": "Bluesky Cleanup Tools",
+    "description": "Tools to bulk delete Bluesky posts, likes and reposts, auto-delete old posts on a schedule and clean up who you follow.",
+    "intro": [
+      "Bluesky has no button to delete all your posts or likes at once, and no setting for posts that expire. These tools fill that gap: they list your posts, likes and reposts, let you filter them by date, keywords or engagement, and delete them in bulk or on a schedule.",
+      "Before you delete anything, export your data from Bluesky's settings, prefer tools that sign in with OAuth or an app password, and run a preview first. Deletions can't be undone."
+    ],
+    "relatedGuides": [
+      "how-to-delete-all-bluesky-posts"
+    ]
+  },
+  {
+    "name": "Extensions",
+    "title": "Bluesky Browser Extensions for Chrome",
+    "heading": "Bluesky Browser Extensions",
+    "description": "Browser extensions that add features to Bluesky on the web: one-click blocking, finding active users, image backgrounds and more.",
+    "intro": [
+      "Browser extensions add features directly to bsky.app in your browser, such as extra buttons on posts, better image sharing or ways to find active people to follow.",
+      "Extensions can read the pages you visit, so install them only from the Chrome Web Store or a source you trust, and check the permissions they ask for."
+    ],
+    "relatedGuides": []
+  },
+  {
+    "name": "Starter Packs",
+    "title": "Bluesky Starter Pack Tools: Find & Create Starter Packs",
+    "heading": "Bluesky Starter Pack Tools",
+    "description": "Tools to discover, search, create and manage Bluesky starter packs, the curated lists that help new users find people and feeds to follow.",
+    "intro": [
+      "Starter packs are curated lists of accounts and feeds that anyone can create and share on Bluesky. Following one lets new users fill their timeline in a single click.",
+      "These tools index public starter packs so you can browse them by topic, see who's in them, and create or manage your own."
+    ],
+    "relatedGuides": []
+  },
+  {
+    "name": "Marketing",
+    "title": "Bluesky Marketing Tools for Brands & Creators",
+    "heading": "Bluesky Marketing Tools",
+    "description": "Bluesky marketing tools for brands and creators: grow an audience, plan content and measure results on Bluesky.",
+    "intro": [
+      "Tools for brands, creators and marketers who want to grow on Bluesky: plan and publish content, follow up with your audience and measure what works.",
+      "For posting and measurement, also see the scheduling and analytics categories, which list many tools that marketers use on Bluesky."
+    ],
+    "relatedGuides": [
+      "best-time-to-post-on-bluesky",
+      "how-to-schedule-bluesky-posts"
+    ]
+  },
+  {
+    "name": "Tools",
+    "title": "Bluesky Tools: Directory of Apps, Analytics & Utilities",
+    "heading": "All Bluesky Tools",
+    "description": "Every active tool in the Bluesky.Garden directory: analytics, schedulers, custom feeds, label checkers, custom handles, follower tools and more.",
+    "intro": [
+      "The full, community-maintained list of tools built on top of Bluesky and the AT Protocol, from analytics and post schedulers to custom feed builders, label checkers, custom handles and follower managers.",
+      "Because Bluesky is built on an open protocol, independent developers can read public data and build on it without asking for permission. Most tools here work with just your handle; a few need an app password to act on your behalf.",
+      "Know a tool that's missing? Submit it through GitHub and it will appear in this list."
+    ],
+    "relatedGuides": [
+      "how-to-create-bluesky-custom-feed",
+      "bluesky-custom-domain-handle",
+      "how-to-schedule-bluesky-posts"
+    ]
+  },
+  {
+    "name": "Archived",
+    "title": "Archived Bluesky Tools: Discontinued Apps",
+    "heading": "Archived Bluesky Tools",
+    "description": "Bluesky tools that have shut down or whose websites no longer work. Kept for reference, with links to active alternatives.",
+    "intro": [
+      "These Bluesky tools used to be listed in the directory but appear to be discontinued: their websites no longer load, the domain has expired, or the service has shut down.",
+      "We keep their pages for reference but no longer link to their websites. Open any of them to see active alternatives. If a tool is back online, open a pull request on GitHub and we'll restore it."
+    ],
+    "relatedGuides": []
+  }
 ]

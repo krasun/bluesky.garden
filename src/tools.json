@@ -1,35 +1,5 @@
 [
   {
-    "name": "BlueSkyScore",
-    "url": "https://blueskyscore.com",
-    "description": "Get the BlueSky score of your or any other profile.",
-    "screenshotPath": "assets/screenshots/tools/blueskyscore.webp",
-    "categories": [
-      "Tools"
-    ],
-    "faviconPath": "assets/favicons/tools/blueskyscore.png"
-  },
-  {
-    "name": "BlueSkyFeedGenerator",
-    "url": "https://blueskyfeedgenerator.com",
-    "description": "Custom feed generator for bluesky.",
-    "screenshotPath": "assets/screenshots/tools/blueskyfeedgenerator.webp",
-    "categories": [
-      "Tools"
-    ],
-    "faviconPath": "assets/favicons/tools/blueskyscore.png"
-  },
-  {
-    "name": "Lonpost",
-    "url": "https://longpost.in",
-    "description": "Share beautiful code snippets on bluesky",
-    "screenshotPath": "assets/screenshots/tools/longpost.webp",
-    "categories": [
-      "Tools"
-    ],
-    "faviconPath": "assets/favicons/tools/longpost.png"
-  },
-  {
     "name": "Airview",
     "url": "https://airview.so",
     "description": "A Bluesky publishing and analytics tool.",
@@ -38,7 +8,18 @@
       "Analytics",
       "Scheduling"
     ],
-    "faviconPath": "assets/favicons/tools/airview.png"
+    "faviconPath": "assets/favicons/tools/airview.png",
+    "faq": [
+      {
+        "question": "What is Airview?",
+        "answer": "Airview is a Bluesky publishing and analytics tool for scheduling posts and reviewing account performance."
+      },
+      {
+        "question": "Is Airview still available?",
+        "answer": "When last checked, the Airview website domain was not resolving, so the service may no longer be available."
+      }
+    ],
+    "archived": true
   },
   {
     "name": "Bcounter",
@@ -47,7 +28,26 @@
     "screenshotPath": "assets/screenshots/tools/bcounter.webp",
     "categories": [
       "Analytics"
-    ]
+    ],
+    "faq": [
+      {
+        "question": "What is Bcounter?",
+        "answer": "Bcounter is a near real-time counter of total Bluesky users. It also shows estimated growth since the last update and the growth rate in users per second."
+      },
+      {
+        "question": "Where does Bcounter get its data?",
+        "answer": "Bcounter uses Jaz's Bluesky stats (bsky.jazco.dev) as its data source and refreshes roughly once a minute."
+      },
+      {
+        "question": "Who made Bcounter?",
+        "answer": "Bcounter was created by the Bluesky user natalie.sh and was inspired by an earlier user counter by Theo."
+      },
+      {
+        "question": "Are Bcounter's numbers accurate?",
+        "answer": "The site currently displays a notice that an upstream issue may make the displayed numbers inaccurate, so treat the count as an estimate."
+      }
+    ],
+    "seoTitle": "Bcounter: Live Bluesky User Counter"
   },
   {
     "name": "BluePeers",
@@ -55,9 +55,21 @@
     "description": "A Chrome extension to find and engage with active Bluesky users.",
     "screenshotPath": "assets/screenshots/tools/blue-peers.webp",
     "categories": [
-      "Extensions"
+      "Extensions",
+      "Followers"
     ],
-    "faviconPath": "assets/favicons/tools/blue-peers.png"
+    "faviconPath": "assets/favicons/tools/blue-peers.png",
+    "faq": [
+      {
+        "question": "What is BluePeers?",
+        "answer": "BluePeers is a Chrome extension designed to help you find and engage with active Bluesky users."
+      },
+      {
+        "question": "Is BluePeers still available?",
+        "answer": "When last checked, the BluePeers website domain was not resolving, so the extension may no longer be maintained or available."
+      }
+    ],
+    "archived": true
   },
   {
     "name": "Bluesky Analytics",
@@ -67,7 +79,18 @@
     "categories": [
       "Analytics"
     ],
-    "faviconPath": "assets/favicons/tools/bluesky-analytics.png"
+    "faviconPath": "assets/favicons/tools/bluesky-analytics.png",
+    "faq": [
+      {
+        "question": "What is Bluesky Analytics?",
+        "answer": "Bluesky Analytics is a simple follower tracker that shows how the follower count of your Bluesky profile changes over time."
+      },
+      {
+        "question": "Is Bluesky Analytics currently available?",
+        "answer": "When last checked, the Bluesky Analytics website was returning a server error, so the service may be temporarily unavailable."
+      }
+    ],
+    "archived": true
   },
   {
     "name": "Bluesky Banner",
@@ -77,7 +100,18 @@
     "categories": [
       "Analytics"
     ],
-    "faviconPath": "assets/favicons/tools/bluesky-banner.png"
+    "faviconPath": "assets/favicons/tools/bluesky-banner.png",
+    "faq": [
+      {
+        "question": "What is Bluesky Banner?",
+        "answer": "Bluesky Banner is a tool that displays your follower growth stats directly in your Bluesky profile banner."
+      },
+      {
+        "question": "Is Bluesky Banner still available?",
+        "answer": "When last checked, the Bluesky Banner website domain was not resolving, so the service may no longer be available."
+      }
+    ],
+    "archived": true
   },
   {
     "name": "Bluesky by the second",
@@ -85,18 +119,50 @@
     "description": "A real-time data visualizer for Bluesky.",
     "screenshotPath": "assets/screenshots/tools/bluesky-by-the-second.webp",
     "categories": [
-      "Tools"
+      "Developer"
     ],
-    "faviconPath": "assets/favicons/tools/bluesky-by-the-second.png"
+    "faviconPath": "assets/favicons/tools/bluesky-by-the-second.png",
+    "faq": [
+      {
+        "question": "What is Bluesky by the second?",
+        "answer": "Bluesky by the second is a real-time dashboard that visualizes activity on the Bluesky network as it happens, including posts, likes, follows, image uploads, profile updates and hashtag usage."
+      },
+      {
+        "question": "Where does Bluesky by the second get its data?",
+        "answer": "It connects to Bluesky's public Jetstream feed of network events, so it shows live activity without needing any account data from you."
+      },
+      {
+        "question": "Do I need to log in to use Bluesky by the second?",
+        "answer": "No login is required; the dashboard runs in the browser and starts showing live Bluesky metrics when you open the page. The site notes that ad blockers can interfere with loading some data."
+      }
+    ]
   },
   {
     "name": "Bluesky Copilot",
-    "url": "https://blueskycopilot.yourgenlab.com",
-    "description": "A tool that generates posts based on your posting history.",
+    "url": "https://bskycopilot.com",
+    "description": "AI post generation based on your posting history, plus analytics and scheduling for Bluesky.",
     "screenshotPath": "assets/screenshots/tools/bluesky-copilot.webp",
     "faviconPath": "assets/favicons/tools/bluesky-copilot.png",
     "categories": [
       "Scheduling"
+    ],
+    "faq": [
+      {
+        "question": "What is Bluesky Copilot?",
+        "answer": "Bluesky Copilot is an AI tool that suggests new Bluesky posts based on your posting history and writing style. It also analyzes your profile's topics, tone, sentiment and best-performing posts."
+      },
+      {
+        "question": "Do I need to register to use Bluesky Copilot?",
+        "answer": "No registration is needed for a basic profile analysis covering the past week. Logging in unlocks generating more suggestions and scheduling posts."
+      },
+      {
+        "question": "Can Bluesky Copilot schedule posts?",
+        "answer": "Yes, logged-in users can schedule Bluesky posts, including images and replies, for a chosen time."
+      },
+      {
+        "question": "Does Bluesky Copilot work with AI agents?",
+        "answer": "Yes, it offers an integration for Claude Code, Claude Desktop and other MCP clients, using one API key per Bluesky account."
+      }
     ]
   },
   {
@@ -107,7 +173,25 @@
     "categories": [
       "Analytics"
     ],
-    "faviconPath": "assets/favicons/tools/bluesky-counter.png"
+    "faviconPath": "assets/favicons/tools/bluesky-counter.png",
+    "faq": [
+      {
+        "question": "What is Bluesky Counter?",
+        "answer": "Bluesky Counter is a free analytics tool that tracks your Bluesky follower growth over time, including daily new followers and total growth."
+      },
+      {
+        "question": "Is Bluesky Counter free?",
+        "answer": "Yes, the follower tracker is presented as free Bluesky analytics. The only paid option listed is a separate promotional spot on the site's featured profiles list."
+      },
+      {
+        "question": "How do I start using Bluesky Counter?",
+        "answer": "You connect your Bluesky account by entering your handle, after which the tool begins tracking your followers."
+      },
+      {
+        "question": "What features does Bluesky Counter offer?",
+        "answer": "It shows follower growth charts over ranges from 7 days to all time, grouped daily, weekly or monthly. You can download charts as PNG, post a chart to Bluesky in one click, and use an iOS widget via Scriptable."
+      }
+    ]
   },
   {
     "name": "Bluesky Feed Creator",
@@ -115,9 +199,28 @@
     "description": "A no-code tool to design and customize Bluesky feeds.",
     "screenshotPath": "assets/screenshots/tools/bluesky-feed-creator.webp",
     "categories": [
-      "Tools"
+      "Feeds"
     ],
-    "faviconPath": "assets/favicons/tools/bluesky-feed-creator.png"
+    "faviconPath": "assets/favicons/tools/bluesky-feed-creator.png",
+    "faq": [
+      {
+        "question": "What is Bluesky Feed Creator?",
+        "answer": "Bluesky Feed Creator is a no-code service for building custom Bluesky feeds from hashtags, emoji or word searches, with wildcard matching instead of regular expressions."
+      },
+      {
+        "question": "How do I sign up for Bluesky Feed Creator?",
+        "answer": "You sign up with your Bluesky account. Matching posts are then captured from Bluesky in real time and added to your feeds."
+      },
+      {
+        "question": "How is Bluesky Feed Creator funded?",
+        "answer": "The service describes itself as user-funded with no ads, and feed viewers can donate toward a feed owner's subscription cost. Plan details are listed on its pricing page."
+      },
+      {
+        "question": "What filtering options does Bluesky Feed Creator have?",
+        "answer": "Feeds can use auto-moderation rules, pinned posts, image-only or media filters, restrictions to approved users, lists or starter packs, and optional human review of matching posts."
+      }
+    ],
+    "seoTitle": "Bluesky Feed Creator: No-Code Custom Feed Builder"
   },
   {
     "name": "Bluesky Handle Directory",
@@ -125,8 +228,28 @@
     "description": "A directory of Bluesky handles sorted by TLD.",
     "screenshotPath": "assets/screenshots/tools/bluesky-handle-directory.webp",
     "categories": [
-      "Tools"
-    ]
+      "Handles",
+      "Discovery"
+    ],
+    "faq": [
+      {
+        "question": "What is the Bluesky Handle Directory?",
+        "answer": "The Bluesky Handle Directory lists Bluesky accounts that use custom domain handles, grouped by top-level domain such as .com, .social or .eu, with a handle count for each."
+      },
+      {
+        "question": "Who runs the Bluesky Handle Directory?",
+        "answer": "It is run by Jakub Suder (mackuba.eu) as a third-party project that is not affiliated with Bluesky PBC."
+      },
+      {
+        "question": "Where does the directory get its data?",
+        "answer": "It uses public data from AT Protocol relay servers such as bsky.network and from the PLC directory at plc.directory."
+      },
+      {
+        "question": "How do I remove my handle from the directory?",
+        "answer": "Contact the operator on Bluesky at mackuba.eu from the account in question. Removed accounts are added to a blocklist so no new data is recorded for them."
+      }
+    ],
+    "seoTitle": "Bluesky Handle Directory: Custom Domain Handles by TLD"
   },
   {
     "name": "BlueSky Image BG Framer",
@@ -136,7 +259,25 @@
     "categories": [
       "Extensions"
     ],
-    "faviconPath": "assets/favicons/tools/blue-sky-image-bg-framer.png"
+    "faviconPath": "assets/favicons/tools/blue-sky-image-bg-framer.png",
+    "faq": [
+      {
+        "question": "What is BlueSky Image BG Framer?",
+        "answer": "BlueSky Image BG Framer is a Chrome extension that lets you add gradient backgrounds to images while composing a post on Bluesky, without leaving the site."
+      },
+      {
+        "question": "How does BlueSky Image BG Framer work?",
+        "answer": "After installing it, you click a new image icon in the Bluesky interface, load an image and apply a gradient background to it."
+      },
+      {
+        "question": "Which browsers does BlueSky Image BG Framer support?",
+        "answer": "It is distributed through the Chrome Web Store for Google Chrome."
+      },
+      {
+        "question": "Does BlueSky Image BG Framer collect my data?",
+        "answer": "According to its Chrome Web Store listing, the developer states that the extension does not collect or use user data."
+      }
+    ]
   },
   {
     "name": "Bluesky Keywords",
@@ -146,17 +287,46 @@
     "categories": [
       "Scheduling"
     ],
-    "faviconPath": "assets/favicons/tools/bluesky-keywords.png"
+    "faviconPath": "assets/favicons/tools/bluesky-keywords.png",
+    "faq": [
+      {
+        "question": "What is Bluesky Keywords?",
+        "answer": "Bluesky Keywords is a tool for tracking keywords and spotting trends in conversations on Bluesky."
+      },
+      {
+        "question": "Is Bluesky Keywords still available?",
+        "answer": "When last checked, the Bluesky Keywords website domain was not resolving, so the service may no longer be available."
+      }
+    ],
+    "archived": true
   },
   {
     "name": "Bluesky Labelers",
     "url": "https://www.bluesky-labelers.io",
-    "description": "A searchable index of Bluesky labelers.",
+    "description": "A directory of Bluesky labelers, the moderation services that label posts and accounts, with sample labels for each.",
     "screenshotPath": "assets/screenshots/tools/bluesky-labelers.webp",
     "categories": [
-      "Tools"
+      "Moderation"
     ],
-    "faviconPath": "assets/favicons/tools/bluesky-labelers.png"
+    "faviconPath": "assets/favicons/tools/bluesky-labelers.png",
+    "faq": [
+      {
+        "question": "What is Bluesky Labelers?",
+        "answer": "Bluesky Labelers is a directory of labelers, the moderation services that categorize content and users on Bluesky. Each entry shows the labeler's name, handle, description and a sample of the labels it applies."
+      },
+      {
+        "question": "What are Bluesky labelers?",
+        "answer": "Labels are a way to categorize content and users on Bluesky, and labelers are the independent services that apply them. You can subscribe to a labeler in Bluesky to see or filter its labels."
+      },
+      {
+        "question": "How do I subscribe to a labeler listed on Bluesky Labelers?",
+        "answer": "Subscription is done from the labeler's profile in Bluesky, and some labelers add their own steps, such as liking the labeler to receive a label."
+      },
+      {
+        "question": "Can I create my own labeler?",
+        "answer": "Yes, the site links to a labeler starter kit on GitHub for people who want to build their own Bluesky labeler."
+      }
+    ]
   },
   {
     "name": "Bluesky Meter",
@@ -166,7 +336,30 @@
     "categories": [
       "Analytics"
     ],
-    "faviconPath": "assets/favicons/tools/bluesky-meter.png"
+    "faviconPath": "assets/favicons/tools/bluesky-meter.png",
+    "faq": [
+      {
+        "question": "What is Bluesky Meter?",
+        "answer": "Bluesky Meter is a web-based analytics tool that shows real-time statistics for any Bluesky account. You enter a handle to see that account's metrics, including a daily activity view."
+      },
+      {
+        "question": "Is Bluesky Meter free?",
+        "answer": "Yes. The site states that all of Bluesky Meter's features are free to use."
+      },
+      {
+        "question": "Do I need to sign up or log in to use Bluesky Meter?",
+        "answer": "No. The site says no registration is required; you only need to enter a Bluesky handle."
+      },
+      {
+        "question": "Can I look up accounts other than my own on Bluesky Meter?",
+        "answer": "Yes. Bluesky Meter lets you view metrics for any Bluesky user, not just your own account."
+      },
+      {
+        "question": "What is the posting streak feature in Bluesky Meter?",
+        "answer": "The posting streak tracks how many consecutive days an account has posted on Bluesky, and a heatmap shows posting consistency over time. The streak can be downloaded as an image to share."
+      }
+    ],
+    "seoTitle": "Bluesky Meter: Profile Analytics & Posting Streaks"
   },
   {
     "name": "Bluesky Packs",
@@ -176,17 +369,46 @@
     "categories": [
       "Starter Packs"
     ],
-    "faviconPath": "assets/favicons/tools/bluesky-packs.png"
+    "faviconPath": "assets/favicons/tools/bluesky-packs.png",
+    "faq": [
+      {
+        "question": "What is Bluesky Packs?",
+        "answer": "Bluesky Packs was listed as a tool for creating and managing Bluesky starter packs."
+      },
+      {
+        "question": "Is Bluesky Packs still available?",
+        "answer": "As of November 2026, the blueskypacks.com domain redirects to a parked page and the tool does not appear to be online."
+      }
+    ],
+    "archived": true
   },
   {
     "name": "Bluesky Roast",
     "url": "https://blueskyroast.com",
-    "description": "A tool to analyze your Bluesky digital persona.",
+    "description": "AI turns your public Bluesky posts into a collectible card with stats, special moves and a few jokes at your expense.",
     "screenshotPath": "assets/screenshots/tools/bluesky-roast.webp",
     "categories": [
-      "Tools"
+      "Profile Fun"
     ],
-    "faviconPath": "assets/favicons/tools/bluesky-roast.png"
+    "faviconPath": "assets/favicons/tools/bluesky-roast.png",
+    "faq": [
+      {
+        "question": "What is Bluesky Roast?",
+        "answer": "Bluesky Roast is a web app that uses AI to analyze your public Bluesky posts and turn them into a collectible card with a class, rarity, stats, special moves and a few jokes at your expense."
+      },
+      {
+        "question": "Do I need to log in to use Bluesky Roast?",
+        "answer": "Yes. You sign in with your Bluesky account, and the site says only you can make your own card."
+      },
+      {
+        "question": "What is the Sky in Bluesky Roast?",
+        "answer": "Each generated card becomes an island on a shared map called the Sky, where you can see which other Bluesky users post in a similar way."
+      },
+      {
+        "question": "Does Bluesky Roast have any paid options?",
+        "answer": "The site offers a paid Featured Spot promotion for $4.99 per week. It does not state a price for creating a card."
+      }
+    ]
   },
   {
     "name": "Bluesky Scheduler",
@@ -196,7 +418,18 @@
     "categories": [
       "Scheduling"
     ],
-    "faviconPath": "assets/favicons/tools/bluesky-scheduler.png"
+    "faviconPath": "assets/favicons/tools/bluesky-scheduler.png",
+    "faq": [
+      {
+        "question": "What is Bluesky Scheduler?",
+        "answer": "Bluesky Scheduler was listed as a tool for drafting and scheduling Bluesky posts."
+      },
+      {
+        "question": "Is Bluesky Scheduler still available?",
+        "answer": "As of November 2026, the blueskyscheduler.com domain redirects to a parked page and the tool does not appear to be online."
+      }
+    ],
+    "archived": true
   },
   {
     "name": "Bluesky Social Profile Statistics",
@@ -206,7 +439,21 @@
     "categories": [
       "Analytics"
     ],
-    "faviconPath": "assets/favicons/tools/bluesky-social-profile-statistics.png"
+    "faviconPath": "assets/favicons/tools/bluesky-social-profile-statistics.png",
+    "faq": [
+      {
+        "question": "What is Bluesky Social Profile Statistics?",
+        "answer": "Bluesky Social Profile Statistics (bstat.app) is a website that tracks statistics for Bluesky profiles, including followers, follows, posts, likes and blocks, along with daily changes such as new followers."
+      },
+      {
+        "question": "How often is the data on bstat.app updated?",
+        "answer": "The site says its statistics refresh once a day at 02:00 GMT."
+      },
+      {
+        "question": "Can I add my own Bluesky profile to bstat.app?",
+        "answer": "The site shows a tracked list of profiles that you can sort and search, and you need to sign in to add more profiles."
+      }
+    ]
   },
   {
     "name": "Bluesky Stats",
@@ -216,7 +463,104 @@
     "categories": [
       "Analytics"
     ],
-    "faviconPath": "assets/favicons/tools/bluesky-stats.png"
+    "faviconPath": "assets/favicons/tools/bluesky-stats.png",
+    "faq": [
+      {
+        "question": "What is Bluesky Stats?",
+        "answer": "Bluesky Stats is a page on the VQV site that shows network-wide Bluesky counters, including the number of users, total posts, total follows, total likes and growth rate."
+      },
+      {
+        "question": "Where does Bluesky Stats get its data?",
+        "answer": "The page says its data comes from the bsky stats project by @jaz.bsky.social and is presented by VQV Stats."
+      },
+      {
+        "question": "What else does VQV offer besides Bluesky Stats?",
+        "answer": "The VQV site also links to a Bluesky ranking page, a top blocks list and other Bluesky tools."
+      }
+    ]
+  },
+  {
+    "name": "Bluesky Utils",
+    "url": "https://bskyutils.com",
+    "description": "Supercharge Your BlueSky Experience",
+    "screenshotPath": "assets/screenshots/tools/bsky-utils.webp",
+    "categories": [
+      "Analytics"
+    ],
+    "faviconPath": "assets/favicons/tools/bsky-utils.png",
+    "faq": [
+      {
+        "question": "What is Bluesky Utils?",
+        "answer": "Bluesky Utils was listed as an analytics toolkit for Bluesky users."
+      },
+      {
+        "question": "Is Bluesky Utils still available?",
+        "answer": "The website was not reachable at the time of review, so the tool may no longer be available."
+      }
+    ],
+    "archived": true
+  },
+  {
+    "name": "Bluesky Wrapped MadebyOlof",
+    "url": "https://blueskywrapped.madebyolof.com/",
+    "description": "Like Spotify Wrapped, but for Bluesky. A community-made way to rediscover your top posts, spot your posting habits, and look back at the people who made your year on Bluesky. Share your highlights with a link or downloadable image. No login needed.",
+    "screenshotPath": "assets/screenshots/tools/bluesky-wrapped-madebyolof.webp",
+    "categories": [
+      "Analytics",
+      "Profile Fun"
+    ],
+    "faviconPath": "assets/favicons/tools/bluesky-wrapped-madebyolof.png",
+    "faq": [
+      {
+        "question": "What is Bluesky Wrapped MadebyOlof?",
+        "answer": "It is a year-in-review tool for Bluesky, similar to Spotify Wrapped. It shows your top posts, posting habits, engagement charts and the people you interacted with most."
+      },
+      {
+        "question": "Do I need to log in to use Bluesky Wrapped?",
+        "answer": "No. You only enter your Bluesky handle, no password is needed, and it works from publicly available Bluesky data."
+      },
+      {
+        "question": "How can I share my Bluesky Wrapped?",
+        "answer": "You can share a public link to your results or download a summary image."
+      },
+      {
+        "question": "Which years does Bluesky Wrapped cover?",
+        "answer": "You can choose 2025 or 2026, and the current year covers your activity so far."
+      }
+    ]
+  },
+  {
+    "name": "Bluesky.bot",
+    "url": "https://bluesky.bot",
+    "description": "Claim a free handle for a Bluesky bot and find bots in a searchable directory.",
+    "screenshotPath": "assets/screenshots/tools/bluesky-bot.webp",
+    "categories": [
+      "Handles",
+      "Developer"
+    ],
+    "faviconPath": "assets/favicons/tools/bluesky-bot.png",
+    "faq": [
+      {
+        "question": "What is Bluesky.bot?",
+        "answer": "Bluesky.bot gives Bluesky bot accounts free handles in the form name.bluesky.bot, which replace the default bsky.social name and mark the account as a bot. It also runs an opt-in, searchable directory of bots."
+      },
+      {
+        "question": "Is Bluesky.bot free?",
+        "answer": "Yes. Handles are free, the service is funded by donations, and it says it does not use your data for ads."
+      },
+      {
+        "question": "Do I need to set up DNS to use a bluesky.bot handle?",
+        "answer": "No. Claiming a handle takes one click and the handle is served and verified for you, without editing DNS records."
+      },
+      {
+        "question": "Does Bluesky.bot need my Bluesky password?",
+        "answer": "No. Claiming a handle requires signing in with your Bluesky account through OAuth, and the site never receives your password. Browsing the directory does not require signing in."
+      },
+      {
+        "question": "Can one account manage several bots?",
+        "answer": "Yes. One creator account can manage several bots, each with its own handle, and you can release a handle at any time."
+      }
+    ]
   },
   {
     "name": "BlueskyAudit",
@@ -224,9 +568,69 @@
     "description": "An analytics tool to track and share Bluesky statistics.",
     "screenshotPath": "assets/screenshots/tools/blueskyaudit.webp",
     "categories": [
-      "Tools"
+      "Profile Fun"
     ],
-    "faviconPath": "assets/favicons/tools/bluesky-audit.png"
+    "faviconPath": "assets/favicons/tools/bluesky-audit.png",
+    "faq": [
+      {
+        "question": "What is BlueskyAudit?",
+        "answer": "BlueskyAudit is a web tool that gives your Bluesky profile a score, called a BlueskyScore, and offers personalized recommendations."
+      },
+      {
+        "question": "Is BlueskyAudit free?",
+        "answer": "Yes. The site describes BlueskyAudit as a free tool."
+      },
+      {
+        "question": "Is BlueskyAudit an official Bluesky product?",
+        "answer": "No. The site credits the community as its makers and does not present itself as an official Bluesky service."
+      },
+      {
+        "question": "What do I get from BlueskyAudit?",
+        "answer": "You get a BlueskyScore for your profile together with personalized recommendations for improving it."
+      }
+    ]
+  },
+  {
+    "name": "BlueSkyFeedGenerator",
+    "url": "https://blueskyfeedgenerator.com",
+    "description": "Custom feed generator for bluesky.",
+    "screenshotPath": "assets/screenshots/tools/blueskyfeedgenerator.webp",
+    "categories": [
+      "Feeds"
+    ],
+    "faviconPath": "assets/favicons/tools/blueskyscore.png",
+    "faq": [
+      {
+        "question": "What is BlueSkyFeedGenerator?",
+        "answer": "BlueSkyFeedGenerator is a third-party tool for creating custom feeds for Bluesky."
+      },
+      {
+        "question": "Is BlueSkyFeedGenerator currently available?",
+        "answer": "When last checked, the BlueSkyFeedGenerator website was not responding, so the service may be temporarily or permanently unavailable."
+      }
+    ],
+    "archived": true
+  },
+  {
+    "name": "BlueSkyScore",
+    "url": "https://blueskyscore.com",
+    "description": "Get the BlueSky score of your or any other profile.",
+    "screenshotPath": "assets/screenshots/tools/blueskyscore.webp",
+    "categories": [
+      "Profile Fun"
+    ],
+    "faviconPath": "assets/favicons/tools/blueskyscore.png",
+    "faq": [
+      {
+        "question": "What is BlueSkyScore?",
+        "answer": "BlueSkyScore is a third-party web tool for checking a score for your own Bluesky profile or any other Bluesky profile."
+      },
+      {
+        "question": "Is BlueSkyScore currently available?",
+        "answer": "When last checked, the BlueSkyScore website was not responding, so the tool may be temporarily or permanently unavailable."
+      }
+    ],
+    "archived": true
   },
   {
     "name": "Bluestream",
@@ -234,9 +638,20 @@
     "description": "An RSS feed generator for Bluesky.",
     "screenshotPath": "assets/screenshots/tools/bluestream.webp",
     "categories": [
-      "Tools"
+      "Developer"
     ],
-    "faviconPath": "assets/favicons/tools/bluestream.png"
+    "faviconPath": "assets/favicons/tools/bluestream.png",
+    "faq": [
+      {
+        "question": "What is Bluestream?",
+        "answer": "Bluestream was listed as a tool that generates RSS feeds from Bluesky accounts."
+      },
+      {
+        "question": "Is Bluestream still available?",
+        "answer": "As of November 2026, the bluestream.deno.dev address no longer resolves, so the tool does not appear to be online."
+      }
+    ],
+    "archived": true
   },
   {
     "name": "Blueview",
@@ -246,7 +661,29 @@
     "categories": [
       "Analytics"
     ],
-    "faviconPath": "assets/favicons/tools/blueview.png"
+    "faviconPath": "assets/favicons/tools/blueview.png",
+    "faq": [
+      {
+        "question": "What is Blueview?",
+        "answer": "Blueview is a web-based analytics tool for exploring and analyzing your presence on Bluesky."
+      },
+      {
+        "question": "Is Blueview an official Bluesky app?",
+        "answer": "No. Blueview is an independent third-party tool built on top of Bluesky."
+      },
+      {
+        "question": "Can I use Blueview without signing in?",
+        "answer": "Yes. You can enter any Bluesky handle and continue with public data, or sign in with your Bluesky account."
+      },
+      {
+        "question": "What does Blueview track?",
+        "answer": "According to its homepage, Blueview tracks engagement, follower growth and audience insights for a Bluesky profile."
+      },
+      {
+        "question": "Who made Blueview?",
+        "answer": "Blueview is made by the Bluesky user @srsholmes.com."
+      }
+    ]
   },
   {
     "name": "Blusky Apps",
@@ -254,8 +691,115 @@
     "description": "Post your App Changelogs automatically to Bluesky.",
     "screenshotPath": "assets/screenshots/tools/blusky-apps.webp",
     "categories": [
-      "Tools"
+      "Developer"
+    ],
+    "faq": [
+      {
+        "question": "What is Blusky Apps?",
+        "answer": "Blusky Apps was listed as a service that automatically posts app changelogs to Bluesky."
+      },
+      {
+        "question": "Is Blusky Apps still available?",
+        "answer": "As of November 2026, bluskyapps.com shows a site not available error, so the service does not appear to be online."
+      }
+    ],
+    "archived": true
+  },
+  {
+    "name": "BskyDelete",
+    "url": "https://bskydelete.com",
+    "description": "Bulk delete Bluesky posts, likes and reposts and mass unfollow accounts, with filters and export before deletion.",
+    "screenshotPath": "assets/screenshots/tools/bsky-delete.webp",
+    "categories": [
+      "Cleanup",
+      "Followers"
+    ],
+    "faq": [
+      {
+        "question": "What is BskyDelete?",
+        "answer": "BskyDelete is a web app for reviewing, filtering, exporting and bulk deleting your Bluesky posts, likes and reposts. It can also bulk unfollow accounts."
+      },
+      {
+        "question": "Is BskyDelete free?",
+        "answer": "There is a free plan with up to 30 deletion or unfollow actions per day. Paid plans cost $12 per month or $60 per year and remove the daily quota; Bluesky's own API rate limits still apply."
+      },
+      {
+        "question": "How does BskyDelete connect to my Bluesky account?",
+        "answer": "Through the official AT Protocol OAuth flow, so it doesn't ask for your Bluesky password."
+      },
+      {
+        "question": "What filters does BskyDelete offer?",
+        "answer": "You can filter by date range, like count, repost count, keywords in the post and content type, then preview or export the results before deleting."
+      }
+    ],
+    "faviconPath": "assets/favicons/tools/bsky-delete.png",
+    "seoTitle": "BskyDelete: Bulk Delete Bluesky Posts & Mass Unfollow"
+  },
+  {
+    "name": "BskyViewer.app",
+    "url": "https://bskyviewer.app/",
+    "description": "View public Bluesky posts and profiles without signing in, check likes on public posts, and download supported images, videos, or GIFs.",
+    "screenshotPath": "assets/screenshots/tools/bskyviewer-app.webp",
+    "categories": [
+      "Discovery"
+    ],
+    "faviconPath": "assets/favicons/tools/bskyviewer-app.png",
+    "seoTitle": "BskyViewer.app: View Bluesky Posts & Profiles Without an Account",
+    "faq": [
+      {
+        "question": "What is BskyViewer.app?",
+        "answer": "BskyViewer.app is a free web viewer for public Bluesky posts and profiles. You paste a post link or enter a handle and read the post, its media and direct replies, or a profile's bio, counts and recent posts."
+      },
+      {
+        "question": "Do I need a Bluesky account to use BskyViewer.app?",
+        "answer": "No. It reads public data through Bluesky's public API and never asks for your password or an app password."
+      },
+      {
+        "question": "Can BskyViewer.app download Bluesky videos and images?",
+        "answer": "Yes. It has separate tools to save a post's native video as MP4, download animated posts as GIFs and save attached images."
+      },
+      {
+        "question": "Can I see who liked a Bluesky post?",
+        "answer": "Yes. Its Likes Viewer shows the total likes and the public accounts that liked a post."
+      },
+      {
+        "question": "Can I search Bluesky by keyword with it?",
+        "answer": "No. It looks up a complete handle or a post or profile link; it doesn't search by display name, keyword or hashtag."
+      }
     ]
+  },
+  {
+    "name": "Deletem",
+    "url": "https://www.deletem.app",
+    "description": "Bulk delete Bluesky posts, likes and reposts with date and keyword filters, a dry run and an export first. Free for manual deletion.",
+    "screenshotPath": "assets/screenshots/tools/deletem.webp",
+    "categories": [
+      "Cleanup"
+    ],
+    "faq": [
+      {
+        "question": "What is Deletem?",
+        "answer": "Deletem is a web tool for bulk deleting your Bluesky posts, likes and reposts. You set filters, preview what matches, and then delete the selection in one go."
+      },
+      {
+        "question": "Is Deletem free?",
+        "answer": "Yes. The site describes manual deletion as free and accepts optional tips."
+      },
+      {
+        "question": "Do I need to give Deletem my password?",
+        "answer": "No. You sign in with OAuth through Bluesky or your own PDS, so your password never reaches the site. Deletem says it doesn't store your posts or likes."
+      },
+      {
+        "question": "Can I preview or back up before deleting?",
+        "answer": "Yes. A dry run shows what would be removed without deleting anything, and you can export the matching items as CSV or JSON first."
+      },
+      {
+        "question": "Does Deletem work with self-hosted PDS accounts?",
+        "answer": "Yes. It supports bsky.social handles, custom domain handles and accounts on a self-hosted PDS."
+      }
+    ],
+    "faviconPath": "assets/favicons/tools/deletem.png",
+    "seoTitle": "Deletem: Bulk Delete Bluesky Posts, Likes & Reposts"
   },
   {
     "name": "Dopplersky",
@@ -265,7 +809,22 @@
     "categories": [
       "Analytics"
     ],
-    "faviconPath": "assets/favicons/tools/dopplersky.png"
+    "faviconPath": "assets/favicons/tools/dopplersky.png",
+    "faq": [
+      {
+        "question": "What is Dopplersky?",
+        "answer": "Dopplersky was a profile tracking and insights tool for Bluesky accounts."
+      },
+      {
+        "question": "Is Dopplersky still available?",
+        "answer": "No. The Dopplersky site now shows a notice from its developer saying the service has ended and is shutting down."
+      },
+      {
+        "question": "Is Dopplersky open source?",
+        "answer": "Yes. The developer has released the Dopplersky data collector and API as open source under the MIT license."
+      }
+    ],
+    "archived": true
   },
   {
     "name": "goodfeeds",
@@ -273,7 +832,25 @@
     "description": "A directory and builder for custom Bluesky feeds.",
     "screenshotPath": "assets/screenshots/tools/goodfeeds.webp",
     "categories": [
-      "Tools"
+      "Feeds"
+    ],
+    "faq": [
+      {
+        "question": "What is goodfeeds?",
+        "answer": "goodfeeds is a website for discovering custom Bluesky feeds worth following."
+      },
+      {
+        "question": "Is goodfeeds made by Bluesky?",
+        "answer": "No. goodfeeds is an independent third-party directory of Bluesky custom feeds."
+      },
+      {
+        "question": "How many feeds does goodfeeds list?",
+        "answer": "At the time of writing, goodfeeds says it tracks 109,728 feeds that have been liked over 1.3 million times. You can search them or browse new, trending and top feeds."
+      },
+      {
+        "question": "Do I need an account to browse goodfeeds?",
+        "answer": "No. Search and the new, trending and top lists are on the public homepage; a login is offered separately."
+      }
     ]
   },
   {
@@ -282,7 +859,29 @@
     "description": "A no-code platform to create and optimize Bluesky algorithms.",
     "screenshotPath": "assets/screenshots/tools/graze.webp",
     "categories": [
-      "Tools"
+      "Feeds"
+    ],
+    "faq": [
+      {
+        "question": "What is Graze?",
+        "answer": "Graze is a no-code platform for building custom Bluesky feeds. It provides a visual editor with logic blocks, reusable custom nodes, feed embeds for websites, and API access for developers."
+      },
+      {
+        "question": "Is Graze free?",
+        "answer": "Yes. Graze says building, publishing and running feeds costs nothing and there is no paid plan or subscription. Optional sponsored posts are the only paid part, with a 25 dollar minimum spend for advertisers."
+      },
+      {
+        "question": "How do I log in to Graze?",
+        "answer": "You enter your Bluesky handle and are sent to Bluesky to sign in, so you never type your Bluesky password into Graze. Logging in with a Bluesky app password is offered as a fallback."
+      },
+      {
+        "question": "Can I earn money from a Graze feed?",
+        "answer": "Yes. Feed owners who turn on monetization receive 70 percent of sponsored post spending on their feed, with Graze keeping 30 percent. Graze also supports subscriber-only private feeds through a Patreon integration."
+      },
+      {
+        "question": "Does Graze have any usage limits?",
+        "answer": "The AI-based Natural Language and Ask a Question nodes have an hourly budget per feed, and you can request a larger budget from your feed's rate limits page."
+      }
     ]
   },
   {
@@ -294,7 +893,29 @@
       "Scheduling",
       "Analytics"
     ],
-    "faviconPath": "assets/favicons/tools/influence.png"
+    "faviconPath": "assets/favicons/tools/influence.png",
+    "faq": [
+      {
+        "question": "What is Influence?",
+        "answer": "Influence is a paid social media management tool for creating, scheduling and tracking posts across more than 20 platforms, including Bluesky, from one calendar. It can suggest posts in your brand voice and shows a preview of each channel's version."
+      },
+      {
+        "question": "How much does Influence cost?",
+        "answer": "Influence has three plans: Starter at 19 dollars a month for 50 posts, Growth at 39 dollars a month for 150 posts, and Pro at 69 dollars a month for unlimited posts. Annual billing is 190, 390 and 690 dollars a year respectively."
+      },
+      {
+        "question": "Does Influence have a free trial?",
+        "answer": "Yes. Influence offers a 7-day trial, and billing starts after the trial unless you cancel before it ends."
+      },
+      {
+        "question": "Which platforms does Influence support besides Bluesky?",
+        "answer": "Influence supports more than 20 platforms, including Instagram, Facebook, LinkedIn, X, Threads, YouTube, TikTok, Pinterest, Mastodon, Discord, Telegram and others, with unlimited connected accounts on every plan."
+      },
+      {
+        "question": "Does Influence show analytics for Bluesky posts?",
+        "answer": "Influence includes channel insights such as likes, comments and shares where each platform provides that data."
+      }
+    ]
   },
   {
     "name": "Label Scanner",
@@ -302,19 +923,89 @@
     "description": "A tool to view all labels applied to a Bluesky account.",
     "screenshotPath": "assets/screenshots/tools/label-scanner.webp",
     "categories": [
-      "Tools"
-    ]
+      "Moderation"
+    ],
+    "faq": [
+      {
+        "question": "What is Label Scanner?",
+        "answer": "Label Scanner is a web tool by Kuba Suder (@mackuba.eu) that shows which moderation labels have been applied to a Bluesky account or post, from both Bluesky's own moderation and third-party labelers."
+      },
+      {
+        "question": "How do I use Label Scanner?",
+        "answer": "You enter a Bluesky handle, a DID, or a profile or post URL, and the tool lists the labels attached to it. It also accepts links from some alternative Bluesky clients."
+      },
+      {
+        "question": "Do I need to log in to use Label Scanner?",
+        "answer": "No. Label Scanner queries Bluesky's public AppView API, so you only need to enter a handle or link."
+      },
+      {
+        "question": "How does Label Scanner find labels from all labelers?",
+        "answer": "It splits the full list of known labeler accounts into groups of 20, sends parallel requests to Bluesky's API with each group, and merges the labels from all responses into one list."
+      },
+      {
+        "question": "Is Label Scanner open source?",
+        "answer": "Yes. The source code is published on Tangled under the permissive zlib license."
+      }
+    ],
+    "seoTitle": "Bluesky Label Scanner: Check Labels on Any Account"
+  },
+  {
+    "name": "Longpost",
+    "url": "https://longpost.in",
+    "description": "Post long text as Bluesky threads and share code snippets as syntax-highlighted images.",
+    "screenshotPath": "assets/screenshots/tools/longpost.webp",
+    "categories": [
+      "Developer"
+    ],
+    "faviconPath": "assets/favicons/tools/longpost.png",
+    "faq": [
+      {
+        "question": "What is Longpost?",
+        "answer": "Longpost is a tool for publishing long text and code snippets to Bluesky. It splits long text into Bluesky threads and turns code snippets into syntax-highlighted images."
+      },
+      {
+        "question": "How does Longpost handle code snippets?",
+        "answer": "Longpost detects code snippets in your text and converts them into code images with syntax highlighting before posting them to Bluesky."
+      },
+      {
+        "question": "Is Longpost open source?",
+        "answer": "Yes, the source code is public on GitHub under the mohit2152sharma/longpost repository. It is built with Svelte and TypeScript, and the repository does not state a license."
+      }
+    ],
+    "seoTitle": "Longpost: Post Long Text & Code Snippets to Bluesky"
   },
   {
     "name": "LurkAPI",
     "url": "https://lurkapi.com/docs/bluesky",
-    "description": "API and MCP server that returns public Bluesky profiles and posts as JSON, alongside 15 other social platforms. Paid per call, with free credits to start.",
+    "description": "An API that returns public Bluesky profiles, posts and replies as JSON, alongside other social platforms, and connects to Claude. Paid per call, with free tries.",
     "screenshotPath": "assets/screenshots/tools/lurkapi.webp",
     "categories": [
-      "Tools",
-      "Analytics"
+      "Analytics",
+      "Developer"
     ],
-    "faviconPath": "assets/favicons/tools/lurkapi.png"
+    "faviconPath": "assets/favicons/tools/lurkapi.png",
+    "faq": [
+      {
+        "question": "What is LurkAPI?",
+        "answer": "LurkAPI is a paid data API that returns public social media data as JSON. For Bluesky it offers profile, user posts and single post with thread endpoints, using data from Bluesky's official public API."
+      },
+      {
+        "question": "How much does LurkAPI cost?",
+        "answer": "Each Bluesky call costs 1 credit. Credits are sold in one-time packs, such as 42,000 credits for 39 dollars or 500,000 credits for 295 dollars, and they never expire."
+      },
+      {
+        "question": "Is there a free tier for LurkAPI?",
+        "answer": "New accounts receive 100 free credits without a card, and you can make 5 free tries a day without an account. Balances under 20 credits are topped back up to 20 each day."
+      },
+      {
+        "question": "Do I need a Bluesky account or app password to use LurkAPI?",
+        "answer": "No. LurkAPI only covers public Bluesky accounts, and you authenticate with your LurkAPI key in the x-api-key header."
+      },
+      {
+        "question": "Which platforms does LurkAPI support besides Bluesky?",
+        "answer": "LurkAPI also covers Facebook, Reddit, YouTube, TikTok, Google, Snapchat, Truth Social, Telegram, X, Threads, Instagram, LinkedIn, Linktree, eBay and general web pages."
+      }
+    ]
   },
   {
     "name": "Monadsky",
@@ -324,7 +1015,25 @@
     "categories": [
       "Scheduling"
     ],
-    "faviconPath": "assets/favicons/tools/monadsky.png"
+    "faviconPath": "assets/favicons/tools/monadsky.png",
+    "faq": [
+      {
+        "question": "What is Monadsky?",
+        "answer": "Monadsky is a web-based post scheduler for Bluesky aimed at creators, solopreneurs and journalists. It lets you schedule posts and threads in advance using a post editor, a scheduler with repeat options and a calendar view."
+      },
+      {
+        "question": "Is Monadsky free?",
+        "answer": "Yes, there is a free plan that includes 30 scheduled posts per month, 10 drafts, one repeat post and one Bluesky account. The paid Creator plan costs $69 per year and raises the limits to 300 scheduled posts per month, 100 drafts and 10 repeat posts."
+      },
+      {
+        "question": "Can I schedule threads and media with Monadsky?",
+        "answer": "Yes. Monadsky supports scheduling threads as well as posts with images, GIFs and videos, and it also offers draft and recurring posts."
+      },
+      {
+        "question": "Can I cancel a Monadsky subscription?",
+        "answer": "Yes, subscriptions can be canceled at any time and stay active until the end of the billing period. Prorated refunds are offered only on yearly plans."
+      }
+    ]
   },
   {
     "name": "One Click Block",
@@ -332,19 +1041,56 @@
     "description": "A chrome extension that adds a block button to each post, to easily manage your feed.",
     "screenshotPath": "assets/screenshots/tools/one-click-block.webp",
     "categories": [
-      "Extensions"
+      "Extensions",
+      "Moderation"
     ],
-    "faviconPath": "assets/favicons/tools/one-click-block.png"
+    "faviconPath": "assets/favicons/tools/one-click-block.png",
+    "faq": [
+      {
+        "question": "What is One Click Block?",
+        "answer": "One Click Block is a Chrome extension that adds quick moderation buttons to posts on social sites. On Bluesky it adds a block button to each post on bsky.app, so you can block an account without opening its profile."
+      },
+      {
+        "question": "Which sites does One Click Block support?",
+        "answer": "It works on Bluesky, X (Twitter) and LinkedIn. On X it adds mute, block and report-as-spam buttons, and on LinkedIn it adds unfollow and not-interested buttons."
+      },
+      {
+        "question": "Which browsers does One Click Block support?",
+        "answer": "It is distributed through the Chrome Web Store as a Chrome extension. The listing does not mention other browsers."
+      },
+      {
+        "question": "Does One Click Block collect my data?",
+        "answer": "According to the developer's Chrome Web Store listing, the extension does not collect or use your data."
+      }
+    ]
   },
   {
     "name": "OneUp",
     "url": "https://www.oneupapp.io",
-    "description": "A social media management tool for Bluesky with unlimited accounts.",
+    "description": "A social media scheduling and management tool for Bluesky and other platforms.",
     "screenshotPath": "assets/screenshots/tools/one-up.webp",
     "categories": [
       "Scheduling"
     ],
-    "faviconPath": "assets/favicons/tools/one-up.png"
+    "faviconPath": "assets/favicons/tools/one-up.png",
+    "faq": [
+      {
+        "question": "What is OneUp?",
+        "answer": "OneUp is a social media scheduling and management tool that supports Bluesky alongside networks such as Facebook, Instagram, LinkedIn, X, Threads, TikTok and YouTube. It lets you schedule and cross-post content, reply to comments and messages, and track analytics from one dashboard."
+      },
+      {
+        "question": "How much does OneUp cost?",
+        "answer": "OneUp's paid plans start with the Basic plan at $15 per month for 5 social accounts, with Intermediate, Growth, Business and Enterprise tiers for more accounts. There is no free plan listed."
+      },
+      {
+        "question": "Does OneUp have a free trial?",
+        "answer": "Yes, OneUp offers a 7-day free trial on all plans."
+      },
+      {
+        "question": "What can OneUp do with Bluesky?",
+        "answer": "You can schedule and cross-post to Bluesky, reply to Bluesky comments from OneUp's social inbox, and monitor Bluesky keywords with its social listening feature."
+      }
+    ]
   },
   {
     "name": "Pinsky",
@@ -354,7 +1100,18 @@
     "categories": [
       "Analytics"
     ],
-    "faviconPath": "assets/favicons/tools/pinsky.png"
+    "faviconPath": "assets/favicons/tools/pinsky.png",
+    "faq": [
+      {
+        "question": "What is Pinsky?",
+        "answer": "Pinsky was listed as a tool that provides charts for analyzing Bluesky activity and engagement."
+      },
+      {
+        "question": "Is Pinsky still available?",
+        "answer": "As of late 2026 the Pinsky website could not be reached, so the tool may no longer be available."
+      }
+    ],
+    "archived": true
   },
   {
     "name": "PostFlow",
@@ -364,7 +1121,25 @@
     "categories": [
       "Scheduling"
     ],
-    "faviconPath": "assets/favicons/tools/postflow.png"
+    "faviconPath": "assets/favicons/tools/postflow.png",
+    "faq": [
+      {
+        "question": "What is PostFlow?",
+        "answer": "PostFlow is a social media management tool for creating, scheduling and publishing posts. It supports Bluesky along with Instagram, Facebook, Threads, LinkedIn, Pinterest, YouTube, TikTok, X, Google Business Profile and other networks, so you can cross-post to several platforms at once."
+      },
+      {
+        "question": "How much does PostFlow cost?",
+        "answer": "PostFlow's plans start at $12 per month for the Solo plan with 8 social accounts, followed by Brand at $27, Business at $57 and Agency at $97 per month. There is no free plan after the trial."
+      },
+      {
+        "question": "Does PostFlow have a free trial?",
+        "answer": "Yes, new users get a 7-day free trial, and no credit card is required to start."
+      },
+      {
+        "question": "Does PostFlow support teams?",
+        "answer": "Yes, PostFlow includes collaboration and post approval features, and higher plans include unlimited users and groups."
+      }
+    ]
   },
   {
     "name": "Postpone",
@@ -374,7 +1149,54 @@
     "categories": [
       "Scheduling"
     ],
-    "faviconPath": "assets/favicons/tools/postpone.png"
+    "faviconPath": "assets/favicons/tools/postpone.png",
+    "faq": [
+      {
+        "question": "What is Postpone?",
+        "answer": "Postpone is a social media management platform for creators, brands and agencies. It lets you create, schedule, analyze and engage with posts across 13 platforms, including Bluesky."
+      },
+      {
+        "question": "Which platforms does Postpone support?",
+        "answer": "Postpone supports Bluesky, Reddit, X, Threads, Instagram, Facebook, LinkedIn, TikTok, YouTube, Pinterest, Mastodon, Tumblr and Telegram."
+      },
+      {
+        "question": "Can I try Postpone for free?",
+        "answer": "Yes, Postpone lets you start for free, and no credit card is required."
+      },
+      {
+        "question": "What can Postpone do with Bluesky?",
+        "answer": "Besides scheduling Bluesky posts, Postpone includes Bluesky in its unified inbox for comments and messages, so you can reply from one place. It also offers analytics, bulk import from a spreadsheet and best-time-to-post suggestions."
+      }
+    ]
+  },
+  {
+    "name": "Postsweep",
+    "url": "https://postsweep.com",
+    "description": "Automatically deletes Bluesky posts by rules you set, such as age, low likes or profanity, on a recurring schedule.",
+    "screenshotPath": "assets/screenshots/tools/postsweep.webp",
+    "categories": [
+      "Cleanup"
+    ],
+    "faq": [
+      {
+        "question": "What is Postsweep?",
+        "answer": "Postsweep automatically deletes Bluesky activity based on rules you set, for example posts older than a chosen number of days or posts with low engagement."
+      },
+      {
+        "question": "How much does Postsweep cost?",
+        "answer": "At the time of writing it costs $3.99 per month, with unlimited deletions, scheduled sweeps and up to 3 rules. The site says it's in public beta."
+      },
+      {
+        "question": "What filters can Postsweep use?",
+        "answer": "Date range, profanity, engagement count, being ratioed and content type."
+      },
+      {
+        "question": "Can I see posts that Postsweep deleted?",
+        "answer": "Yes. A post archive lets you revisit posts that Postsweep deleted."
+      }
+    ],
+    "faviconPath": "assets/favicons/tools/postsweep.png",
+    "seoTitle": "Postsweep: Auto-Delete Old Bluesky Posts"
   },
   {
     "name": "Professor Blue",
@@ -382,9 +1204,20 @@
     "description": "A tool for post analysis and AI insights on Bluesky.",
     "screenshotPath": "assets/screenshots/tools/professor-blue.webp",
     "categories": [
-      "Tools"
+      "Analytics"
     ],
-    "faviconPath": "assets/favicons/tools/professor-blue.png"
+    "faviconPath": "assets/favicons/tools/professor-blue.png",
+    "faq": [
+      {
+        "question": "What is Professor Blue?",
+        "answer": "Professor Blue was listed as a tool for analyzing Bluesky posts and providing AI-generated insights."
+      },
+      {
+        "question": "Is Professor Blue still available?",
+        "answer": "As of late 2026 the Professor Blue domain appears to have expired, so the tool no longer seems to be available."
+      }
+    ],
+    "archived": true
   },
   {
     "name": "Realtime Bluesky Metrics",
@@ -394,17 +1227,115 @@
     "categories": [
       "Analytics"
     ],
-    "faviconPath": "assets/favicons/tools/realtime-bluesky-metrics.png"
+    "faviconPath": "assets/favicons/tools/realtime-bluesky-metrics.png",
+    "faq": [
+      {
+        "question": "What is Realtime Bluesky Metrics?",
+        "answer": "Realtime Bluesky Metrics (realtime.blue) is a website that shows live follower, following and post counts for a Bluesky profile. You enter a Bluesky handle or profile URL and it pulls the data from the Bluesky API."
+      },
+      {
+        "question": "Is realtime.blue free?",
+        "answer": "Yes, all basic features are free. The site says pro features may be introduced in the future."
+      },
+      {
+        "question": "Do I need to sign up to use realtime.blue?",
+        "answer": "No, you can use it without signing up, and you can look up the metrics of any Bluesky user by entering their handle."
+      },
+      {
+        "question": "How often does realtime.blue update the metrics?",
+        "answer": "It auto-refreshes profile data every 10 seconds, 1 minute or 5 minutes, depending on the interval you choose."
+      },
+      {
+        "question": "Does realtime.blue work with other platforms?",
+        "answer": "No, it is designed only for Bluesky."
+      }
+    ]
+  },
+  {
+    "name": "Redact",
+    "url": "https://redact.dev/services/bluesky",
+    "description": "A desktop and mobile app that mass deletes Bluesky posts, replies, quotes, reposts and likes, with scheduled auto-deletion.",
+    "screenshotPath": "assets/screenshots/tools/redact.webp",
+    "categories": [
+      "Cleanup"
+    ],
+    "faq": [
+      {
+        "question": "What is Redact?",
+        "answer": "Redact is a privacy app that mass deletes content on many platforms. For Bluesky it can delete posts, quotes, replies, reposts and likes."
+      },
+      {
+        "question": "Is Redact free for Bluesky?",
+        "answer": "No. Redact says a Premium subscription is required for Bluesky deletions."
+      },
+      {
+        "question": "Which platforms does Redact run on?",
+        "answer": "Windows, macOS and Linux on desktop, plus iPhone and Android."
+      },
+      {
+        "question": "Can Redact auto-delete old Bluesky posts?",
+        "answer": "Yes. Its Disappearing Mode and scheduled cleanups delete posts, reposts and likes after a time window you choose."
+      },
+      {
+        "question": "Does Redact store my Bluesky login?",
+        "answer": "Redact says sign-in happens between your device and Bluesky and your credentials aren't stored on its servers."
+      }
+    ],
+    "faviconPath": "assets/favicons/tools/redact.png",
+    "seoTitle": "Redact: Mass Delete & Auto-Delete Bluesky Posts"
   },
   {
     "name": "Remind Me Of This",
     "url": "https://bsky.app/profile/remindmeofth.is",
     "description": "A bot that sends reminders about posts or threads.",
     "screenshotPath": "assets/screenshots/tools/remind-me-of-this.webp",
-    "categories": [
-      "Tools"
+    "categories": [],
+    "faviconPath": "assets/favicons/tools/remind-me-of-this.png",
+    "faq": [
+      {
+        "question": "What is Remind Me Of This?",
+        "answer": "Remind Me Of This is a Bluesky bot account that reminds you of posts in the future. Its profile says you just tag it in the thread you want to be reminded about."
+      },
+      {
+        "question": "Is Remind Me Of This still working?",
+        "answer": "As of late 2026 the bot's custom handle no longer resolves on Bluesky, so it may be inactive."
+      }
     ],
-    "faviconPath": "assets/favicons/tools/remind-me-of-this.png"
+    "archived": true
+  },
+  {
+    "name": "skeeter-deleter",
+    "url": "https://github.com/Gorcenski/skeeter-deleter",
+    "description": "An open-source command-line tool that archives your Bluesky data, then deletes old or viral posts and removes likes.",
+    "screenshotPath": "assets/screenshots/tools/skeeter-deleter.webp",
+    "categories": [
+      "Cleanup",
+      "Developer"
+    ],
+    "faq": [
+      {
+        "question": "What is skeeter-deleter?",
+        "answer": "skeeter-deleter is an open-source Python command-line tool that downloads an archive of your Bluesky data, removes likes and deletes posts by age or by number of reposts."
+      },
+      {
+        "question": "Is skeeter-deleter free?",
+        "answer": "Yes. It's open source under the MIT license."
+      },
+      {
+        "question": "How do I keep some posts?",
+        "answer": "Like your own post and skeeter-deleter will keep it. If you later unlike it, it may be deleted on the next run."
+      },
+      {
+        "question": "Can it run automatically?",
+        "answer": "Yes. It can run on a schedule, for example in a GitHub Action or a cloud function, using the --yes flag to skip confirmations."
+      },
+      {
+        "question": "Is it safe to use?",
+        "answer": "Its README warns that the code is very destructive and that you use it at your own risk. It needs your Bluesky username and password as environment variables, so consider an app password."
+      }
+    ],
+    "faviconPath": "assets/favicons/tools/skeeter-deleter.png",
+    "seoTitle": "skeeter-deleter: Open-Source Bluesky Auto-Delete Script"
   },
   {
     "name": "SkeetStats",
@@ -414,7 +1345,18 @@
     "categories": [
       "Analytics"
     ],
-    "faviconPath": "assets/favicons/tools/skeet-stats.png"
+    "faviconPath": "assets/favicons/tools/skeet-stats.png",
+    "faq": [
+      {
+        "question": "What is SkeetStats?",
+        "answer": "SkeetStats was listed as a tool for tracking posting statistics on Bluesky."
+      },
+      {
+        "question": "Is SkeetStats still available?",
+        "answer": "As of late 2026 the SkeetStats website could not be reached, so the tool may no longer be available."
+      }
+    ],
+    "archived": true
   },
   {
     "name": "skircle.me",
@@ -422,9 +1364,28 @@
     "description": "A tool that visualizes your most engaging Bluesky friends.",
     "screenshotPath": "assets/screenshots/tools/skircle.webp",
     "categories": [
-      "Tools"
+      "Profile Fun"
     ],
-    "faviconPath": "assets/favicons/tools/skircle-me.png"
+    "faviconPath": "assets/favicons/tools/skircle-me.png",
+    "faq": [
+      {
+        "question": "What is skircle.me?",
+        "answer": "Skircle is a website that creates Bluesky interaction circles, an image showing the accounts you interact with most on Bluesky."
+      },
+      {
+        "question": "How do I use skircle.me?",
+        "answer": "You enter a Bluesky handle and the site generates the circle image, which you can download and share on Bluesky."
+      },
+      {
+        "question": "Do I need to log in to use skircle.me?",
+        "answer": "No login is needed to generate a circle from a handle. Signing in with your Bluesky account is used for extra features such as creating a starter pack from your circle."
+      },
+      {
+        "question": "Is skircle.me free?",
+        "answer": "Yes, Skircle is free to use and is supported by optional donations."
+      }
+    ],
+    "seoTitle": "skircle.me: Bluesky Interaction Circle Generator"
   },
   {
     "name": "Sky Follower Bridge",
@@ -432,9 +1393,31 @@
     "description": "A tool to find X users on Bluesky.",
     "screenshotPath": "assets/screenshots/tools/sky-follower-bridge.webp",
     "categories": [
-      "Tools"
+      "Followers"
     ],
-    "faviconPath": "assets/favicons/tools/sky-follower-bridge.png"
+    "faviconPath": "assets/favicons/tools/sky-follower-bridge.png",
+    "faq": [
+      {
+        "question": "What is Sky Follower Bridge?",
+        "answer": "Sky Follower Bridge is a browser extension that finds people you follow on other networks who are also on Bluesky, so you can follow them there. It works from your following, followers or blocked lists, as well as public X lists."
+      },
+      {
+        "question": "Which platforms and browsers does Sky Follower Bridge support?",
+        "answer": "It can find Bluesky accounts for people from X, Threads, Instagram, TikTok and Facebook. The extension is available for Chrome, Firefox and Microsoft Edge."
+      },
+      {
+        "question": "Is Sky Follower Bridge free and open source?",
+        "answer": "Yes, it is free and released as open source under the MIT License."
+      },
+      {
+        "question": "Do I need to log in to Bluesky to use Sky Follower Bridge?",
+        "answer": "Yes, you sign in to Bluesky so the extension can follow accounts for you. OAuth sign-in is recommended, and an app password also works, including for self-hosted PDS servers."
+      },
+      {
+        "question": "Do I need to run Sky Follower Bridge more than once?",
+        "answer": "It only finds people who are already on Bluesky, so running it again later can find accounts that joined since your last search."
+      }
+    ]
   },
   {
     "name": "Skycle.app",
@@ -442,9 +1425,28 @@
     "description": "A tool for creating customizable interaction circles.",
     "screenshotPath": "assets/screenshots/tools/skycle.webp",
     "categories": [
-      "Tools"
+      "Profile Fun"
     ],
-    "faviconPath": "assets/favicons/tools/skycle-app.png"
+    "faviconPath": "assets/favicons/tools/skycle-app.png",
+    "faq": [
+      {
+        "question": "What is Skycle.app?",
+        "answer": "Skycle is a website that turns a Bluesky user's public interactions into a shareable circle of their closest accounts. It ranks accounts using replies, mentions, quotes, reposts and likes over a time period you choose."
+      },
+      {
+        "question": "Is Skycle free?",
+        "answer": "Yes, Skycle is free and you do not need to sign up to generate a circle. It accepts optional donations."
+      },
+      {
+        "question": "Do I need to log in to Skycle?",
+        "answer": "No login is needed to view a circle for a public handle. Signing in with Bluesky is needed to post your circle to your profile, include friends who hide from logged-out visitors, view your own history or opt out of other people's circles."
+      },
+      {
+        "question": "How can I customize a Skycle circle?",
+        "answer": "You can pick a time range, choose from eight layouts such as circle, heart, grid, honeycomb and podium, and pick a theme. You can export the result as an image, post it to Bluesky, or turn your closest friends into a starter pack."
+      }
+    ],
+    "seoTitle": "Skycle: Bluesky Interaction Circle Generator"
   },
   {
     "name": "SkyFeed",
@@ -452,9 +1454,27 @@
     "description": "An alternative web client with custom feed building capabilities.",
     "screenshotPath": "assets/screenshots/tools/skyfeed.webp",
     "categories": [
-      "Tools"
+      "Feeds"
     ],
-    "faviconPath": "assets/favicons/tools/sky-feed.png"
+    "faviconPath": "assets/favicons/tools/sky-feed.png",
+    "faq": [
+      {
+        "question": "What is SkyFeed?",
+        "answer": "SkyFeed is a Bluesky web client and visual feed builder. You build custom Bluesky feeds by picking sources, setting rules and combining them with blocks, with a live preview of matching posts."
+      },
+      {
+        "question": "Is SkyFeed free?",
+        "answer": "Yes, the free plan includes the block-based builder with unlimited feeds and unlimited views. An optional Pro plan costs 5 euros per month and adds stats for published feeds and faster feed refreshes."
+      },
+      {
+        "question": "Is SkyFeed open source?",
+        "answer": "Yes, SkyFeed is open source with its code on GitHub. Feed definitions are stored as public records on the AT Protocol."
+      },
+      {
+        "question": "What filters can I use in SkyFeed feeds?",
+        "answer": "SkyFeed supports regular expression matching, Bluesky lists as inputs or blocklists, language and engagement filters, and moderation label filtering."
+      }
+    ]
   },
   {
     "name": "Starter Packs",
@@ -462,18 +1482,102 @@
     "description": "A platform to explore and discover Bluesky starter packs and profiles.",
     "screenshotPath": "assets/screenshots/tools/starter-packs.webp",
     "categories": [
-      "Starter Packs"
-    ]
+      "Starter Packs",
+      "Discovery"
+    ],
+    "faq": [
+      {
+        "question": "What is Starter Packs?",
+        "answer": "Starter Packs (starterpacks.net) was listed as a platform for exploring and discovering Bluesky starter packs and profiles."
+      },
+      {
+        "question": "Is starterpacks.net still available?",
+        "answer": "As of late 2026 the site shows a notice that the service has been suspended by its owner, so it is not currently available."
+      }
+    ],
+    "archived": true
   },
   {
     "name": "Stats for Bluesky by Jaz",
-    "url": "https://bsky.jazco.dev",
+    "url": "https://bsky.jazco.dev/stats",
     "description": "A tool that provides aggregate statistics for indexed Bluesky posts.",
     "screenshotPath": "assets/screenshots/tools/stats-for-bluesky.webp",
     "categories": [
       "Analytics"
     ],
-    "faviconPath": "assets/favicons/tools/stats-for-bluesky-by-jaz.png"
+    "faviconPath": "assets/favicons/tools/stats-for-bluesky-by-jaz.png",
+    "faq": [
+      {
+        "question": "What is Stats for Bluesky by Jaz?",
+        "answer": "Stats for Bluesky is a page by Jaz (jaz.bsky.social) that shows aggregate post counts and author statistics for all posts in Jaz's Bluesky index. It covers totals such as users, posts, follows and likes, along with daily activity."
+      },
+      {
+        "question": "Where does the data in Stats for Bluesky come from?",
+        "answer": "Post data comes from Jaz's own index of Bluesky posts, collected since May 1, 2023, while the total user count comes directly from the Bluesky API. Large bot accounts are excluded from the statistics."
+      },
+      {
+        "question": "Do I need to log in to view Stats for Bluesky?",
+        "answer": "No, the statistics page is public and can be viewed without signing in."
+      }
+    ]
+  },
+  {
+    "name": "Statuz",
+    "url": "https://statuz.app",
+    "description": "A Mac app to schedule and cross-post to Bluesky, X, Mastodon, LinkedIn and Reddit.",
+    "screenshotPath": "assets/screenshots/tools/statuz.webp",
+    "categories": [
+      "Scheduling",
+      "Analytics"
+    ],
+    "faviconPath": "assets/favicons/tools/statuz.png",
+    "faq": [
+      {
+        "question": "What is Statuz?",
+        "answer": "Statuz is a social media scheduler that posts to Bluesky, X, Mastodon, LinkedIn and Reddit. It comes as a native Mac app with a menu bar queue, composer and calendar, plus a command-line tool and an MCP server for AI agents."
+      },
+      {
+        "question": "Is Statuz free?",
+        "answer": "Using the Mac app or CLI locally is free with no post limit and no account needed. The optional hosted Statuz Cloud uses prepaid credits instead of a subscription, with Bluesky posts costing 1 cent each."
+      },
+      {
+        "question": "Which platforms does Statuz run on?",
+        "answer": "The Mac app requires macOS 26 or later, and the CLI runs on macOS and Linux. Windows is not supported by the installer."
+      },
+      {
+        "question": "Where does Statuz store my account sign-ins?",
+        "answer": "When used locally, sign-in tokens are kept in your operating system's keychain on your computer. With Statuz Cloud, sign-ins are stored encrypted on Statuz servers so it can publish for you."
+      }
+    ],
+    "seoTitle": "Statuz: Mac App to Schedule & Cross-Post to Bluesky"
+  },
+  {
+    "name": "The Ultimate Directory",
+    "url": "https://blueskydirectory.com",
+    "description": "A curated directory of 350+ Bluesky and AT Protocol apps: clients, feeds, labelers, schedulers and more.",
+    "screenshotPath": "assets/screenshots/tools/ultimate-directory.webp",
+    "categories": [
+      "Discovery"
+    ],
+    "faviconPath": "assets/favicons/tools/the-ultimate-directory.png",
+    "faq": [
+      {
+        "question": "What is The Ultimate Directory?",
+        "answer": "The site at blueskydirectory.com is a curated, searchable directory of tools, apps and services for Bluesky and the AT Protocol. It groups listings into categories such as clients, feeds, labelers, lists, starter packs, schedulers, migration, metrics and utilities."
+      },
+      {
+        "question": "Can I find Bluesky starter packs and lists there?",
+        "answer": "Yes. Starter packs and lists are two of its browsable categories, alongside other Bluesky tools, and results can be sorted by latest or by name."
+      },
+      {
+        "question": "Who runs the Bluesky Directory?",
+        "answer": "The site footer credits Limeleaf Worker Collective, LLC. The directory also has its own Bluesky account and a newsletter for updates."
+      },
+      {
+        "question": "How many tools does The Ultimate Directory list?",
+        "answer": "At the time of writing it shows 355 listings, filterable by type such as client, feed, labeler, scheduler, starter pack and utility."
+      }
+    ]
   },
   {
     "name": "TheBlue.social",
@@ -483,19 +1587,27 @@
     "categories": [
       "Marketing",
       "Scheduling",
-      "Tools"
+      "Followers"
     ],
-    "faviconPath": "assets/favicons/tools/the-blue.png"
-  },
-  {
-    "name": "The Ultimate Directory",
-    "url": "https://blueskydirectory.com",
-    "description": "A searchable index of Bluesky starter packs and lists.",
-    "screenshotPath": "assets/screenshots/tools/ultimate-directory.webp",
-    "categories": [
-      "Tools"
-    ],
-    "faviconPath": "assets/favicons/tools/the-ultimate-directory.png"
+    "faviconPath": "assets/favicons/tools/the-blue.png",
+    "faq": [
+      {
+        "question": "What is TheBlue.social?",
+        "answer": "TheBlue.social is a tool built on the AT Protocol for managing your Bluesky network. It suggests actions such as following back followers and cleaning up who you follow, offers analytics and post scheduling, and lets you browse a large index of Bluesky starter packs."
+      },
+      {
+        "question": "Is TheBlue.social free?",
+        "answer": "There is a free Start plan that includes one connected Bluesky account, the starter packs browser and analytics. A paid Grow plan listed at $20 per month adds follow-back and clean-up tools, a weekly action plan, 30- and 90-day analytics, heatmaps and visibility alerts, and can be cancelled from settings."
+      },
+      {
+        "question": "What can I do with TheBlue.social?",
+        "answer": "Features include a follow-back manager, a clean-up tool for accounts you follow, a weekly action plan, a starter packs browser organized by topic, analytics with heatmaps on paid plans, block management, a Chrome extension and Bluesky post scheduling."
+      },
+      {
+        "question": "Does TheBlue.social work with platforms other than Bluesky?",
+        "answer": "Bluesky is its main focus, but it can also schedule video uploads to a YouTube channel you connect. The site also offers separate free tools for other networks such as Instagram, X, Threads and Mastodon."
+      }
+    ]
   },
   {
     "name": "Thriendly",
@@ -505,7 +1617,18 @@
     "categories": [
       "Scheduling"
     ],
-    "faviconPath": "assets/favicons/tools/thriendly.png"
+    "faviconPath": "assets/favicons/tools/thriendly.png",
+    "faq": [
+      {
+        "question": "What is Thriendly?",
+        "answer": "Thriendly was listed as a post formatter and thread scheduler for Bluesky and Threads. Its formatter page currently does not load, and the main Thriendly site now focuses on Instagram and Facebook messaging automation."
+      },
+      {
+        "question": "Does Thriendly still support Bluesky?",
+        "answer": "This could not be confirmed. The Bluesky and Threads formatter pages on the Thriendly site redirect in a loop, so check the site directly before relying on it."
+      }
+    ],
+    "archived": true
   },
   {
     "name": "ThunderSky",
@@ -513,9 +1636,23 @@
     "description": "A Hacker News-style ranking system for Bluesky content.",
     "screenshotPath": "assets/screenshots/tools/thunder-sky.webp",
     "categories": [
-      "Tools"
+      "Discovery"
     ],
-    "faviconPath": "assets/favicons/tools/thunder-sky.png"
+    "faviconPath": "assets/favicons/tools/thunder-sky.png",
+    "faq": [
+      {
+        "question": "What is ThunderSky?",
+        "answer": "ThunderSky is an alternative front page for Bluesky inspired by Hacker News. It shows the 25 most engaged-with posts across the network, refreshed every few seconds."
+      },
+      {
+        "question": "How does ThunderSky rank Bluesky posts?",
+        "answer": "Posts earn points from likes, replies and reposts. Those points are weighed against the post's age so newer posts rank higher, and smaller accounts get a slight boost."
+      },
+      {
+        "question": "Where does ThunderSky get its data?",
+        "answer": "It connects to Bluesky's Jetstream firehose, a real-time stream of public activity on the network."
+      }
+    ]
   },
   {
     "name": "TidySky",
@@ -523,10 +1660,33 @@
     "description": "Insights, bulk unfollow with undo, and lists for who you follow. Open source, runs in your browser.",
     "screenshotPath": "assets/screenshots/tools/tidysky.webp",
     "categories": [
-      "Tools",
-      "Analytics"
+      "Analytics",
+      "Followers",
+      "Cleanup"
     ],
-    "faviconPath": "assets/favicons/tools/tidysky.png"
+    "faviconPath": "assets/favicons/tools/tidysky.png",
+    "faq": [
+      {
+        "question": "What is TidySky?",
+        "answer": "TidySky is a tool for managing who you follow on Bluesky. It shows which accounts dominate your timeline and which quiet ones you might be missing, filters out dead, dormant and follow-farm accounts, and lets you unfollow in one batch with undo."
+      },
+      {
+        "question": "Is TidySky free?",
+        "answer": "Yes. TidySky is free and does not require creating a separate account."
+      },
+      {
+        "question": "Does TidySky need my Bluesky password?",
+        "answer": "No. You sign in on Bluesky's own sign-in page and approve TidySky there, so it never sees your password. Every change must be approved by you before it is applied."
+      },
+      {
+        "question": "Is TidySky open source and where is my data stored?",
+        "answer": "TidySky's source code is published on GitHub. It runs in your browser, and the site says everything stays on your device."
+      },
+      {
+        "question": "Can I organize accounts instead of unfollowing them?",
+        "answer": "Yes. TidySky lets you group accounts into Bluesky lists and pin them as feeds as an alternative to unfollowing."
+      }
+    ]
   },
   {
     "name": "Top Bluesky followers",
@@ -534,9 +1694,20 @@
     "description": "A tool to find your followers with the most followers.",
     "screenshotPath": "assets/screenshots/tools/top-bluesky-followers.webp",
     "categories": [
-      "Tools"
+      "Followers"
     ],
-    "faviconPath": "assets/favicons/tools/top-bluesky-followers.png"
+    "faviconPath": "assets/favicons/tools/top-bluesky-followers.png",
+    "faq": [
+      {
+        "question": "What is Top Bluesky followers?",
+        "answer": "Top Bluesky followers was listed as a tool for finding which of your Bluesky followers have the most followers themselves."
+      },
+      {
+        "question": "Is Top Bluesky followers still available?",
+        "answer": "The website was not reachable at the time of review, so the tool may no longer be available."
+      }
+    ],
+    "archived": true
   },
   {
     "name": "Tracker - Manager for Bluesky",
@@ -544,10 +1715,28 @@
     "description": "The must-have companion app for Bluesky.",
     "screenshotPath": "assets/screenshots/tools/bsky-tracker.webp",
     "categories": [
-      "Tools",
-      "Analytics"
+      "Analytics",
+      "Followers"
     ],
-    "faviconPath": "assets/favicons/tools/bsky-tracker.png"
+    "faviconPath": "assets/favicons/tools/bsky-tracker.png",
+    "faq": [
+      {
+        "question": "What is Tracker - Manager for Bluesky?",
+        "answer": "Tracker is a companion app for managing and tracking your Bluesky network. It offers real-time follower and unfollower tracking, follow cleanup, block and mute management, reports and analytics."
+      },
+      {
+        "question": "Which platforms does Tracker support?",
+        "answer": "Tracker is available as a mobile app for iOS on the App Store and for Android on Google Play."
+      },
+      {
+        "question": "Is Tracker free?",
+        "answer": "The site describes the app as free forever with no credit card required. It also mentions an optional Lifetime Supporter purchase."
+      },
+      {
+        "question": "What features does Tracker include?",
+        "answer": "Features include unfollower tracking, removing deleted or deactivated accounts from your following list, seeing who has blocked you, daily, weekly and monthly reports, follower and engagement charts, bulk follow and unfollow, post analytics and account history such as past usernames."
+      }
+    ]
   },
   {
     "name": "TrendSpotter",
@@ -557,7 +1746,18 @@
     "categories": [
       "Analytics"
     ],
-    "faviconPath": "assets/favicons/tools/trendspotter.png"
+    "faviconPath": "assets/favicons/tools/trendspotter.png",
+    "faq": [
+      {
+        "question": "What is TrendSpotter?",
+        "answer": "TrendSpotter was listed as a tool for discovering trends and viral posts on Bluesky."
+      },
+      {
+        "question": "Is TrendSpotter still available?",
+        "answer": "The website was not reachable at the time of review, so the tool may no longer be available."
+      }
+    ],
+    "archived": true
   },
   {
     "name": "Typefully",
@@ -567,7 +1767,21 @@
     "categories": [
       "Scheduling"
     ],
-    "faviconPath": "assets/favicons/tools/typefully.png"
+    "faviconPath": "assets/favicons/tools/typefully.png",
+    "faq": [
+      {
+        "question": "What is Typefully?",
+        "answer": "Typefully is a social media writing, scheduling and publishing platform for creators and businesses. You can write drafts, schedule posts, publish them and review performance analytics."
+      },
+      {
+        "question": "Does Typefully support Bluesky?",
+        "answer": "Yes. Typefully supports Bluesky along with X, LinkedIn, Threads, Mastodon and Instagram, so you can write and schedule Bluesky posts alongside other networks."
+      },
+      {
+        "question": "Does Typefully have an API?",
+        "answer": "Yes. Typefully offers a public API with API key authentication and an OpenAPI specification, as well as an MCP server and agent skills for use with AI agents."
+      }
+    ]
   },
   {
     "name": "Updrift",
@@ -578,7 +1792,29 @@
       "Analytics",
       "Scheduling"
     ],
-    "faviconPath": "assets/favicons/tools/updrift.png"
+    "faviconPath": "assets/favicons/tools/updrift.png",
+    "faq": [
+      {
+        "question": "What is Updrift?",
+        "answer": "Updrift is an analytics, scheduling and engagement tool for Bluesky. It provides hourly follower stats, suggests your best hours to post based on your own data, queues posts for those hours, and gathers replies, mentions and quotes into one inbox."
+      },
+      {
+        "question": "Is Updrift free?",
+        "answer": "Yes, there is a free plan with stats for one Bluesky account, a link page and a morning recap, with no card needed. Paid plans start at 2 pounds per month for Personal and go up to 12 pounds per month for Studio, which supports five accounts, and paid plans come with a 7-day trial that does not require a card."
+      },
+      {
+        "question": "Does Updrift need my Bluesky password?",
+        "answer": "No. You approve Updrift through Bluesky's own sign-in, your password is never entered into Updrift, and you can revoke access from Bluesky at any time."
+      },
+      {
+        "question": "Can Updrift manage more than one Bluesky account?",
+        "answer": "Yes. The Duo plan covers two accounts and the Studio plan covers five, with extra accounts available on Duo for an additional fee. These plans also allow reposting or quoting between your own accounts."
+      },
+      {
+        "question": "What happens to my data if I cancel Updrift?",
+        "answer": "Cancellation takes one click, and Updrift keeps your data for 90 days before deleting it."
+      }
+    ]
   },
   {
     "name": "updrift.link",
@@ -586,19 +1822,31 @@
     "description": "A free link-in-bio page at your Bluesky handle, with a click count on every link.",
     "screenshotPath": "assets/screenshots/tools/updrift-link.webp",
     "categories": [
-      "Tools"
+      "Handles"
     ],
-    "faviconPath": "assets/favicons/tools/updrift-link.png"
-  },
-  {
-    "name": "Bluesky.bot",
-    "url": "https://bluesky.bot",
-    "description": "Claim a free handle for a Bluesky bot and find bots in a searchable directory.",
-    "screenshotPath": "assets/screenshots/tools/bluesky-bot.webp",
-    "categories": [
-      "Tools"
-    ],
-    "faviconPath": "assets/favicons/tools/bluesky-bot.png"
+    "faviconPath": "assets/favicons/tools/updrift-link.png",
+    "faq": [
+      {
+        "question": "What is updrift.link?",
+        "answer": "updrift.link is a free link-in-bio page from Updrift for Bluesky users. It holds up to 20 links and a short bio, can show your latest Bluesky post, has no ads, and shows a click count on every link."
+      },
+      {
+        "question": "Is updrift.link free?",
+        "answer": "Yes. The link page is part of Updrift's free plan, with no card and no trial required."
+      },
+      {
+        "question": "What address does my updrift.link page use?",
+        "answer": "Your Bluesky handle works as the address, for example updrift.link/yourname.bsky.social. You can also choose a short name of 3 to 30 letters and numbers."
+      },
+      {
+        "question": "What click data does updrift.link record?",
+        "answer": "Each link shows total clicks and clicks over the last 30 days, logged with the time, a rough country and the referring site. Updrift says it does not record IP addresses or visitor identities and sets no cookies."
+      },
+      {
+        "question": "Do I need to give updrift.link my Bluesky password?",
+        "answer": "No. You connect Bluesky through Bluesky's own sign-in, so Updrift never sees your password."
+      }
+    ]
   },
   {
     "name": "Vanity Blue",
@@ -606,50 +1854,34 @@
     "description": "A service to get a custom Bluesky handle.",
     "screenshotPath": "assets/screenshots/tools/vanity-blue.webp",
     "categories": [
-      "Tools"
+      "Handles"
     ],
-    "faviconPath": "assets/favicons/tools/vanity-blue.png"
-  },
-  {
-    "name": "Statuz",
-    "url": "https://statuz.gg",
-    "description": "Stop losing your drafts, cross-post to BlueSky, Mastodon and X right from your Mac menu bar.",
-    "screenshotPath": "assets/screenshots/tools/statuz.webp",
-    "categories": [
-      "Tools",
-      "Scheduling",
-      "Analytics"
-    ],
-    "faviconPath": "assets/favicons/tools/vanity-blue.png"
-  },
-  {
-    "name": "Bluesky Utils",
-    "url": "https://bskyutils.com",
-    "description": "Supercharge Your BlueSky Experience",
-    "screenshotPath": "assets/screenshots/tools/bsky-utils.webp",
-    "categories": [
-      "Analytics"
-    ],
-    "faviconPath": "assets/favicons/tools/bsky-utils.png"
-  },
-  {
-    "name": "Bluesky Wrapped MadebyOlof",
-    "url": "https://blueskywrapped.madebyolof.com/",
-    "description": "Like Spotify Wrapped, but for Bluesky. A community-made way to rediscover your top posts, spot your posting habits, and look back at the people who made your year on Bluesky. Share your highlights with a link or downloadable image. No login needed.",
-    "screenshotPath": "assets/screenshots/tools/bluesky-wrapped-madebyolof.webp",
-    "categories": [
-      "Analytics",
-      "Tools"
-    ],
-    "faviconPath": "assets/favicons/tools/bluesky-wrapped-madebyolof.png"
-  },
-  {
-    "name": "BskyViewer.app",
-    "url": "https://bskyviewer.app/",
-    "description": "View public Bluesky posts and profiles without signing in, check likes on public posts, and download supported images, videos, or GIFs.",
-    "categories": [
-      "Tools"
-    ],
-    "faviconPath": "assets/favicons/tools/bskyviewer-app.png"
+    "faviconPath": "assets/favicons/tools/vanity-blue.png",
+    "faq": [
+      {
+        "question": "What is Vanity Blue?",
+        "answer": "Vanity Blue is a service for getting a custom Bluesky handle on a profession or interest domain, such as academics.blue, programmer.blue, creator.blue or teacher.blue, instead of a standard bsky.social handle."
+      },
+      {
+        "question": "Are Vanity Blue handles free?",
+        "answer": "Yes. The site states that all of its Bluesky handles are free to use."
+      },
+      {
+        "question": "Do I need my own domain or technical setup?",
+        "answer": "No. You pick from Vanity Blue's existing domains and the site says no domain or technical setup is needed."
+      },
+      {
+        "question": "Which handle styles does Vanity Blue offer?",
+        "answer": "More than 25 styles, such as journalists.blue, creator.blue, gamer.blue, rustacean.blue and potato.engineer, with new styles added regularly. You can request a new style on Bluesky."
+      },
+      {
+        "question": "Is a Vanity Blue handle a one-time claim?",
+        "answer": "Yes. You claim a handle once for free and the site describes it as lifetime access with no subscription or hidden fees."
+      },
+      {
+        "question": "Who runs Vanity Blue?",
+        "answer": "Vanity Blue is a free service built by Mike Diarmid and supported by optional donations."
+      }
+    ]
   }
 ]

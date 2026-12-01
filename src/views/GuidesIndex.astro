@@ -1,0 +1,65 @@
+---
+import Breadcrumbs from "~/components/Breadcrumbs.astro";
+import Card from "~/components/ui/Card.astro";
+import Grid from "~/components/ui/Grid.astro";
+import Intro from "~/components/ui/Intro.astro";
+import { type Locale, localizePath, t } from "~/i18n/ui";
+import Layout from "~/layouts/Layout.astro";
+import { getGuides } from "~/lib/guides";
+import { absoluteUrl, breadcrumbJsonLd, guidePath } from "~/lib/seo";
+
+type Props = { locale: Locale };
+const { locale } = Astro.props;
+const l = (path: string) => localizePath(path, locale);
+
+const guides = (await getGuides(locale)).sort((a, b) =>
+  a.data.title.localeCompare(b.data.title, locale)
+);
+
+const crumbs = [
+  { name: t(locale, "breadcrumb.home"), path: l("/") },
+  { name: t(locale, "breadcrumb.guides"), path: l("/guides") },
+];
+
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: t(locale, "guides.heading"),
+    inLanguage: locale,
+    url: absoluteUrl(l("/guides")),
+    mainEntity: {
+      "@type": "ItemList",
+      itemListElement: guides.map((guide, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: guide.data.title,
+        url: absoluteUrl(l(guidePath(guide.slug))),
+      })),
+    },
+  },
+  breadcrumbJsonLd(crumbs),
+];
+---
+
+<Layout title={t(locale, "guides.title")} description={t(locale, "guides.description")} jsonLd={jsonLd}>
+  <Breadcrumbs crumbs={crumbs} />
+
+  <Intro class="w-full">
+    <Fragment slot="title">{t(locale, "guides.heading")}</Fragment>
+    <Fragment slot="description">{t(locale, "guides.intro")}</Fragment>
+  </Intro>
+
+  <Grid>
+    {
+      guides.map((guide) => (
+        <Card
+          href={l(guidePath(guide.slug))}
+          name={guide.data.title}
+          description={guide.data.description}
+          buttonText={t(locale, "card.readGuide")}
+        />
+      ))
+    }
+  </Grid>
+</Layout>

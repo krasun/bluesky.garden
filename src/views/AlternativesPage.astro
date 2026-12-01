@@ -1,0 +1,137 @@
+---
+import Breadcrumbs from "~/components/Breadcrumbs.astro";
+import Intro from "~/components/ui/Intro.astro";
+import { type Locale, localizePath, t } from "~/i18n/ui";
+import Layout from "~/layouts/Layout.astro";
+import {
+  absoluteUrl,
+  alternativesPath,
+  breadcrumbJsonLd,
+  categoryPath,
+  toolPath,
+  truncate,
+} from "~/lib/seo";
+import {
+  ALTERNATIVES_PAGE_LIMIT,
+  type Tool,
+  getAlternatives,
+  getCategory,
+  getCategoryText,
+  getToolText,
+} from "~/lib/tools";
+
+type Props = { tool: Tool; locale: Locale };
+const { tool, locale } = Astro.props;
+const l = (path: string) => localizePath(path, locale);
+
+const alternatives = getAlternatives(tool, ALTERNATIVES_PAGE_LIMIT);
+const count = alternatives.length;
+const year = new Date().getFullYear();
+const description = getToolText(tool, locale).description.trim();
+
+const categoryName = (name: string) => {
+  const category = getCategory(name);
+  return category ? getCategoryText(category, locale).heading : name;
+};
+
+const title = t(locale, tool.archived ? "alt.titleArchived" : "alt.title", {
+  name: tool.name,
+  count,
+  year,
+});
+const lowerFirst = (value: string) =>
+  locale === "en" ? value.charAt(0).toLowerCase() + value.slice(1) : value;
+const intro = tool.archived
+  ? t(locale, "alt.introArchived", { name: tool.name, count })
+  : t(locale, "alt.intro", {
+      name: tool.name,
+      count,
+      description:
+        locale === "en"
+          ? lowerFirst(description).replace(/([^.!?])$/, "$1.")
+          : description.replace(/。$/, ""),
+    });
+const metaDescription = truncate(
+  t(locale, "alt.description", {
+    name: tool.name,
+    count,
+    list: alternatives
+      .slice(0, 5)
+      .map(({ name }) => name)
+      .join(locale === "en" ? ", " : "、"),
+  }),
+  locale === "en" ? 160 : 120
+);
+
+const crumbs = [
+  { name: t(locale, "breadcrumb.home"), path: l("/") },
+  { name: tool.name, path: l(toolPath(tool.name)) },
+  { name: t(locale, "breadcrumb.alternatives"), path: l(alternativesPath(tool.name)) },
+];
+
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: t(locale, "alt.heading", { name: tool.name }),
+    numberOfItems: count,
+    itemListElement: alternatives.map((alternative, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: alternative.name,
+      url: absoluteUrl(l(toolPath(alternative.name))),
+    })),
+  },
+  breadcrumbJsonLd(crumbs),
+];
+---
+
+<Layout title={title} description={metaDescription} jsonLd={jsonLd}>
+  <Breadcrumbs crumbs={crumbs} />
+
+  <Intro class="w-full">
+    <Fragment slot="title">{t(locale, "alt.heading", { name: tool.name })}</Fragment>
+    <p class="max-w-3xl text-lg text-secondary text-pretty">{intro}</p>
+    <a href={l(toolPath(tool.name))} class="underline hover:no-underline text-muted">
+      {t(locale, "alt.back", { name: tool.name })}
+    </a>
+  </Intro>
+
+  <div class="overflow-x-auto">
+    <table class="w-full text-left border-collapse">
+      <thead>
+        <tr class="border-b">
+          <th class="py-3 pr-4 font-semibold">{t(locale, "alt.table.tool")}</th>
+          <th class="py-3 pr-4 font-semibold">{t(locale, "alt.table.what")}</th>
+          <th class="py-3 font-semibold">{t(locale, "alt.table.categories")}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {
+          alternatives.map((alternative) => (
+            <tr class="border-b align-top">
+              <td class="py-3 pr-4 font-medium whitespace-nowrap">
+                <a href={l(toolPath(alternative.name))} class="underline hover:no-underline">
+                  {alternative.name}
+                </a>
+              </td>
+              <td class="py-3 pr-4 text-secondary">
+                {getToolText(alternative, locale).description}
+              </td>
+              <td class="py-3 text-muted">
+                {alternative.categories.map((category, index) => (
+                  <>
+                    {index > 0 && ", "}
+                    <a href={l(categoryPath(category))} class="hover:text-foreground">
+                      {categoryName(category)}
+                    </a>
+                  </>
+                ))}
+              </td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </div>
+</Layout>

@@ -1,0 +1,276 @@
+---
+import Breadcrumbs from "~/components/Breadcrumbs.astro";
+import FaqList from "~/components/FaqList.astro";
+import Intro from "~/components/ui/Intro.astro";
+import stats from "~/data/bluesky-stats.json";
+import { type Locale, formatDate, formatNumber, localizePath, t } from "~/i18n/ui";
+import Layout from "~/layouts/Layout.astro";
+import { SITE_NAME, SITE_URL, absoluteUrl, breadcrumbJsonLd, faqJsonLd } from "~/lib/seo";
+
+type Props = { locale: Locale };
+const { locale } = Astro.props;
+const l = (path: string) => localizePath(path, locale);
+const n = (value: number) => formatNumber(value, locale);
+const compact = (value: number) =>
+  new Intl.NumberFormat(locale === "ja" ? "ja-JP" : "en-US", {
+    notation: "compact",
+    maximumFractionDigits: 1,
+  }).format(value);
+
+const updated = new Date(stats.updatedAt);
+const year = updated.getUTCFullYear();
+const monthLabel = (month: string) =>
+  new Date(`${month}-01T00:00:00Z`).toLocaleDateString(locale === "ja" ? "ja-JP" : "en-US", {
+    year: "numeric",
+    month: "short",
+    timeZone: "UTC",
+  });
+
+// Only complete months in the table and chart.
+const monthly = stats.monthly.filter((row) => row.days >= 28);
+const latest = monthly.at(-1)!;
+const yearAgo = monthly.find(
+  (row) => row.month === `${Number(latest.month.slice(0, 4)) - 1}${latest.month.slice(4)}`
+);
+const change = (current: number, previous?: number) =>
+  previous ? `${current >= previous ? "+" : ""}${(((current - previous) / previous) * 100).toFixed(1)}%` : "—";
+
+const copy = {
+  en: {
+    title: `Bluesky Statistics ${year}: Users, Posts & Daily Activity`,
+    description: `How many people use Bluesky? ${n(stats.totals.totalUsers)} registered users and ${compact(latest.avgDailyPosters)} daily posters as of ${formatDate(updated, locale)}.`,
+    heading: `Bluesky statistics (${year})`,
+    intro: `Bluesky has ${n(stats.totals.totalUsers)} registered users as of ${formatDate(updated, locale)}. On an average day in ${monthLabel(latest.month)}, about ${n(latest.avgDailyPosters)} accounts posted at least once, publishing ${n(latest.avgDailyPosts)} posts and ${n(latest.avgDailyLikes)} likes.`,
+    users: "Registered users",
+    posts: "Total posts",
+    likes: "Total likes",
+    follows: "Total follows",
+    dailyPosters: `Daily posters (${monthLabel(latest.month)} avg.)`,
+    chartTitle: "Average daily posters by month",
+    chartAlt: "Bar chart of the average number of Bluesky accounts posting per day, by month",
+    tableTitle: "Monthly Bluesky activity",
+    month: "Month",
+    avgPosters: "Avg. daily posters",
+    avgPosts: "Avg. daily posts",
+    avgLikes: "Avg. daily likes",
+    avgFollows: "Avg. daily follows",
+    monthPosts: "Posts in month",
+    sourceTitle: "Source and method",
+    source: `Data comes from ${stats.source.name}, which indexes the whole Bluesky network from the public firehose. "Registered users" counts every account ever created, including inactive ones; "daily posters" counts accounts that published at least one post that day. Monthly figures are averages of complete days. Last updated ${formatDate(updated, locale)}.`,
+    faqTitle: "Bluesky statistics FAQ",
+    faq: [
+      {
+        question: "How many users does Bluesky have?",
+        answer: `Bluesky has ${n(stats.totals.totalUsers)} registered accounts as of ${formatDate(updated, locale)}, according to ${stats.source.name}. That counts every account ever created, not only active ones.`,
+      },
+      {
+        question: "How many people use Bluesky every day?",
+        answer: `In ${monthLabel(latest.month)}, an average of ${n(latest.avgDailyPosters)} accounts posted at least once per day, and ${n(latest.avgDailyPosts)} posts were published per day. People who only read or like are not included in the daily posters figure.`,
+      },
+      {
+        question: "Is Bluesky growing?",
+        answer: yearAgo
+          ? `Compared with ${monthLabel(yearAgo.month)}, average daily posters changed by ${change(latest.avgDailyPosters, yearAgo.avgDailyPosters)} and average daily posts by ${change(latest.avgDailyPosts, yearAgo.avgDailyPosts)} in ${monthLabel(latest.month)}. See the monthly table for the full trend.`
+          : "See the monthly table for the full trend.",
+      },
+    ],
+  },
+  ja: {
+    title: `Blueskyのユーザー数・統計（${year}年）`,
+    description: `Blueskyの利用者数は？${formatDate(updated, locale)}時点の登録ユーザー数は${n(stats.totals.totalUsers)}人、1日あたりの投稿者数は約${compact(latest.avgDailyPosters)}人。`,
+    heading: `Blueskyの統計（${year}年）`,
+    intro: `${formatDate(updated, locale)}時点で、Blueskyの登録ユーザー数は${n(stats.totals.totalUsers)}人です。${monthLabel(latest.month)}の1日平均では、約${n(latest.avgDailyPosters)}のアカウントが投稿し、投稿数は${n(latest.avgDailyPosts)}件、いいねは${n(latest.avgDailyLikes)}件でした。`,
+    users: "登録ユーザー数",
+    posts: "総投稿数",
+    likes: "総いいね数",
+    follows: "総フォロー数",
+    dailyPosters: `1日あたりの投稿者数（${monthLabel(latest.month)}平均）`,
+    chartTitle: "月別・1日あたりの平均投稿者数",
+    chartAlt: "Blueskyで1日に投稿したアカウント数の月別平均を示す棒グラフ",
+    tableTitle: "Blueskyの月別アクティビティ",
+    month: "月",
+    avgPosters: "1日平均投稿者数",
+    avgPosts: "1日平均投稿数",
+    avgLikes: "1日平均いいね数",
+    avgFollows: "1日平均フォロー数",
+    monthPosts: "月間投稿数",
+    sourceTitle: "データの出典と算出方法",
+    source: `データは${stats.source.name}（公開ファイアホースからBlueskyネットワーク全体をインデックスしているサービス）によるものです。「登録ユーザー数」は作成されたすべてのアカウント（非アクティブを含む）、「投稿者数」はその日に1件以上投稿したアカウントの数です。月別の数値は完了した日の平均です。最終更新：${formatDate(updated, locale)}。`,
+    faqTitle: "Blueskyの統計に関するよくある質問",
+    faq: [
+      {
+        question: "Blueskyのユーザー数は何人ですか？",
+        answer: `${stats.source.name}によると、${formatDate(updated, locale)}時点の登録アカウント数は${n(stats.totals.totalUsers)}です。これは作成されたすべてのアカウントの数で、アクティブなユーザーだけではありません。`,
+      },
+      {
+        question: "毎日Blueskyを使っている人は何人ですか？",
+        answer: `${monthLabel(latest.month)}には、1日平均${n(latest.avgDailyPosters)}のアカウントが1件以上投稿し、1日あたり${n(latest.avgDailyPosts)}件の投稿がありました。閲覧やいいねだけのユーザーは投稿者数に含まれません。`,
+      },
+      {
+        question: "Blueskyは成長していますか？",
+        answer: yearAgo
+          ? `${monthLabel(yearAgo.month)}と比べると、${monthLabel(latest.month)}の1日平均投稿者数は${change(latest.avgDailyPosters, yearAgo.avgDailyPosters)}、1日平均投稿数は${change(latest.avgDailyPosts, yearAgo.avgDailyPosts)}変化しました。詳しい推移は月別の表をご覧ください。`
+          : "詳しい推移は月別の表をご覧ください。",
+      },
+    ],
+  },
+}[locale];
+
+const tiles = [
+  { label: copy.users, value: n(stats.totals.totalUsers) },
+  { label: copy.dailyPosters, value: n(latest.avgDailyPosters) },
+  { label: copy.posts, value: compact(stats.totals.totalPosts) },
+  { label: copy.likes, value: compact(stats.totals.totalLikes) },
+  { label: copy.follows, value: compact(stats.totals.totalFollows) },
+];
+
+// Bar chart (inline SVG, no JS).
+const chartWidth = 960;
+const chartHeight = 280;
+const padding = { top: 16, right: 8, bottom: 28, left: 56 };
+const innerWidth = chartWidth - padding.left - padding.right;
+const innerHeight = chartHeight - padding.top - padding.bottom;
+const maxValue = Math.max(...monthly.map((row) => row.avgDailyPosters));
+const barWidth = innerWidth / monthly.length;
+const ticks = [0, 0.25, 0.5, 0.75, 1].map((ratio) => Math.round(maxValue * ratio));
+
+const crumbs = [
+  { name: t(locale, "breadcrumb.home"), path: l("/") },
+  { name: t(locale, "stats.nav"), path: l("/bluesky-statistics") },
+];
+
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    name: copy.heading,
+    description: copy.description,
+    inLanguage: locale,
+    url: absoluteUrl(l("/bluesky-statistics")),
+    dateModified: stats.updatedAt,
+    creator: { "@type": "Organization", name: SITE_NAME, url: `${SITE_URL}/` },
+    isBasedOn: stats.source.url,
+    temporalCoverage: `${monthly[0].month}/${latest.month}`,
+  },
+  breadcrumbJsonLd(crumbs),
+  faqJsonLd(copy.faq),
+];
+---
+
+<Layout title={copy.title} description={copy.description} jsonLd={jsonLd}>
+  <Breadcrumbs crumbs={crumbs} />
+
+  <Intro class="w-full">
+    <Fragment slot="title">{copy.heading}</Fragment>
+    <p class="max-w-3xl text-lg text-secondary text-pretty">{copy.intro}</p>
+  </Intro>
+
+  <dl class="grid grid-cols-2 gap-4 md:grid-cols-5">
+    {
+      tiles.map((tile) => (
+        <div class="flex flex-col gap-1 p-4 rounded-lg border">
+          <dt class="text-sm text-muted">{tile.label}</dt>
+          <dd class="text-2xl font-bold tabular-nums">{tile.value}</dd>
+        </div>
+      ))
+    }
+  </dl>
+
+  <section class="flex flex-col gap-4">
+    <h2 class="text-2xl font-bold lg:text-3xl">{copy.chartTitle}</h2>
+    <svg
+      viewBox={`0 0 ${chartWidth} ${chartHeight}`}
+      role="img"
+      aria-label={copy.chartAlt}
+      class="w-full h-auto text-muted"
+    >
+      {
+        ticks.map((tick) => {
+          const y = padding.top + innerHeight - (tick / maxValue) * innerHeight;
+          return (
+            <g>
+              <line x1={padding.left} x2={chartWidth - padding.right} y1={y} y2={y} stroke="currentColor" stroke-opacity="0.2" />
+              <text x={padding.left - 8} y={y + 4} text-anchor="end" font-size="12" fill="currentColor">
+                {compact(tick)}
+              </text>
+            </g>
+          );
+        })
+      }
+      {
+        monthly.map((row, index) => {
+          const height = (row.avgDailyPosters / maxValue) * innerHeight;
+          const x = padding.left + index * barWidth;
+          return (
+            <g>
+              <rect
+                x={x + barWidth * 0.15}
+                y={padding.top + innerHeight - height}
+                width={barWidth * 0.7}
+                height={height}
+                rx="2"
+                class="fill-primary"
+              >
+                <title>{`${monthLabel(row.month)}: ${n(row.avgDailyPosters)}`}</title>
+              </rect>
+              {row.month.endsWith("-01") && (
+                <text x={x + barWidth / 2} y={chartHeight - 8} text-anchor="middle" font-size="12" fill="currentColor">
+                  {row.month.slice(0, 4)}
+                </text>
+              )}
+            </g>
+          );
+        })
+      }
+    </svg>
+  </section>
+
+  <section class="flex flex-col gap-4">
+    <h2 class="text-2xl font-bold lg:text-3xl">{copy.tableTitle}</h2>
+    <div class="overflow-x-auto">
+      <table class="w-full text-left border-collapse tabular-nums">
+        <thead>
+          <tr class="border-b">
+            <th class="py-2 pr-4 font-semibold">{copy.month}</th>
+            <th class="py-2 pr-4 font-semibold text-right">{copy.avgPosters}</th>
+            <th class="py-2 pr-4 font-semibold text-right">{copy.avgPosts}</th>
+            <th class="py-2 pr-4 font-semibold text-right">{copy.avgLikes}</th>
+            <th class="py-2 pr-4 font-semibold text-right">{copy.avgFollows}</th>
+            <th class="py-2 font-semibold text-right">{copy.monthPosts}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            [...monthly].reverse().map((row) => (
+              <tr class="border-b">
+                <td class="py-2 pr-4 whitespace-nowrap">{monthLabel(row.month)}</td>
+                <td class="py-2 pr-4 text-right">{n(row.avgDailyPosters)}</td>
+                <td class="py-2 pr-4 text-right">{n(row.avgDailyPosts)}</td>
+                <td class="py-2 pr-4 text-right">{n(row.avgDailyLikes)}</td>
+                <td class="py-2 pr-4 text-right">{n(row.avgDailyFollows)}</td>
+                <td class="py-2 text-right">{n(row.totalPosts)}</td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="flex flex-col gap-3 max-w-3xl">
+    <h2 class="text-2xl font-bold lg:text-3xl">{copy.sourceTitle}</h2>
+    <p class="text-secondary text-pretty">
+      {copy.source}{" "}
+      <a href={stats.source.url} target="_blank" rel="noopener" class="underline hover:no-underline">
+        {stats.source.url}
+      </a>
+    </p>
+    <p class="text-secondary">
+      <a href={l("/guides/how-to-check-bluesky-user-count")} class="underline hover:no-underline">
+        {locale === "en" ? "How to check the Bluesky user count and your own stats →" : "Blueskyのユーザー数と自分の統計を確認する方法 →"}
+      </a>
+    </p>
+  </section>
+
+  <FaqList title={copy.faqTitle} faq={copy.faq} />
+</Layout>

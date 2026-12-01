@@ -1,16 +1,18 @@
 ---
-import slugify from "@sindresorhus/slugify";
 import Card from "~/components/ui/Card.astro";
-import type tools from "~/tools.json";
+import { type Locale, localizePath, t } from "~/i18n/ui";
+import { toolPath } from "~/lib/seo";
+import { type Tool, getToolText } from "~/lib/tools";
 
 type Props = {
-  tool: (typeof tools)[number];
+  tool: Tool;
+  locale?: Locale;
 };
 
-const { tool } = Astro.props as Props;
+const { tool, locale = "en" } = Astro.props as Props;
 
 let favicon: ImageMetadata | undefined = undefined;
-const importedImages = await import.meta.glob<{ default: ImageMetadata }>(
+const importedImages = import.meta.glob<{ default: ImageMetadata }>(
     "~/assets/favicons/tools/*.png"
 );
 
@@ -22,10 +24,9 @@ for (const imagePath of Object.keys(importedImages)) {
 ---
 
 <Card
-  href={`/tools/${slugify(tool.name, { decamelize: true })}`}
+  href={localizePath(toolPath(tool.name), locale)}
   name={tool.name}
-  description={tool.description}
+  description={getToolText(tool, locale).description}
   favicon={favicon}
-  buttonText="Read more"
+  buttonText={t(locale, "card.readMore")}
 />
-

@@ -1,0 +1,22 @@
+---
+import type { Faq } from "~/lib/seo";
+
+type Props = { faq: Faq[]; title: string };
+
+const { faq, title } = Astro.props;
+---
+
+<section class="flex flex-col gap-6 max-w-3xl">
+  <h2 class="text-2xl font-bold lg:text-3xl">{title}</h2>
+
+  <div class="flex flex-col divide-y border-y">
+    {
+      faq.map(({ question, answer }) => (
+        <div class="flex flex-col gap-2 py-5">
+          <h3 class="text-lg font-semibold">{question}</h3>
+          <p class="text-secondary text-pretty">{answer}</p>
+        </div>
+      ))
+    }
+  </div>
+</section>

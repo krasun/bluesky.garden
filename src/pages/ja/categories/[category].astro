@@ -1,0 +1,16 @@
+---
+import { toSlug } from "~/lib/seo";
+import { allCategories } from "~/lib/tools";
+import CategoryPage from "~/views/CategoryPage.astro";
+
+export function getStaticPaths() {
+  return allCategories.map((category) => ({
+    params: { category: toSlug(category.name) },
+    props: { category },
+  }));
+}
+
+const { category } = Astro.props;
+---
+
+<CategoryPage category={category} locale="ja" />

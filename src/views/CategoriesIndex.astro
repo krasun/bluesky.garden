@@ -1,0 +1,52 @@
+---
+import Breadcrumbs from "~/components/Breadcrumbs.astro";
+import Card from "~/components/ui/Card.astro";
+import Grid from "~/components/ui/Grid.astro";
+import Intro from "~/components/ui/Intro.astro";
+import { type Locale, localizePath, t } from "~/i18n/ui";
+import Layout from "~/layouts/Layout.astro";
+import { breadcrumbJsonLd, categoryPath } from "~/lib/seo";
+import { allCategories, getCategoryText, getToolsInCategory } from "~/lib/tools";
+
+type Props = { locale: Locale };
+const { locale } = Astro.props;
+const l = (path: string) => localizePath(path, locale);
+
+const crumbs = [
+  { name: t(locale, "breadcrumb.home"), path: l("/") },
+  { name: t(locale, "breadcrumb.categories"), path: l("/categories") },
+];
+---
+
+<Layout
+  title={t(locale, "categories.title")}
+  description={t(locale, "categories.description")}
+  jsonLd={[breadcrumbJsonLd(crumbs)]}
+>
+  <Breadcrumbs crumbs={crumbs} />
+
+  <Intro class="w-full">
+    <Fragment slot="title">{t(locale, "categories.heading")}</Fragment>
+  </Intro>
+
+  <Grid>
+    {
+      allCategories.map((category) => {
+        const text = getCategoryText(category, locale);
+        const toolCount = getToolsInCategory(category.name).length;
+        const count =
+          toolCount === 1
+            ? t(locale, "category.countOne")
+            : t(locale, "category.count", { count: toolCount });
+
+        return (
+          <Card
+            href={l(categoryPath(category.name))}
+            name={text.heading}
+            description={`${count}${locale === "en" ? ". " : "。"}${text.description}`}
+          />
+        );
+      })
+    }
+  </Grid>
+</Layout>

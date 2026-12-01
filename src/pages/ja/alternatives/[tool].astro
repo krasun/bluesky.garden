@@ -1,0 +1,14 @@
+---
+import { ALTERNATIVES_PAGE_LIMIT, allTools, getAlternatives, toolSlug } from "~/lib/tools";
+import AlternativesPage from "~/views/AlternativesPage.astro";
+
+export function getStaticPaths() {
+  return allTools
+    .filter((tool) => getAlternatives(tool, ALTERNATIVES_PAGE_LIMIT).length >= 3)
+    .map((tool) => ({ params: { tool: toolSlug(tool) }, props: { tool } }));
+}
+
+const { tool } = Astro.props;
+---
+
+<AlternativesPage tool={tool} locale="ja" />

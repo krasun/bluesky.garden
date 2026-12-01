@@ -1,0 +1,88 @@
+---
+import Breadcrumbs from "~/components/Breadcrumbs.astro";
+import ToolCard from "~/components/ToolCard.astro";
+import Card from "~/components/ui/Card.astro";
+import Grid from "~/components/ui/Grid.astro";
+import Intro from "~/components/ui/Intro.astro";
+import { type Locale, localizePath, t } from "~/i18n/ui";
+import Layout from "~/layouts/Layout.astro";
+import { getGuides } from "~/lib/guides";
+import { absoluteUrl, breadcrumbJsonLd, categoryPath, guidePath, toolPath } from "~/lib/seo";
+import { type Category, getCategoryText, getToolsInCategory } from "~/lib/tools";
+
+type Props = { category: Category; locale: Locale };
+const { category, locale } = Astro.props;
+const l = (path: string) => localizePath(path, locale);
+const text = getCategoryText(category, locale);
+
+const toolsInCategory = getToolsInCategory(category.name);
+
+const guides = (await getGuides(locale)).filter((guide) =>
+  category.relatedGuides.includes(guide.slug)
+);
+
+const crumbs = [
+  { name: t(locale, "breadcrumb.home"), path: l("/") },
+  { name: t(locale, "breadcrumb.categories"), path: l("/categories") },
+  { name: text.heading, path: l(categoryPath(category.name)) },
+];
+
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: text.heading,
+    description: text.description,
+    inLanguage: locale,
+    url: absoluteUrl(l(categoryPath(category.name))),
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: toolsInCategory.length,
+      itemListElement: toolsInCategory.map((tool, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: tool.name,
+        url: absoluteUrl(l(toolPath(tool.name))),
+      })),
+    },
+  },
+  breadcrumbJsonLd(crumbs),
+];
+---
+
+<Layout title={text.title} description={text.description} jsonLd={jsonLd}>
+  <Breadcrumbs crumbs={crumbs} />
+
+  <Intro class="w-full">
+    <Fragment slot="title">
+      {text.heading}
+      <span class="text-muted/50">({toolsInCategory.length})</span>
+    </Fragment>
+
+    <div class="flex flex-col gap-4 max-w-3xl text-lg text-secondary text-pretty">
+      {text.intro.map((paragraph) => <p>{paragraph}</p>)}
+    </div>
+  </Intro>
+
+  <Grid>
+    {toolsInCategory.map((tool) => <ToolCard tool={tool} locale={locale} />)}
+  </Grid>
+
+  {
+    guides.length > 0 && (
+      <section class="flex flex-col gap-6 sm:gap-4">
+        <h2 class="text-2xl font-bold lg:text-3xl">{t(locale, "tool.relatedGuides")}</h2>
+        <Grid>
+          {guides.map((guide) => (
+            <Card
+              href={l(guidePath(guide.slug))}
+              name={guide.data.title}
+              description={guide.data.description}
+              buttonText={t(locale, "card.readGuide")}
+            />
+          ))}
+        </Grid>
+      </section>
+    )
+  }
+</Layout>

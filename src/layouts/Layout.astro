@@ -1,26 +1,96 @@
 ---
 import Footer from "~/components/Footer.astro";
 import Navigation from "~/components/Navigation.astro";
+import {
+  DEFAULT_LOCALE,
+  HTML_LANG,
+  LOCALES,
+  OG_LOCALE,
+  getLocaleFromPath,
+  localizePath,
+  stripLocale,
+} from "~/i18n/ui";
+import { SITE_NAME, absoluteUrl } from "~/lib/seo";
 import "~/styles/styles.css";
 
 type Props = {
+  /** Full document title, used as-is. */
   title: string;
+  description: string;
+  /** Absolute or root-relative image URL for social cards. Defaults to the page's generated OG image. */
+  image?: string;
+  ogType?: "website" | "article";
+  noindex?: boolean;
+  /** Whether the page exists in every locale (adds hreflang alternates). */
+  translated?: boolean;
+  jsonLd?: Record<string, unknown>[];
 };
 
-const { title } = Astro.props;
+const {
+  title,
+  description,
+  image,
+  ogType = "website",
+  noindex = false,
+  translated = true,
+  jsonLd = [],
+} = Astro.props;
+
+const pathname = Astro.url.pathname.replace(/\.html$/, "").replace(/\/$/, "") || "/";
+const locale = getLocaleFromPath(pathname);
+const basePath = stripLocale(pathname);
+const canonical = absoluteUrl(pathname);
+
+const alternates = translated
+  ? LOCALES.map((alternateLocale) => ({
+      locale: alternateLocale,
+      href: absoluteUrl(localizePath(basePath, alternateLocale)),
+    }))
+  : [];
+
+const otherLocale = locale === "en" ? "ja" : "en";
+const switchPath = translated ? localizePath(basePath, otherLocale) : localizePath("/", otherLocale);
+
+const ogImagePath = `/og${pathname === "/" ? "/index" : pathname}.png`;
+const imageUrl = new URL(image ?? ogImagePath, Astro.site).toString();
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang={HTML_LANG[locale]}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width" />
-    <meta
-      name="description"
-      content="An open directory of Bluesky applications, tools, and resources."
-    />
 
-    <title>{title} — Bluesky.Garden</title>
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
+    {
+      !noindex &&
+        alternates.map((alternate) => (
+          <link rel="alternate" hreflang={HTML_LANG[alternate.locale]} href={alternate.href} />
+        ))
+    }
+    {
+      !noindex && alternates.length > 0 && (
+        <link
+          rel="alternate"
+          hreflang="x-default"
+          href={absoluteUrl(localizePath(basePath, DEFAULT_LOCALE))}
+        />
+      )
+    }
+
+    <meta property="og:site_name" content={SITE_NAME} />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:locale" content={OG_LOCALE[locale]} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    {!noindex && <meta property="og:url" content={canonical} />}
+    {!noindex && <meta property="og:image" content={imageUrl} />}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    {!noindex && <meta name="twitter:image" content={imageUrl} />}
 
     <link rel="preconnect" href="https://rsms.me/" />
     <link rel="stylesheet" href="https://rsms.me/inter/inter.css" />
@@ -32,6 +102,12 @@ const { title } = Astro.props;
 
     <link rel="sitemap" href="/sitemap-index.xml" />
 
+    {
+      jsonLd.map((data) => (
+        <script type="application/ld+json" set:html={JSON.stringify(data)} />
+      ))
+    }
+
     <script
       is:inline
       src="https://api.pirsch.io/pa.js"
@@ -42,7 +118,7 @@ const { title } = Astro.props;
   <body
     class="flex flex-col gap-12 px-6 pt-4 pb-8 min-h-screen max-w-6xl mx-auto bg-background text-foreground md:px-8 md:gap-16 lg:gap-20"
   >
-    <Navigation />
+    <Navigation alternatePath={switchPath} />
     <slot />
     <Footer />
   </body>

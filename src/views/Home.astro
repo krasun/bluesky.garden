@@ -1,0 +1,154 @@
+---
+import ToolCard from "~/components/ToolCard.astro";
+import Button from "~/components/ui/Button.astro";
+import Card from "~/components/ui/Card.astro";
+import Grid from "~/components/ui/Grid.astro";
+import Intro from "~/components/ui/Intro.astro";
+import stats from "~/data/bluesky-stats.json";
+import { type Locale, formatNumber, localizePath, t } from "~/i18n/ui";
+import Layout from "~/layouts/Layout.astro";
+import { getGuides } from "~/lib/guides";
+import { SITE_NAME, SITE_URL, categoryPath, guidePath } from "~/lib/seo";
+import {
+  ALL_TOOLS_CATEGORY,
+  ARCHIVED_CATEGORY,
+  activeTools,
+  allCategories,
+  archivedTools,
+  getCategoryText,
+  getToolsInCategory,
+} from "~/lib/tools";
+
+import recommendations from "~/recommendations.json";
+
+type Props = { locale: Locale };
+const { locale } = Astro.props;
+const l = (path: string) => localizePath(path, locale);
+
+const guides = (await getGuides(locale)).sort(
+  (a, b) => b.data.publishedAt.getTime() - a.data.publishedAt.getTime()
+);
+
+const listedCategories = allCategories.filter(
+  ({ name }) => name !== ARCHIVED_CATEGORY && name !== ALL_TOOLS_CATEGORY
+);
+
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: SITE_NAME,
+    url: `${SITE_URL}${l("/") === "/" ? "/" : l("/")}`,
+    inLanguage: locale,
+    description: t(locale, "home.description", { count: activeTools.length }),
+  },
+];
+---
+
+<Layout
+  title={t(locale, "home.title")}
+  description={t(locale, "home.description", { count: activeTools.length })}
+  jsonLd={jsonLd}
+>
+  <Intro>
+    <Fragment slot="title">
+      {t(locale, "home.heading.before")}
+      <span class="underline text-primary">Bluesky</span>
+      {t(locale, "home.heading.after")}
+    </Fragment>
+  </Intro>
+
+  {
+    locale === "en" && (
+      <div class="flex flex-col gap-6 sm:gap-4">
+        {recommendations.map((recommendation) => (
+          <a
+            href={recommendation.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`Read more about ${recommendation.title}`}
+            class="relative flex flex-wrap items-center gap-x-4 gap-y-2 group w-fit"
+          >
+            <div>
+              <strong class="text-medium">&ldquo;{recommendation.title}&rdquo;</strong>
+              <span class="text-muted whitespace-nowrap">— by {recommendation.author}</span>
+            </div>
+            <span class="underline group-hover:no-underline">Read more →</span>
+          </a>
+        ))}
+      </div>
+    )
+  }
+
+  {
+    listedCategories.map((category) => {
+      const text = getCategoryText(category, locale);
+      const toolsInCategory = getToolsInCategory(category.name);
+
+      return (
+        <div class="flex flex-col gap-6 sm:gap-4">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <h2 class="text-2xl font-bold lg:text-3xl">
+              {text.heading}
+              <span class="text-muted/50">({toolsInCategory.length})</span>
+            </h2>
+
+            <a href={l(categoryPath(category.name))}>
+              <Button variant="primary">{t(locale, "home.viewAll")}</Button>
+            </a>
+          </div>
+
+          <Grid>
+            {toolsInCategory.slice(0, 3).map((tool) => (
+              <ToolCard tool={tool} locale={locale} />
+            ))}
+          </Grid>
+        </div>
+      );
+    })
+  }
+
+  {
+    guides.length > 0 && (
+      <div class="flex flex-col gap-6 sm:gap-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <h2 class="text-2xl font-bold lg:text-3xl">{t(locale, "home.guides")}</h2>
+          <a href={l("/guides")}>
+            <Button variant="primary">{t(locale, "home.viewAll")}</Button>
+          </a>
+        </div>
+
+        <Grid>
+          {guides.slice(0, 6).map((guide) => (
+            <Card
+              href={l(guidePath(guide.slug))}
+              name={guide.data.title}
+              description={guide.data.description}
+              buttonText={t(locale, "card.readGuide")}
+            />
+          ))}
+        </Grid>
+      </div>
+    )
+  }
+
+  <div class="flex flex-col gap-2 text-muted">
+    <p>
+      <a href={l("/bluesky-statistics")} class="underline hover:no-underline text-foreground">
+        {t(locale, "home.stats")}
+      </a>: {t(locale, "home.stats.text", { users: formatNumber(stats.totals.totalUsers, locale) })}
+    </p>
+    {
+      archivedTools.length > 0 && (
+        <p>
+          {t(locale, "home.archived.before")}{" "}
+          <a href={l(categoryPath(ARCHIVED_CATEGORY))} class="underline hover:no-underline">
+            {t(locale, "home.archived.link", { count: archivedTools.length })}
+          </a>
+          {locale === "en" ? " " : ""}
+          {t(locale, "home.archived.after")}
+        </p>
+      )
+    }
+  </div>
+</Layout>

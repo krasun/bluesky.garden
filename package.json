@@ -9,7 +9,9 @@
     "preview": "astro preview",
     "astro": "astro",
     "generate-screenshots": "tsx src/scripts/generate-screenshots.ts",
-    "process-tools": "tsx src/scripts/process-tools.ts"
+    "process-tools": "tsx src/scripts/process-tools.ts",
+    "update-stats": "tsx src/scripts/update-stats.ts",
+    "generate-og-images": "tsx src/scripts/generate-og-images.ts"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.4",
@@ -24,6 +26,8 @@
   "devDependencies": {
     "@biomejs/biome": "1.9.4",
     "@types/node": "^22.10.1",
-    "tsx": "^4.19.2"
+    "tsx": "^4.19.2",
+    "satori": "^0.12.1",
+    "@resvg/resvg-js": "^2.6.2"
   }
 }

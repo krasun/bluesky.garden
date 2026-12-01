@@ -1,0 +1,1352 @@
+{
+  "airview": {
+    "description": "Bluesky向けの投稿管理・アナリティクスツールです。",
+    "faq": [
+      {
+        "question": "Airviewとは何ですか？",
+        "answer": "Airviewは、Blueskyの予約投稿やアカウントのパフォーマンス確認ができる、投稿管理・アナリティクスツールです。"
+      },
+      {
+        "question": "Airviewは現在も利用できますか？",
+        "answer": "最終確認時点では、AirviewのWebサイトのドメインが名前解決できない状態だったため、サービスはすでに提供されていない可能性があります。"
+      }
+    ]
+  },
+  "bcounter": {
+    "description": "Blueskyのユーザー数をほぼリアルタイムで表示するカウンターです。",
+    "faq": [
+      {
+        "question": "Bcounterとは何ですか？",
+        "answer": "Bcounterは、Blueskyの総ユーザー数をほぼリアルタイムで表示するカウンターです。前回の更新以降の推定増加数や、1秒あたりのユーザー増加率も表示されます。"
+      },
+      {
+        "question": "Bcounterはどこからデータを取得していますか？",
+        "answer": "BcounterはJaz氏のBluesky統計（bsky.jazco.dev）をデータソースとしており、約1分ごとに更新されます。"
+      },
+      {
+        "question": "Bcounterは誰が作ったのですか？",
+        "answer": "BcounterはBlueskyユーザーのnatalie.shが作成したもので、Theo氏による以前のユーザー数カウンターに着想を得ています。"
+      },
+      {
+        "question": "Bcounterの数値は正確ですか？",
+        "answer": "現在サイト上には、上流のデータソースの問題により表示される数値が不正確な場合があるという注意書きが表示されています。カウントは推定値として扱ってください。"
+      }
+    ]
+  },
+  "blue-peers": {
+    "description": "アクティブなBlueskyユーザーを見つけて交流するためのChrome拡張機能です。",
+    "faq": [
+      {
+        "question": "BluePeersとは何ですか？",
+        "answer": "BluePeersは、アクティブなBlueskyユーザーを見つけて交流できるように設計されたChrome拡張機能です。"
+      },
+      {
+        "question": "BluePeersは現在も利用できますか？",
+        "answer": "最終確認時点では、BluePeersのWebサイトのドメインが名前解決できない状態だったため、拡張機能はすでにメンテナンスされていないか、提供されていない可能性があります。"
+      }
+    ]
+  },
+  "bluesky-analytics": {
+    "description": "Blueskyプロフィールのフォロワー数を記録するシンプルなトラッカーです。",
+    "faq": [
+      {
+        "question": "Bluesky Analyticsとは何ですか？",
+        "answer": "Bluesky Analyticsは、Blueskyプロフィールのフォロワー数の推移を表示するシンプルなフォロワートラッカーです。"
+      },
+      {
+        "question": "Bluesky Analyticsは現在利用できますか？",
+        "answer": "最終確認時点では、Bluesky AnalyticsのWebサイトがサーバーエラーを返していたため、サービスが一時的に利用できない可能性があります。"
+      }
+    ]
+  },
+  "bluesky-banner": {
+    "description": "フォロワーの増加状況をBlueskyのバナーに直接表示します。",
+    "faq": [
+      {
+        "question": "Bluesky Bannerとは何ですか？",
+        "answer": "Bluesky Bannerは、フォロワーの増加状況をBlueskyプロフィールのバナーに直接表示するツールです。"
+      },
+      {
+        "question": "Bluesky Bannerは現在も利用できますか？",
+        "answer": "最終確認時点では、Bluesky BannerのWebサイトのドメインが名前解決できない状態だったため、サービスはすでに提供されていない可能性があります。"
+      }
+    ]
+  },
+  "bluesky-by-the-second": {
+    "description": "Blueskyのデータをリアルタイムで可視化するツールです。",
+    "faq": [
+      {
+        "question": "Bluesky by the secondとは何ですか？",
+        "answer": "Bluesky by the secondは、Blueskyネットワーク上のアクティビティをリアルタイムで可視化するダッシュボードです。投稿、いいね、フォロー、画像のアップロード、プロフィールの更新、ハッシュタグの利用状況などを表示します。"
+      },
+      {
+        "question": "Bluesky by the secondはどこからデータを取得していますか？",
+        "answer": "Blueskyの公開ネットワークイベントフィードであるJetstreamに接続しているため、ユーザーのアカウントデータを必要とせずにライブのアクティビティを表示できます。"
+      },
+      {
+        "question": "Bluesky by the secondを使うにはログインが必要ですか？",
+        "answer": "ログインは不要です。ダッシュボードはブラウザ上で動作し、ページを開くとBlueskyのライブ指標が表示されます。なお、サイトによると広告ブロッカーが一部データの読み込みを妨げる場合があります。"
+      }
+    ]
+  },
+  "bluesky-copilot": {
+    "description": "過去の投稿をもとにAIが投稿を生成。Blueskyのアナリティクスと予約投稿にも対応しています。",
+    "faq": [
+      {
+        "question": "Bluesky Copilotとは何ですか？",
+        "answer": "Bluesky Copilotは、過去の投稿や文体をもとに新しいBluesky投稿を提案するAIツールです。プロフィールのトピック、トーン、感情傾向、反応の良かった投稿の分析も行います。"
+      },
+      {
+        "question": "Bluesky Copilotを使うには登録が必要ですか？",
+        "answer": "過去1週間分を対象とした基本的なプロフィール分析は登録不要で利用できます。ログインすると、さらに多くの投稿案の生成や予約投稿が使えるようになります。"
+      },
+      {
+        "question": "Bluesky Copilotで予約投稿はできますか？",
+        "answer": "はい。ログインしたユーザーは、画像付きの投稿や返信を含むBluesky投稿を、指定した時刻に予約できます。"
+      },
+      {
+        "question": "Bluesky CopilotはAIエージェントと連携できますか？",
+        "answer": "はい。Claude Code、Claude Desktop、その他のMCPクライアント向けの連携を提供しており、Blueskyアカウントごとに1つのAPIキーを使用します。"
+      }
+    ]
+  },
+  "bluesky-counter": {
+    "description": "Blueskyプロフィールのフォロワー数を記録するシンプルなトラッカーです。",
+    "faq": [
+      {
+        "question": "Bluesky Counterとは何ですか？",
+        "answer": "Bluesky Counterは、Blueskyのフォロワーの増加を時系列で記録する無料のアナリティクスツールです。1日ごとの新規フォロワー数や総増加数を確認できます。"
+      },
+      {
+        "question": "Bluesky Counterは無料ですか？",
+        "answer": "はい。フォロワートラッカーは無料のBlueskyアナリティクスとして提供されています。有料オプションとして掲載されているのは、サイト内の注目プロフィール一覧への掲載枠（別サービス）のみです。"
+      },
+      {
+        "question": "Bluesky Counterの使い始め方は？",
+        "answer": "ハンドルを入力してBlueskyアカウントを連携すると、フォロワーの記録が始まります。"
+      },
+      {
+        "question": "Bluesky Counterにはどんな機能がありますか？",
+        "answer": "7日間から全期間までの範囲で、日別・週別・月別にまとめたフォロワー増加グラフを表示できます。グラフはPNGでダウンロードでき、ワンクリックでBlueskyに投稿することも可能です。ScriptableによるiOSウィジェットも利用できます。"
+      }
+    ]
+  },
+  "bluesky-feed-creator": {
+    "description": "ノーコードでBlueskyのフィードを作成・カスタマイズできるツールです。",
+    "faq": [
+      {
+        "question": "Bluesky Feed Creatorとは何ですか？",
+        "answer": "Bluesky Feed Creatorは、ハッシュタグ、絵文字、キーワード検索をもとにBlueskyのカスタムフィードを作れるノーコードサービスです。正規表現ではなくワイルドカードでマッチングを指定します。"
+      },
+      {
+        "question": "Bluesky Feed Creatorにはどうやって登録しますか？",
+        "answer": "Blueskyアカウントで登録します。登録後は、条件に合う投稿がBlueskyからリアルタイムで取得され、フィードに追加されます。"
+      },
+      {
+        "question": "Bluesky Feed Creatorの運営資金はどうなっていますか？",
+        "answer": "ユーザーの支援で運営され、広告はないとしています。フィードの閲覧者は、フィード所有者のサブスクリプション費用に充てる寄付ができます。プランの詳細は料金ページに掲載されています。"
+      },
+      {
+        "question": "Bluesky Feed Creatorにはどんなフィルター機能がありますか？",
+        "answer": "自動モデレーションルール、固定投稿、画像のみ・メディアのフィルター、承認済みユーザー・リスト・スターターパックへの限定、条件に合う投稿の人による確認（任意）などを設定できます。"
+      }
+    ]
+  },
+  "bluesky-handle-directory": {
+    "description": "BlueskyのハンドルをTLD別にまとめたディレクトリです。",
+    "faq": [
+      {
+        "question": "Bluesky Handle Directoryとは何ですか？",
+        "answer": "Bluesky Handle Directoryは、独自ドメインのハンドルを使っているBlueskyアカウントを、.com、.social、.euなどのトップレベルドメイン別に一覧化し、それぞれのハンドル数を表示するディレクトリです。"
+      },
+      {
+        "question": "Bluesky Handle Directoryは誰が運営していますか？",
+        "answer": "Jakub Suder（mackuba.eu）氏が運営するサードパーティのプロジェクトで、Bluesky PBCとは関係ありません。"
+      },
+      {
+        "question": "このディレクトリはどこからデータを取得していますか？",
+        "answer": "bsky.networkなどのAT Protocolリレーサーバーと、PLCディレクトリ（plc.directory）の公開データを利用しています。"
+      },
+      {
+        "question": "自分のハンドルをディレクトリから削除するには？",
+        "answer": "該当するアカウントから、Bluesky上の運営者（mackuba.eu）に連絡してください。削除されたアカウントはブロックリストに追加され、以後新しいデータは記録されません。"
+      }
+    ]
+  },
+  "blue-sky-image-bg-framer": {
+    "description": "Blueskyの画像にグラデーション背景を追加するブラウザ拡張機能です。",
+    "faq": [
+      {
+        "question": "BlueSky Image BG Framerとは何ですか？",
+        "answer": "BlueSky Image BG Framerは、Blueskyで投稿を作成しながら、サイトを離れずに画像へグラデーション背景を追加できるChrome拡張機能です。"
+      },
+      {
+        "question": "BlueSky Image BG Framerはどのように使いますか？",
+        "answer": "インストール後、Blueskyの画面に追加される画像アイコンをクリックし、画像を読み込んでグラデーション背景を適用します。"
+      },
+      {
+        "question": "BlueSky Image BG Framerはどのブラウザに対応していますか？",
+        "answer": "Google Chrome向けにChrome ウェブストアで配布されています。"
+      },
+      {
+        "question": "BlueSky Image BG Framerはデータを収集しますか？",
+        "answer": "Chrome ウェブストアの掲載情報によると、開発者はこの拡張機能がユーザーデータを収集・使用しないと明記しています。"
+      }
+    ]
+  },
+  "bluesky-keywords": {
+    "description": "Blueskyでキーワードを追跡し、トレンドを見つけるツールです。",
+    "faq": [
+      {
+        "question": "Bluesky Keywordsとは何ですか？",
+        "answer": "Bluesky Keywordsは、Bluesky上の会話でキーワードを追跡し、トレンドを見つけるためのツールです。"
+      },
+      {
+        "question": "Bluesky Keywordsは現在も利用できますか？",
+        "answer": "最終確認時点では、Bluesky KeywordsのWebサイトのドメインが名前解決できない状態だったため、サービスはすでに提供されていない可能性があります。"
+      }
+    ]
+  },
+  "bluesky-labelers": {
+    "description": "投稿やアカウントにラベルを付けるモデレーションサービス「ラベラー」のディレクトリです。各ラベラーのラベル例も確認できます。",
+    "faq": [
+      {
+        "question": "Bluesky Labelersとは何ですか？",
+        "answer": "Bluesky Labelersは、Blueskyのコンテンツやユーザーを分類するモデレーションサービス「ラベラー」のディレクトリです。各項目にはラベラーの名前、ハンドル、説明、付与するラベルの例が表示されます。"
+      },
+      {
+        "question": "Blueskyのラベラーとは何ですか？",
+        "answer": "ラベルはBlueskyのコンテンツやユーザーを分類する仕組みで、ラベラーはそのラベルを付与する独立したサービスです。Blueskyでラベラーをサブスクライブすると、そのラベルを表示したりフィルターしたりできます。"
+      },
+      {
+        "question": "Bluesky Labelersに掲載されているラベラーをサブスクライブするには？",
+        "answer": "Blueskyでラベラーのプロフィールからサブスクライブします。ラベルを受け取るにはラベラーにいいねする、など独自の手順を設けているラベラーもあります。"
+      },
+      {
+        "question": "自分でラベラーを作ることはできますか？",
+        "answer": "はい。サイトでは、自分でBlueskyのラベラーを作りたい人向けに、GitHub上のラベラースターターキットへのリンクが紹介されています。"
+      }
+    ]
+  },
+  "bluesky-meter": {
+    "description": "連続投稿日数も記録できる、シンプルなアナリティクスツールです。",
+    "faq": [
+      {
+        "question": "Bluesky Meterとは何ですか？",
+        "answer": "Bluesky Meterは、任意のBlueskyアカウントのリアルタイム統計を表示するWebベースのアナリティクスツールです。ハンドルを入力すると、日々のアクティビティ表示を含むそのアカウントの指標を確認できます。"
+      },
+      {
+        "question": "Bluesky Meterは無料ですか？",
+        "answer": "はい。サイトによると、Bluesky Meterのすべての機能を無料で利用できます。"
+      },
+      {
+        "question": "Bluesky Meterを使うには登録やログインが必要ですか？",
+        "answer": "いいえ。サイトによると登録は不要で、Blueskyのハンドルを入力するだけで使えます。"
+      },
+      {
+        "question": "Bluesky Meterで自分以外のアカウントも調べられますか？",
+        "answer": "はい。Bluesky Meterでは、自分のアカウントだけでなく、任意のBlueskyユーザーの指標を確認できます。"
+      },
+      {
+        "question": "Bluesky Meterの連続投稿（ストリーク）機能とは？",
+        "answer": "アカウントがBlueskyに何日連続で投稿しているかを記録する機能で、ヒートマップで投稿の継続状況を時系列で確認できます。ストリークは画像としてダウンロードして共有できます。"
+      }
+    ]
+  },
+  "bluesky-packs": {
+    "description": "Blueskyのスターターパックを作成・管理するツールです。",
+    "faq": [
+      {
+        "question": "Bluesky Packsとは何ですか？",
+        "answer": "Bluesky Packsは、Blueskyのスターターパックを作成・管理するツールとして掲載されていました。"
+      },
+      {
+        "question": "Bluesky Packsは現在も利用できますか？",
+        "answer": "2026年11月時点で、blueskypacks.comのドメインはパーキングページにリダイレクトされており、ツールは稼働していないようです。"
+      }
+    ]
+  },
+  "bluesky-roast": {
+    "description": "AIがあなたの公開Bluesky投稿をもとに、ステータスや必殺技、ちょっとしたイジりネタ入りのコレクションカードを作ります。",
+    "faq": [
+      {
+        "question": "Bluesky Roastとは何ですか？",
+        "answer": "Bluesky Roastは、AIがあなたの公開Bluesky投稿を分析し、クラス、レアリティ、ステータス、必殺技、そしてあなたをちょっとイジるジョーク入りのコレクションカードに変えるWebアプリです。"
+      },
+      {
+        "question": "Bluesky Roastを使うにはログインが必要ですか？",
+        "answer": "はい。Blueskyアカウントでサインインします。サイトによると、自分のカードを作れるのは本人だけです。"
+      },
+      {
+        "question": "Bluesky Roastの「Sky」とは何ですか？",
+        "answer": "生成された各カードは「Sky」と呼ばれる共有マップ上の島になり、自分と似た投稿スタイルの他のBlueskyユーザーを確認できます。"
+      },
+      {
+        "question": "Bluesky Roastに有料オプションはありますか？",
+        "answer": "サイトでは、1週間4.99ドルの有料プロモーション「Featured Spot」が提供されています。カード作成の料金については記載がありません。"
+      }
+    ]
+  },
+  "bluesky-scheduler": {
+    "description": "Blueskyの投稿を下書き・予約投稿できるツールです。",
+    "faq": [
+      {
+        "question": "Bluesky Schedulerとは何ですか？",
+        "answer": "Bluesky Schedulerは、Blueskyの投稿を下書きして予約投稿するツールとして掲載されていました。"
+      },
+      {
+        "question": "Bluesky Schedulerは現在も利用できますか？",
+        "answer": "2026年11月時点で、blueskyscheduler.comのドメインはパーキングページにリダイレクトされており、ツールは稼働していないようです。"
+      }
+    ]
+  },
+  "bluesky-social-profile-statistics": {
+    "description": "Blueskyプロフィールのさまざまな統計を記録するツールです。",
+    "faq": [
+      {
+        "question": "Bluesky Social Profile Statisticsとは何ですか？",
+        "answer": "Bluesky Social Profile Statistics（bstat.app）は、Blueskyプロフィールのフォロワー数、フォロー数、投稿数、いいね数、ブロック数などの統計と、新規フォロワーなどの日ごとの変化を記録するWebサイトです。"
+      },
+      {
+        "question": "bstat.appのデータはどのくらいの頻度で更新されますか？",
+        "answer": "サイトによると、統計は1日1回、02:00 GMTに更新されます。"
+      },
+      {
+        "question": "bstat.appに自分のBlueskyプロフィールを追加できますか？",
+        "answer": "サイトには記録対象のプロフィール一覧が表示され、並べ替えや検索ができます。プロフィールを追加するにはサインインが必要です。"
+      }
+    ]
+  },
+  "bluesky-stats": {
+    "description": "Blueskyの統計やランキングを確認できるツールです。",
+    "faq": [
+      {
+        "question": "Bluesky Statsとは何ですか？",
+        "answer": "Bluesky Statsは、VQVサイト内のページで、ユーザー数、総投稿数、総フォロー数、総いいね数、増加率など、Bluesky全体の統計カウンターを表示します。"
+      },
+      {
+        "question": "Bluesky Statsはどこからデータを取得していますか？",
+        "answer": "ページによると、データは@jaz.bsky.socialによるbsky statsプロジェクトのもので、VQV Statsが表示しています。"
+      },
+      {
+        "question": "VQVにはBluesky Stats以外に何がありますか？",
+        "answer": "VQVサイトには、Blueskyのランキングページ、ブロック数上位のリスト、その他のBlueskyツールへのリンクもあります。"
+      }
+    ]
+  },
+  "bluesky-utils": {
+    "description": "Blueskyをもっと便利に使うためのツールキットです。",
+    "faq": [
+      {
+        "question": "Bluesky Utilsとは何ですか？",
+        "answer": "Bluesky Utilsは、Blueskyユーザー向けのアナリティクスツールキットとして掲載されていました。"
+      },
+      {
+        "question": "Bluesky Utilsは現在も利用できますか？",
+        "answer": "確認時点ではWebサイトにアクセスできなかったため、ツールはすでに提供されていない可能性があります。"
+      }
+    ]
+  },
+  "bluesky-wrapped-madeby-olof": {
+    "description": "Spotify WrappedのBluesky版です。コミュニティ製のツールで、人気だった投稿や投稿の傾向、1年間よく交流した人たちを振り返れます。ハイライトはリンクやダウンロード画像で共有可能。ログインは不要です。",
+    "faq": [
+      {
+        "question": "Bluesky Wrapped MadebyOlofとは何ですか？",
+        "answer": "Spotify Wrappedに似た、Blueskyの1年を振り返るツールです。人気の投稿、投稿の傾向、エンゲージメントのグラフ、よく交流した人などを表示します。"
+      },
+      {
+        "question": "Bluesky Wrappedを使うにはログインが必要ですか？",
+        "answer": "いいえ。Blueskyのハンドルを入力するだけでよく、パスワードは不要です。公開されているBlueskyのデータをもとに動作します。"
+      },
+      {
+        "question": "Bluesky Wrappedの結果はどうやって共有できますか？",
+        "answer": "結果の公開リンクを共有するか、まとめ画像をダウンロードできます。"
+      },
+      {
+        "question": "Bluesky Wrappedはどの年に対応していますか？",
+        "answer": "2025年と2026年から選べます。今年分は現時点までのアクティビティが対象です。"
+      }
+    ]
+  },
+  "bluesky-bot": {
+    "description": "Blueskyボット用の無料ハンドルを取得でき、検索可能なディレクトリでボットを探せます。",
+    "faq": [
+      {
+        "question": "Bluesky.botとは何ですか？",
+        "answer": "Bluesky.botは、Blueskyのボットアカウントに name.bluesky.bot 形式の無料ハンドルを提供するサービスです。デフォルトのbsky.socialの名前を置き換え、そのアカウントがボットであることを示します。また、希望者のみが掲載される検索可能なボットディレクトリも運営しています。"
+      },
+      {
+        "question": "Bluesky.botは無料ですか？",
+        "answer": "はい。ハンドルは無料で、サービスは寄付によって運営されています。また、データを広告に利用しないとしています。"
+      },
+      {
+        "question": "bluesky.botのハンドルを使うのにDNSの設定は必要ですか？",
+        "answer": "いいえ。ハンドルはワンクリックで取得でき、配信と認証はサービス側で行われるため、DNSレコードを編集する必要はありません。"
+      },
+      {
+        "question": "Bluesky.botにBlueskyのパスワードを渡す必要がありますか？",
+        "answer": "いいえ。ハンドルの取得にはOAuthによるBlueskyアカウントでのサインインが必要ですが、サイトがパスワードを受け取ることはありません。ディレクトリの閲覧にはサインインは不要です。"
+      },
+      {
+        "question": "1つのアカウントで複数のボットを管理できますか？",
+        "answer": "はい。1つの作成者アカウントで、それぞれ独自のハンドルを持つ複数のボットを管理でき、ハンドルはいつでも解放できます。"
+      }
+    ]
+  },
+  "bluesky-audit": {
+    "description": "Blueskyの統計を確認・共有できるアナリティクスツールです。",
+    "faq": [
+      {
+        "question": "BlueskyAuditとは何ですか？",
+        "answer": "BlueskyAuditは、BlueskyプロフィールにBlueskyScoreと呼ばれるスコアを付け、パーソナライズされたアドバイスを提供するWebツールです。"
+      },
+      {
+        "question": "BlueskyAuditは無料ですか？",
+        "answer": "はい。サイトではBlueskyAuditを無料ツールとして紹介しています。"
+      },
+      {
+        "question": "BlueskyAuditはBluesky公式のサービスですか？",
+        "answer": "いいえ。サイトでは制作者としてコミュニティを挙げており、Bluesky公式のサービスとは称していません。"
+      },
+      {
+        "question": "BlueskyAuditで何がわかりますか？",
+        "answer": "プロフィールのBlueskyScoreと、プロフィールを改善するためのパーソナライズされたアドバイスが得られます。"
+      }
+    ]
+  },
+  "blue-sky-feed-generator": {
+    "description": "Bluesky向けのカスタムフィード生成ツールです。",
+    "faq": [
+      {
+        "question": "BlueSkyFeedGeneratorとは何ですか？",
+        "answer": "BlueSkyFeedGeneratorは、Blueskyのカスタムフィードを作成するためのサードパーティ製ツールです。"
+      },
+      {
+        "question": "BlueSkyFeedGeneratorは現在利用できますか？",
+        "answer": "最終確認時点では、BlueSkyFeedGeneratorのWebサイトが応答していなかったため、サービスは一時的または恒久的に利用できない可能性があります。"
+      }
+    ]
+  },
+  "blue-sky-score": {
+    "description": "自分や他のユーザーのプロフィールのBlueSkyスコアを確認できます。",
+    "faq": [
+      {
+        "question": "BlueSkyScoreとは何ですか？",
+        "answer": "BlueSkyScoreは、自分のBlueskyプロフィールや他の任意のBlueskyプロフィールのスコアを確認できるサードパーティ製のWebツールです。"
+      },
+      {
+        "question": "BlueSkyScoreは現在利用できますか？",
+        "answer": "最終確認時点では、BlueSkyScoreのWebサイトが応答していなかったため、ツールは一時的または恒久的に利用できない可能性があります。"
+      }
+    ]
+  },
+  "bluestream": {
+    "description": "Bluesky用のRSSフィード生成ツールです。",
+    "faq": [
+      {
+        "question": "Bluestreamとは何ですか？",
+        "answer": "Bluestreamは、BlueskyアカウントからRSSフィードを生成するツールとして掲載されていました。"
+      },
+      {
+        "question": "Bluestreamは現在も利用できますか？",
+        "answer": "2026年11月時点で、bluestream.deno.devのアドレスは名前解決できなくなっており、ツールは稼働していないようです。"
+      }
+    ]
+  },
+  "blueview": {
+    "description": "Blueskyでの存在感を分析するアナリティクスツールです。",
+    "faq": [
+      {
+        "question": "Blueviewとは何ですか？",
+        "answer": "Blueviewは、Bluesky上での自分の存在感を調べて分析できるWebベースのアナリティクスツールです。"
+      },
+      {
+        "question": "BlueviewはBluesky公式のアプリですか？",
+        "answer": "いいえ。BlueviewはBluesky上に構築された、独立したサードパーティ製ツールです。"
+      },
+      {
+        "question": "Blueviewはサインインせずに使えますか？",
+        "answer": "はい。任意のBlueskyハンドルを入力して公開データで利用することも、Blueskyアカウントでサインインすることもできます。"
+      },
+      {
+        "question": "Blueviewでは何を確認できますか？",
+        "answer": "ホームページによると、BlueviewはBlueskyプロフィールのエンゲージメント、フォロワーの増加、オーディエンスのインサイトを記録します。"
+      },
+      {
+        "question": "Blueviewは誰が作ったのですか？",
+        "answer": "BlueviewはBlueskyユーザーの@srsholmes.comが作成しています。"
+      }
+    ]
+  },
+  "blusky-apps": {
+    "description": "アプリの変更履歴（チェンジログ）を自動でBlueskyに投稿します。",
+    "faq": [
+      {
+        "question": "Blusky Appsとは何ですか？",
+        "answer": "Blusky Appsは、アプリの変更履歴を自動でBlueskyに投稿するサービスとして掲載されていました。"
+      },
+      {
+        "question": "Blusky Appsは現在も利用できますか？",
+        "answer": "2026年11月時点で、bluskyapps.comには「サイトを利用できません」というエラーが表示されており、サービスは稼働していないようです。"
+      }
+    ]
+  },
+  "dopplersky": {
+    "description": "Blueskyのプロフィールを追跡し、インサイトを得るためのツールです。",
+    "faq": [
+      {
+        "question": "Dopplerskyとは何ですか？",
+        "answer": "Dopplerskyは、Blueskyアカウントのプロフィール追跡とインサイトを提供するツールでした。"
+      },
+      {
+        "question": "Dopplerskyは現在も利用できますか？",
+        "answer": "いいえ。現在Dopplerskyのサイトには、サービスを終了し閉鎖するという開発者からのお知らせが表示されています。"
+      },
+      {
+        "question": "Dopplerskyはオープンソースですか？",
+        "answer": "はい。開発者はDopplerskyのデータ収集ツールとAPIを、MITライセンスのオープンソースとして公開しています。"
+      }
+    ]
+  },
+  "goodfeeds": {
+    "description": "Blueskyのカスタムフィードのディレクトリ兼作成ツールです。",
+    "faq": [
+      {
+        "question": "goodfeedsとは何ですか？",
+        "answer": "goodfeedsは、フォローする価値のあるBlueskyのカスタムフィードを見つけるためのWebサイトです。"
+      },
+      {
+        "question": "goodfeedsはBlueskyが運営していますか？",
+        "answer": "いいえ。goodfeedsは、Blueskyのカスタムフィードを集めた独立したサードパーティのディレクトリです。"
+      },
+      {
+        "question": "goodfeedsにはいくつのフィードが掲載されていますか？",
+        "answer": "執筆時点で、goodfeedsは109,728件のフィードを追跡しており、合計で130万回以上いいねされているとしています。フィードを検索したり、新着・トレンド・人気のフィードを閲覧したりできます。"
+      },
+      {
+        "question": "goodfeedsの閲覧にアカウントは必要ですか？",
+        "answer": "いいえ。検索と新着・トレンド・人気の一覧は公開されたホームページで利用でき、ログインは別途用意されています。"
+      }
+    ]
+  },
+  "graze": {
+    "description": "ノーコードでBlueskyのアルゴリズムを作成・最適化できるプラットフォームです。",
+    "faq": [
+      {
+        "question": "Grazeとは何ですか？",
+        "answer": "Grazeは、Blueskyのカスタムフィードを作れるノーコードプラットフォームです。ロジックブロックを使うビジュアルエディター、再利用できるカスタムノード、Webサイト向けのフィード埋め込み、開発者向けのAPIアクセスを提供しています。"
+      },
+      {
+        "question": "Grazeは無料ですか？",
+        "answer": "はい。Grazeによると、フィードの作成・公開・運用は無料で、有料プランやサブスクリプションはありません。有料なのは任意のスポンサー投稿のみで、広告主の最低出稿額は25ドルです。"
+      },
+      {
+        "question": "Grazeにはどうやってログインしますか？",
+        "answer": "Blueskyのハンドルを入力するとBlueskyのサインイン画面に移動するため、GrazeにBlueskyのパスワードを入力することはありません。代替手段としてBlueskyのアプリパスワードでのログインも用意されています。"
+      },
+      {
+        "question": "Grazeのフィードで収益を得られますか？",
+        "answer": "はい。収益化を有効にしたフィード所有者は、自分のフィード上のスポンサー投稿の出稿額の70％を受け取り、Grazeが30％を受け取ります。また、Patreon連携による購読者限定のプライベートフィードにも対応しています。"
+      },
+      {
+        "question": "Grazeに利用制限はありますか？",
+        "answer": "AIベースの「Natural Language」ノードと「Ask a Question」ノードには、フィードごとに1時間あたりの利用枠があります。フィードのレート制限ページから利用枠の拡大を申請できます。"
+      }
+    ]
+  },
+  "influence": {
+    "description": "Blueskyの投稿を他のSNSアカウントとまとめて計画・予約投稿できます。ブランドの文体で下書きを作成し、チャンネルごとのプレビューを確認、共有コンテンツカレンダーで整理し、保存されたアカウントや投稿のインサイトを確認できます。Influenceは有料のSNS管理ツールです。",
+    "faq": [
+      {
+        "question": "Influenceとは何ですか？",
+        "answer": "Influenceは、Blueskyを含む20以上のプラットフォームの投稿を、1つのカレンダーから作成・予約・追跡できる有料のSNS管理ツールです。ブランドの文体に合わせた投稿の提案や、チャンネルごとの投稿プレビューの表示ができます。"
+      },
+      {
+        "question": "Influenceの料金はいくらですか？",
+        "answer": "Influenceには3つのプランがあります。Starterは月19ドルで50投稿、Growthは月39ドルで150投稿、Proは月69ドルで投稿数無制限です。年払いの場合はそれぞれ年190ドル、390ドル、690ドルです。"
+      },
+      {
+        "question": "Influenceに無料トライアルはありますか？",
+        "answer": "はい。7日間のトライアルがあり、終了前にキャンセルしない限り、トライアル終了後に課金が始まります。"
+      },
+      {
+        "question": "InfluenceはBluesky以外にどのプラットフォームに対応していますか？",
+        "answer": "Instagram、Facebook、LinkedIn、X、Threads、YouTube、TikTok、Pinterest、Mastodon、Discord、Telegramなど20以上のプラットフォームに対応しており、すべてのプランで接続アカウント数は無制限です。"
+      },
+      {
+        "question": "InfluenceでBluesky投稿のアナリティクスは確認できますか？",
+        "answer": "Influenceには、各プラットフォームがデータを提供している範囲で、いいね・コメント・シェアなどのチャンネルインサイトが含まれています。"
+      }
+    ]
+  },
+  "label-scanner": {
+    "description": "Blueskyアカウントに付与されているすべてのラベルを確認できるツールです。",
+    "faq": [
+      {
+        "question": "Label Scannerとは何ですか？",
+        "answer": "Label Scannerは、Kuba Suder（@mackuba.eu）が開発したWebツールです。Bluesky公式のモデレーションとサードパーティのラベラーの両方について、Blueskyのアカウントや投稿にどのモデレーションラベルが付与されているかを表示します。"
+      },
+      {
+        "question": "Label Scannerはどうやって使いますか？",
+        "answer": "Blueskyのハンドル、DID、またはプロフィールや投稿のURLを入力すると、付与されているラベルが一覧表示されます。一部のサードパーティ製Blueskyクライアントのリンクにも対応しています。"
+      },
+      {
+        "question": "Label Scannerを使うのにログインは必要ですか？",
+        "answer": "いいえ。Label ScannerはBlueskyの公開AppView APIを照会するため、ハンドルかリンクを入力するだけで使えます。"
+      },
+      {
+        "question": "Label Scannerはどのようにすべてのラベラーのラベルを取得していますか？",
+        "answer": "既知のラベラーアカウントの一覧を20件ずつのグループに分け、グループごとにBlueskyのAPIへ並列でリクエストを送り、すべてのレスポンスのラベルを1つのリストにまとめています。"
+      },
+      {
+        "question": "Label Scannerはオープンソースですか？",
+        "answer": "はい。ソースコードはTangledで、制限の緩いzlibライセンスのもと公開されています。"
+      }
+    ]
+  },
+  "longpost": {
+    "description": "長文をBlueskyのスレッドとして投稿し、コードをシンタックスハイライト付きの画像として共有できるツールです。",
+    "faq": [
+      {
+        "question": "Longpostとは何ですか？",
+        "answer": "Longpostは、長文やコードスニペットをBlueskyに投稿するためのツールです。長文をBlueskyのスレッドに分割し、コードスニペットをシンタックスハイライト付きの画像に変換します。"
+      },
+      {
+        "question": "Longpostはコードスニペットをどう扱いますか？",
+        "answer": "テキスト内のコードスニペットを検出し、シンタックスハイライト付きのコード画像に変換してからBlueskyに投稿します。"
+      },
+      {
+        "question": "Longpostはオープンソースですか？",
+        "answer": "はい。ソースコードはGitHubのmohit2152sharma/longpostリポジトリで公開されています。SvelteとTypeScriptで作られており、リポジトリにライセンスの記載はありません。"
+      }
+    ]
+  },
+  "lurk-api": {
+    "description": "Blueskyの公開プロフィール・投稿・リプライを、他のSNSのデータとあわせてJSONで返すAPIです。Claudeとも連携できます。呼び出しごとの従量課金で、無料のお試し枠もあります。",
+    "faq": [
+      {
+        "question": "LurkAPIとは何ですか？",
+        "answer": "LurkAPIは、SNSの公開データをJSONで返す有料のデータAPIです。Bluesky向けには、プロフィール、ユーザーの投稿、単一投稿とスレッドのエンドポイントがあり、Bluesky公式の公開APIのデータを使用しています。"
+      },
+      {
+        "question": "LurkAPIの料金はいくらですか？",
+        "answer": "Blueskyの呼び出しは1回につき1クレジットです。クレジットは買い切りのパックで販売されており、たとえば42,000クレジットが39ドル、500,000クレジットが295ドルで、有効期限はありません。"
+      },
+      {
+        "question": "LurkAPIに無料枠はありますか？",
+        "answer": "新規アカウントにはカード登録なしで100クレジットが無料で付与され、アカウントなしでも1日5回まで無料で試せます。残高が20クレジット未満の場合は、毎日20クレジットまで補充されます。"
+      },
+      {
+        "question": "LurkAPIを使うのにBlueskyアカウントやアプリパスワードは必要ですか？",
+        "answer": "いいえ。LurkAPIが扱うのは公開されているBlueskyアカウントのみで、認証はx-api-keyヘッダーにLurkAPIのキーを指定して行います。"
+      },
+      {
+        "question": "LurkAPIはBluesky以外にどのプラットフォームに対応していますか？",
+        "answer": "Facebook、Reddit、YouTube、TikTok、Google、Snapchat、Truth Social、Telegram、X、Threads、Instagram、LinkedIn、Linktree、eBay、一般的なWebページにも対応しています。"
+      }
+    ]
+  },
+  "monadsky": {
+    "description": "投稿・スレッド・画像を事前に予約投稿できるツールです。",
+    "faq": [
+      {
+        "question": "Monadskyとは何ですか？",
+        "answer": "Monadskyは、クリエイター、個人事業主、ジャーナリスト向けのWebベースのBluesky予約投稿ツールです。投稿エディタ、繰り返し設定付きのスケジューラー、カレンダー表示を使って、投稿やスレッドを事前に予約できます。"
+      },
+      {
+        "question": "Monadskyは無料ですか？",
+        "answer": "はい、無料プランがあり、月30件の予約投稿、下書き10件、繰り返し投稿1件、Blueskyアカウント1つまで利用できます。有料のCreatorプランは年額69ドルで、上限が月300件の予約投稿、下書き100件、繰り返し投稿10件に増えます。"
+      },
+      {
+        "question": "Monadskyでスレッドやメディアを予約投稿できますか？",
+        "answer": "はい。スレッドに加え、画像・GIF・動画付きの投稿も予約でき、下書きや繰り返し投稿の機能もあります。"
+      },
+      {
+        "question": "Monadskyのサブスクリプションは解約できますか？",
+        "answer": "はい、いつでも解約でき、請求期間の終了までは引き続き利用できます。日割りでの返金は年額プランのみが対象です。"
+      }
+    ]
+  },
+  "one-click-block": {
+    "description": "各投稿にブロックボタンを追加し、フィードを手軽に整理できるChrome拡張機能です。",
+    "faq": [
+      {
+        "question": "One Click Blockとは何ですか？",
+        "answer": "One Click Blockは、SNSの投稿にモデレーション用のボタンを追加するChrome拡張機能です。Blueskyではbsky.appの各投稿にブロックボタンが追加され、プロフィールを開かずにアカウントをブロックできます。"
+      },
+      {
+        "question": "One Click Blockはどのサイトに対応していますか？",
+        "answer": "Bluesky、X（Twitter）、LinkedInに対応しています。Xではミュート、ブロック、スパム報告のボタンが、LinkedInではフォロー解除と「興味なし」のボタンが追加されます。"
+      },
+      {
+        "question": "One Click Blockはどのブラウザに対応していますか？",
+        "answer": "Chrome拡張機能としてChromeウェブストアで配布されています。掲載ページには他のブラウザについての記載はありません。"
+      },
+      {
+        "question": "One Click Blockはデータを収集しますか？",
+        "answer": "開発者によるChromeウェブストアの掲載情報では、この拡張機能はユーザーのデータを収集・使用しないとされています。"
+      }
+    ]
+  },
+  "one-up": {
+    "description": "Blueskyをはじめ複数のプラットフォームに対応した、SNSの予約投稿・管理ツールです。",
+    "faq": [
+      {
+        "question": "OneUpとは何ですか？",
+        "answer": "OneUpは、Blueskyに加えてFacebook、Instagram、LinkedIn、X、Threads、TikTok、YouTubeなどに対応したSNSの予約投稿・管理ツールです。1つのダッシュボードから、コンテンツの予約投稿やクロスポスト、コメントやメッセージへの返信、アナリティクスの確認ができます。"
+      },
+      {
+        "question": "OneUpの料金はいくらですか？",
+        "answer": "有料プランは、SNSアカウント5つまでのBasicプランが月額15ドルからで、より多くのアカウント向けにIntermediate、Growth、Business、Enterpriseの各プランがあります。無料プランは掲載されていません。"
+      },
+      {
+        "question": "OneUpに無料トライアルはありますか？",
+        "answer": "はい、すべてのプランで7日間の無料トライアルがあります。"
+      },
+      {
+        "question": "OneUpでBlueskyについて何ができますか？",
+        "answer": "Blueskyへの予約投稿やクロスポスト、OneUpのソーシャル受信箱からのBlueskyコメントへの返信、ソーシャルリスニング機能によるBlueskyのキーワード監視ができます。"
+      }
+    ]
+  },
+  "pinsky": {
+    "description": "Blueskyでのアクティビティやエンゲージメントをグラフで分析できるツールです。",
+    "faq": [
+      {
+        "question": "Pinskyとは何ですか？",
+        "answer": "Pinskyは、Blueskyでのアクティビティやエンゲージメントを分析するためのグラフを提供するツールとして掲載されていました。"
+      },
+      {
+        "question": "Pinskyは現在も利用できますか？",
+        "answer": "2026年後半の時点でPinskyのWebサイトにアクセスできなかったため、現在は利用できない可能性があります。"
+      }
+    ]
+  },
+  "post-flow": {
+    "description": "Blueskyの予約投稿と、Blueskyの投稿を他のSNSへクロスポストできるツールです。🦋",
+    "faq": [
+      {
+        "question": "PostFlowとは何ですか？",
+        "answer": "PostFlowは、投稿の作成・予約・公開ができるSNS管理ツールです。Blueskyに加えてInstagram、Facebook、Threads、LinkedIn、Pinterest、YouTube、TikTok、X、Googleビジネスプロフィールなどに対応しており、複数のプラットフォームへ一度にクロスポストできます。"
+      },
+      {
+        "question": "PostFlowの料金はいくらですか？",
+        "answer": "SNSアカウント8つまでのSoloプランが月額12ドルからで、Brandが月額27ドル、Businessが月額57ドル、Agencyが月額97ドルです。トライアル終了後の無料プランはありません。"
+      },
+      {
+        "question": "PostFlowに無料トライアルはありますか？",
+        "answer": "はい、新規ユーザーは7日間の無料トライアルを利用でき、開始時にクレジットカードは不要です。"
+      },
+      {
+        "question": "PostFlowはチームでの利用に対応していますか？",
+        "answer": "はい、共同作業や投稿の承認機能があり、上位プランではユーザー数とグループ数が無制限になります。"
+      }
+    ]
+  },
+  "postpone": {
+    "description": "Blueskyをはじめ複数のプラットフォームに対応したSNS管理ツールです。",
+    "faq": [
+      {
+        "question": "Postponeとは何ですか？",
+        "answer": "Postponeは、クリエイター、ブランド、代理店向けのSNS管理プラットフォームです。Blueskyを含む13のプラットフォームで、投稿の作成・予約・分析・エンゲージメントができます。"
+      },
+      {
+        "question": "Postponeはどのプラットフォームに対応していますか？",
+        "answer": "Bluesky、Reddit、X、Threads、Instagram、Facebook、LinkedIn、TikTok、YouTube、Pinterest、Mastodon、Tumblr、Telegramに対応しています。"
+      },
+      {
+        "question": "Postponeは無料で試せますか？",
+        "answer": "はい、無料で始めることができ、クレジットカードは不要です。"
+      },
+      {
+        "question": "PostponeでBlueskyについて何ができますか？",
+        "answer": "Blueskyへの予約投稿に加え、コメントやメッセージをまとめる統合受信箱にもBlueskyが含まれるため、1か所から返信できます。アナリティクス、スプレッドシートからの一括インポート、最適な投稿時間の提案機能もあります。"
+      }
+    ]
+  },
+  "professor-blue": {
+    "description": "Blueskyの投稿分析とAIによるインサイトを提供するツールです。",
+    "faq": [
+      {
+        "question": "Professor Blueとは何ですか？",
+        "answer": "Professor Blueは、Blueskyの投稿を分析し、AIが生成したインサイトを提供するツールとして掲載されていました。"
+      },
+      {
+        "question": "Professor Blueは現在も利用できますか？",
+        "answer": "2026年後半の時点でProfessor Blueのドメインは期限切れになっているようで、現在は利用できないと思われます。"
+      }
+    ]
+  },
+  "realtime-bluesky-metrics": {
+    "description": "Blueskyハンドルのリアルタイムな指標を表示するツールです。",
+    "faq": [
+      {
+        "question": "Realtime Bluesky Metricsとは何ですか？",
+        "answer": "Realtime Bluesky Metrics（realtime.blue）は、Blueskyプロフィールのフォロワー数、フォロー数、投稿数をリアルタイムで表示するWebサイトです。BlueskyのハンドルまたはプロフィールURLを入力すると、Bluesky APIからデータを取得します。"
+      },
+      {
+        "question": "realtime.blueは無料ですか？",
+        "answer": "はい、基本機能はすべて無料です。サイトによると、将来的にPro機能が導入される可能性があります。"
+      },
+      {
+        "question": "realtime.blueを使うのに登録は必要ですか？",
+        "answer": "いいえ、登録なしで使えます。ハンドルを入力すれば、どのBlueskyユーザーの指標でも確認できます。"
+      },
+      {
+        "question": "realtime.blueはどのくらいの頻度で指標を更新しますか？",
+        "answer": "選択した間隔に応じて、10秒、1分、または5分ごとにプロフィールデータを自動更新します。"
+      },
+      {
+        "question": "realtime.blueは他のプラットフォームでも使えますか？",
+        "answer": "いいえ、Bluesky専用に設計されています。"
+      }
+    ]
+  },
+  "remind-me-of-this": {
+    "description": "投稿やスレッドについてリマインドしてくれるボットです。",
+    "faq": [
+      {
+        "question": "Remind Me Of Thisとは何ですか？",
+        "answer": "Remind Me Of Thisは、後で投稿をリマインドしてくれるBlueskyのボットアカウントです。プロフィールによると、リマインドしてほしいスレッドでこのボットをメンションするだけで使えます。"
+      },
+      {
+        "question": "Remind Me Of Thisは現在も動いていますか？",
+        "answer": "2026年後半の時点で、このボットのカスタムハンドルはBlueskyで解決できなくなっているため、停止している可能性があります。"
+      }
+    ]
+  },
+  "skeet-stats": {
+    "description": "Blueskyでの投稿統計を追跡できるツールです。",
+    "faq": [
+      {
+        "question": "SkeetStatsとは何ですか？",
+        "answer": "SkeetStatsは、Blueskyでの投稿統計を追跡するツールとして掲載されていました。"
+      },
+      {
+        "question": "SkeetStatsは現在も利用できますか？",
+        "answer": "2026年後半の時点でSkeetStatsのWebサイトにアクセスできなかったため、現在は利用できない可能性があります。"
+      }
+    ]
+  },
+  "skircle-me": {
+    "description": "Blueskyでよく交流している相手を可視化するツールです。",
+    "faq": [
+      {
+        "question": "skircle.meとは何ですか？",
+        "answer": "Skircleは、Blueskyのインタラクションサークル（Blueskyで最もよく交流しているアカウントを示す画像）を作成するWebサイトです。"
+      },
+      {
+        "question": "skircle.meはどうやって使いますか？",
+        "answer": "Blueskyのハンドルを入力するとサークル画像が生成され、ダウンロードしてBlueskyで共有できます。"
+      },
+      {
+        "question": "skircle.meを使うのにログインは必要ですか？",
+        "answer": "ハンドルからサークルを生成するだけならログインは不要です。Blueskyアカウントでサインインすると、サークルからスターターパックを作成するなどの追加機能が使えます。"
+      },
+      {
+        "question": "skircle.meは無料ですか？",
+        "answer": "はい、Skircleは無料で使え、任意の寄付で運営されています。"
+      }
+    ]
+  },
+  "sky-follower-bridge": {
+    "description": "XのユーザーをBlueskyで見つけられるツールです。",
+    "faq": [
+      {
+        "question": "Sky Follower Bridgeとは何ですか？",
+        "answer": "Sky Follower Bridgeは、他のSNSでフォローしている人のうちBlueskyにもいる人を見つけ、Blueskyでフォローできるようにするブラウザ拡張機能です。フォロー中、フォロワー、ブロック中のリストのほか、Xの公開リストからも検索できます。"
+      },
+      {
+        "question": "Sky Follower Bridgeはどのプラットフォームとブラウザに対応していますか？",
+        "answer": "X、Threads、Instagram、TikTok、FacebookのユーザーのBlueskyアカウントを探せます。拡張機能はChrome、Firefox、Microsoft Edgeで利用できます。"
+      },
+      {
+        "question": "Sky Follower Bridgeは無料でオープンソースですか？",
+        "answer": "はい、無料で、MITライセンスのオープンソースとして公開されています。"
+      },
+      {
+        "question": "Sky Follower Bridgeを使うのにBlueskyへのログインは必要ですか？",
+        "answer": "はい。拡張機能が代わりにアカウントをフォローできるよう、Blueskyにサインインします。OAuthでのサインインが推奨されていますが、アプリパスワードも使え、セルフホストのPDSサーバーにも対応しています。"
+      },
+      {
+        "question": "Sky Follower Bridgeは何度も実行する必要がありますか？",
+        "answer": "見つかるのはすでにBlueskyにいる人だけなので、後で再実行すると、前回の検索以降に参加したアカウントが見つかることがあります。"
+      }
+    ]
+  },
+  "skycle-app": {
+    "description": "カスタマイズできるインタラクションサークルを作成するツールです。",
+    "faq": [
+      {
+        "question": "Skycle.appとは何ですか？",
+        "answer": "Skycleは、Blueskyユーザーの公開されているやり取りをもとに、親しいアカウントを並べた共有用のサークル画像を作るWebサイトです。指定した期間のリプライ、メンション、引用、リポスト、いいねを使ってアカウントを順位付けします。"
+      },
+      {
+        "question": "Skycleは無料ですか？",
+        "answer": "はい、Skycleは無料で、サークルの生成に登録は不要です。任意の寄付を受け付けています。"
+      },
+      {
+        "question": "Skycleを使うのにログインは必要ですか？",
+        "answer": "公開ハンドルのサークルを見るだけならログインは不要です。サークルを自分のプロフィールに投稿する、ログアウト中のユーザーに非表示にしている友達を含める、自分の履歴を見る、他の人のサークルに表示されないようにする、といった場合にはBlueskyでのサインインが必要です。"
+      },
+      {
+        "question": "Skycleのサークルはどのようにカスタマイズできますか？",
+        "answer": "期間を選べるほか、サークル、ハート、グリッド、ハニカム、表彰台など8種類のレイアウトとテーマを選べます。結果は画像として書き出したり、Blueskyに投稿したり、親しい友達をスターターパックにしたりできます。"
+      }
+    ]
+  },
+  "sky-feed": {
+    "description": "カスタムフィードを作成できる、Blueskyの代替Webクライアントです。",
+    "faq": [
+      {
+        "question": "SkyFeedとは何ですか？",
+        "answer": "SkyFeedは、BlueskyのWebクライアント兼ビジュアルなフィードビルダーです。ソースを選び、ルールを設定し、ブロックを組み合わせてBlueskyのカスタムフィードを作成でき、条件に合う投稿をライブプレビューで確認できます。"
+      },
+      {
+        "question": "SkyFeedは無料ですか？",
+        "answer": "はい、無料プランでブロック式のビルダーを使え、フィード数も閲覧数も無制限です。任意のProプランは月額5ユーロで、公開したフィードの統計とフィードの高速更新が追加されます。"
+      },
+      {
+        "question": "SkyFeedはオープンソースですか？",
+        "answer": "はい、SkyFeedはオープンソースで、コードはGitHubで公開されています。フィードの定義はAT Protocol上の公開レコードとして保存されます。"
+      },
+      {
+        "question": "SkyFeedのフィードではどんなフィルターが使えますか？",
+        "answer": "正規表現によるマッチング、入力元またはブロックリストとしてのBlueskyリスト、言語やエンゲージメントのフィルター、モデレーションラベルによるフィルタリングに対応しています。"
+      }
+    ]
+  },
+  "starter-packs": {
+    "description": "Blueskyのスターターパックやプロフィールを探して見つけられるプラットフォームです。",
+    "faq": [
+      {
+        "question": "Starter Packsとは何ですか？",
+        "answer": "Starter Packs（starterpacks.net）は、Blueskyのスターターパックやプロフィールを探して見つけるためのプラットフォームとして掲載されていました。"
+      },
+      {
+        "question": "starterpacks.netは現在も利用できますか？",
+        "answer": "2026年後半の時点で、サイトには運営者によってサービスが停止されたとの告知が表示されており、現在は利用できません。"
+      }
+    ]
+  },
+  "stats-for-bluesky-by-jaz": {
+    "description": "インデックス化されたBlueskyの投稿の集計統計を表示するツールです。",
+    "faq": [
+      {
+        "question": "Stats for Bluesky by Jazとは何ですか？",
+        "answer": "Stats for Blueskyは、Jaz（jaz.bsky.social）によるページで、JazのBluesky投稿インデックスに含まれるすべての投稿について、投稿数の集計と投稿者の統計を表示します。ユーザー数、投稿数、フォロー数、いいね数などの合計に加え、日ごとのアクティビティも確認できます。"
+      },
+      {
+        "question": "Stats for Blueskyのデータはどこから来ていますか？",
+        "answer": "投稿データは、2023年5月1日から収集されているJaz独自のBluesky投稿インデックスによるもので、総ユーザー数はBluesky APIから直接取得しています。大規模なボットアカウントは統計から除外されています。"
+      },
+      {
+        "question": "Stats for Blueskyを見るのにログインは必要ですか？",
+        "answer": "いいえ、統計ページは公開されており、サインインせずに閲覧できます。"
+      }
+    ]
+  },
+  "statuz": {
+    "description": "Bluesky、X、Mastodon、LinkedIn、Redditへの予約投稿とクロスポストができるMacアプリです。",
+    "faq": [
+      {
+        "question": "Statuzとは何ですか？",
+        "answer": "Statuzは、Bluesky、X、Mastodon、LinkedIn、Redditに投稿できるSNS予約投稿ツールです。メニューバーのキュー、投稿作成画面、カレンダーを備えたネイティブのMacアプリに加え、コマンドラインツールとAIエージェント向けのMCPサーバーも提供されています。"
+      },
+      {
+        "question": "Statuzは無料ですか？",
+        "answer": "MacアプリやCLIをローカルで使う場合は無料で、投稿数の制限もアカウント登録も不要です。任意のホスト型サービスであるStatuz Cloudはサブスクリプションではなく前払いクレジット制で、Blueskyへの投稿は1件あたり1セントです。"
+      },
+      {
+        "question": "Statuzはどのプラットフォームで動きますか？",
+        "answer": "MacアプリはmacOS 26以降が必要で、CLIはmacOSとLinuxで動作します。インストーラーはWindowsに対応していません。"
+      },
+      {
+        "question": "Statuzはアカウントのサインイン情報をどこに保存しますか？",
+        "answer": "ローカルで使う場合、サインイン用のトークンはお使いのコンピューター上のOSのキーチェーンに保存されます。Statuz Cloudでは、代わりに投稿を公開できるよう、サインイン情報が暗号化されてStatuzのサーバーに保存されます。"
+      }
+    ]
+  },
+  "the-ultimate-directory": {
+    "description": "クライアント、フィード、ラベラー、予約投稿ツールなど、350以上のBluesky・AT Protocolアプリを厳選して掲載したディレクトリです。",
+    "faq": [
+      {
+        "question": "The Ultimate Directoryとは何ですか？",
+        "answer": "blueskydirectory.comは、BlueskyとAT Protocol向けのツール、アプリ、サービスを厳選して掲載した、検索可能なディレクトリです。クライアント、フィード、ラベラー、リスト、スターターパック、予約投稿、移行、指標、ユーティリティなどのカテゴリに分類されています。"
+      },
+      {
+        "question": "Blueskyのスターターパックやリストも探せますか？",
+        "answer": "はい。スターターパックとリストは、他のBlueskyツールと並んで閲覧できるカテゴリの1つで、結果は新着順または名前順に並べ替えられます。"
+      },
+      {
+        "question": "Bluesky Directoryは誰が運営していますか？",
+        "answer": "サイトのフッターにはLimeleaf Worker Collective, LLCと記載されています。ディレクトリには専用のBlueskyアカウントと、最新情報を届けるニュースレターもあります。"
+      },
+      {
+        "question": "The Ultimate Directoryには何件のツールが掲載されていますか？",
+        "answer": "執筆時点で355件が掲載されており、クライアント、フィード、ラベラー、予約投稿、スターターパック、ユーティリティなどの種類で絞り込めます。"
+      }
+    ]
+  },
+  "the-blue-social": {
+    "description": "Blueskyユーザー向けのアナリティクス、予約投稿、各種ツールを提供するサービスです。",
+    "faq": [
+      {
+        "question": "TheBlue.socialとは何ですか？",
+        "answer": "TheBlue.socialは、AT Protocol上に構築された、Blueskyのつながりを管理するためのツールです。フォロワーへのフォローバックやフォローの整理などのアクションを提案し、アナリティクスと予約投稿の機能があり、Blueskyのスターターパックの大規模なインデックスも閲覧できます。"
+      },
+      {
+        "question": "TheBlue.socialは無料ですか？",
+        "answer": "無料のStartプランがあり、Blueskyアカウント1つの連携、スターターパックブラウザ、アナリティクスが含まれます。有料のGrowプランは月額20ドルと掲載されており、フォローバックと整理のツール、週ごとのアクションプラン、30日・90日のアナリティクス、ヒートマップ、表示状況のアラートが追加されます。解約は設定から行えます。"
+      },
+      {
+        "question": "TheBlue.socialで何ができますか？",
+        "answer": "フォローバック管理、フォロー中アカウントの整理ツール、週ごとのアクションプラン、トピック別に整理されたスターターパックブラウザ、有料プランでのヒートマップ付きアナリティクス、ブロック管理、Chrome拡張機能、Blueskyの予約投稿などの機能があります。"
+      },
+      {
+        "question": "TheBlue.socialはBluesky以外のプラットフォームでも使えますか？",
+        "answer": "主な対象はBlueskyですが、連携したYouTubeチャンネルへの動画アップロードを予約することもできます。また、Instagram、X、Threads、Mastodonなど他のSNS向けの無料ツールも別途提供されています。"
+      }
+    ]
+  },
+  "thriendly": {
+    "description": "BlueskyとThreads向けの投稿フォーマッター兼スレッド予約投稿ツールです。",
+    "faq": [
+      {
+        "question": "Thriendlyとは何ですか？",
+        "answer": "Thriendlyは、BlueskyとThreads向けの投稿フォーマッター兼スレッド予約投稿ツールとして掲載されていました。現在フォーマッターのページは読み込めず、Thriendlyのメインサイトは現在InstagramとFacebookのメッセージ自動化に注力しています。"
+      },
+      {
+        "question": "Thriendlyは現在もBlueskyに対応していますか？",
+        "answer": "確認できませんでした。Thriendlyのサイト上のBlueskyとThreads向けフォーマッターのページはリダイレクトがループしてしまうため、利用する前にサイトを直接確認してください。"
+      }
+    ]
+  },
+  "thunder-sky": {
+    "description": "Hacker News風のランキングでBlueskyのコンテンツを表示するサービスです。",
+    "faq": [
+      {
+        "question": "ThunderSkyとは何ですか？",
+        "answer": "ThunderSkyは、Hacker Newsに着想を得たBlueskyの代替フロントページです。ネットワーク全体で最もエンゲージメントの高い投稿25件を表示し、数秒ごとに更新されます。"
+      },
+      {
+        "question": "ThunderSkyはBlueskyの投稿をどのように順位付けしていますか？",
+        "answer": "投稿はいいね、リプライ、リポストでポイントを獲得します。そのポイントを投稿からの経過時間と比較して重み付けするため新しい投稿ほど上位になりやすく、小規模なアカウントにはわずかなブーストがかかります。"
+      },
+      {
+        "question": "ThunderSkyはどこからデータを取得していますか？",
+        "answer": "ネットワーク上の公開アクティビティのリアルタイムストリームである、BlueskyのJetstream firehoseに接続しています。"
+      }
+    ]
+  },
+  "tidy-sky": {
+    "description": "フォロー中のアカウントの分析、取り消し可能な一括フォロー解除、リスト整理ができます。オープンソースで、ブラウザ上で動作します。",
+    "faq": [
+      {
+        "question": "TidySkyとは何ですか？",
+        "answer": "TidySkyは、Blueskyでフォローしているアカウントを管理するためのツールです。タイムラインを占めているアカウントや、見逃しているかもしれない静かなアカウントを表示し、利用されていない・休眠中・フォロー稼ぎのアカウントを絞り込み、取り消し可能な一括フォロー解除ができます。"
+      },
+      {
+        "question": "TidySkyは無料ですか？",
+        "answer": "はい。TidySkyは無料で、別途アカウントを作成する必要もありません。"
+      },
+      {
+        "question": "TidySkyにBlueskyのパスワードは必要ですか？",
+        "answer": "いいえ。Bluesky自身のサインインページでサインインしてTidySkyを承認するため、TidySkyがパスワードを見ることはありません。すべての変更は、適用前にユーザーの承認が必要です。"
+      },
+      {
+        "question": "TidySkyはオープンソースですか？データはどこに保存されますか？",
+        "answer": "TidySkyのソースコードはGitHubで公開されています。ブラウザ上で動作し、サイトによるとすべてのデータは端末内に保持されます。"
+      },
+      {
+        "question": "フォロー解除する代わりにアカウントを整理できますか？",
+        "answer": "はい。フォロー解除の代わりに、アカウントをBlueskyのリストにまとめ、フィードとしてピン留めできます。"
+      }
+    ]
+  },
+  "top-bluesky-followers": {
+    "description": "フォロワーの中から、フォロワー数の多い人を見つけられるツールです。",
+    "faq": [
+      {
+        "question": "Top Bluesky followersとは何ですか？",
+        "answer": "Top Bluesky followersは、Blueskyのフォロワーのうち、誰が最も多くのフォロワーを持っているかを調べるツールとして掲載されていました。"
+      },
+      {
+        "question": "Top Bluesky followersは現在も利用できますか？",
+        "answer": "確認時点でWebサイトにアクセスできなかったため、現在は利用できない可能性があります。"
+      }
+    ]
+  },
+  "tracker-manager-for-bluesky": {
+    "description": "Blueskyユーザー必携のコンパニオンアプリです。",
+    "faq": [
+      {
+        "question": "Tracker - Manager for Blueskyとは何ですか？",
+        "answer": "Trackerは、Blueskyのつながりを管理・追跡するためのコンパニオンアプリです。フォロワーとフォロー解除のリアルタイム追跡、フォローの整理、ブロックとミュートの管理、レポート、アナリティクスを利用できます。"
+      },
+      {
+        "question": "Trackerはどのプラットフォームに対応していますか？",
+        "answer": "モバイルアプリとして、iOS版がApp Storeで、Android版がGoogle Playで提供されています。"
+      },
+      {
+        "question": "Trackerは無料ですか？",
+        "answer": "サイトでは、ずっと無料でクレジットカード不要のアプリと説明されています。任意の「Lifetime Supporter」（永久サポーター）購入についても記載があります。"
+      },
+      {
+        "question": "Trackerにはどんな機能がありますか？",
+        "answer": "フォロー解除の追跡、削除済み・無効化されたアカウントのフォローリストからの削除、自分をブロックしている人の確認、日次・週次・月次レポート、フォロワーとエンゲージメントのグラフ、一括フォロー・フォロー解除、投稿のアナリティクス、過去のユーザー名などのアカウント履歴といった機能があります。"
+      }
+    ]
+  },
+  "trend-spotter": {
+    "description": "Blueskyのトレンドや話題の投稿を見つけられるツールです。",
+    "faq": [
+      {
+        "question": "TrendSpotterとは何ですか？",
+        "answer": "TrendSpotterは、Blueskyのトレンドや話題の投稿を見つけるツールとして掲載されていました。"
+      },
+      {
+        "question": "TrendSpotterは現在も利用できますか？",
+        "answer": "確認時点でWebサイトにアクセスできなかったため、現在は利用できない可能性があります。"
+      }
+    ]
+  },
+  "typefully": {
+    "description": "Blueskyをはじめ複数のプラットフォームで、投稿を手軽に作成・予約投稿できるツールです。",
+    "faq": [
+      {
+        "question": "Typefullyとは何ですか？",
+        "answer": "Typefullyは、クリエイターや企業向けのSNS投稿の作成・予約・公開プラットフォームです。下書きの作成、予約投稿、公開、パフォーマンスのアナリティクスの確認ができます。"
+      },
+      {
+        "question": "TypefullyはBlueskyに対応していますか？",
+        "answer": "はい。BlueskyのほかX、LinkedIn、Threads、Mastodon、Instagramに対応しており、他のSNSとあわせてBlueskyの投稿を作成・予約できます。"
+      },
+      {
+        "question": "TypefullyにAPIはありますか？",
+        "answer": "はい。APIキー認証とOpenAPI仕様を備えた公開APIを提供しているほか、AIエージェントで使えるMCPサーバーとエージェントスキルも用意されています。"
+      }
+    ]
+  },
+  "updrift": {
+    "description": "Blueskyのアナリティクス、最適な時間帯に投稿するプランナー、すべてのリプライをまとめる受信箱を備えたツールです。アカウント1つの統計は無料です。",
+    "faq": [
+      {
+        "question": "Updriftとは何ですか？",
+        "answer": "Updriftは、Bluesky向けのアナリティクス・予約投稿・エンゲージメントツールです。1時間ごとのフォロワー統計を提供し、自分のデータに基づいて最適な投稿時間を提案してその時間帯に投稿を予約でき、リプライ、メンション、引用を1つの受信箱にまとめます。"
+      },
+      {
+        "question": "Updriftは無料ですか？",
+        "answer": "はい、Blueskyアカウント1つの統計、リンクページ、朝のまとめが使える無料プランがあり、カード登録は不要です。有料プランはPersonalの月額2ポンドから、5アカウントに対応するStudioの月額12ポンドまであり、有料プランにはカード登録不要の7日間トライアルがあります。"
+      },
+      {
+        "question": "UpdriftにBlueskyのパスワードは必要ですか？",
+        "answer": "いいえ。Bluesky自身のサインインでUpdriftを承認するため、パスワードをUpdriftに入力することはなく、Blueskyからいつでもアクセスを取り消せます。"
+      },
+      {
+        "question": "Updriftで複数のBlueskyアカウントを管理できますか？",
+        "answer": "はい。Duoプランは2アカウント、Studioプランは5アカウントに対応しており、Duoでは追加料金でアカウントを増やせます。これらのプランでは、自分のアカウント間でのリポストや引用もできます。"
+      },
+      {
+        "question": "Updriftを解約するとデータはどうなりますか？",
+        "answer": "解約はワンクリックで完了し、Updriftはデータを90日間保持した後に削除します。"
+      }
+    ]
+  },
+  "updrift-link": {
+    "description": "Blueskyハンドルをアドレスに使える無料のリンクまとめページで、各リンクのクリック数も確認できます。",
+    "faq": [
+      {
+        "question": "updrift.linkとは何ですか？",
+        "answer": "updrift.linkは、UpdriftがBlueskyユーザー向けに提供する無料のリンクまとめ（link-in-bio）ページです。最大20件のリンクと短い自己紹介を掲載でき、最新のBluesky投稿を表示することもできます。広告はなく、各リンクのクリック数が表示されます。"
+      },
+      {
+        "question": "updrift.linkは無料ですか？",
+        "answer": "はい。リンクページはUpdriftの無料プランに含まれており、カード登録もトライアルも不要です。"
+      },
+      {
+        "question": "updrift.linkのページはどんなアドレスになりますか？",
+        "answer": "Blueskyのハンドルをそのままアドレスとして使えます（例：updrift.link/yourname.bsky.social）。英数字3〜30文字の短い名前を選ぶこともできます。"
+      },
+      {
+        "question": "updrift.linkはどんなクリックデータを記録しますか？",
+        "answer": "各リンクについて総クリック数と過去30日間のクリック数が表示され、日時、おおよその国、参照元サイトが記録されます。Updriftによると、IPアドレスや訪問者の身元は記録せず、Cookieも使用しません。"
+      },
+      {
+        "question": "updrift.linkにBlueskyのパスワードを渡す必要はありますか？",
+        "answer": "いいえ。Bluesky自身のサインインで連携するため、Updriftがパスワードを見ることはありません。"
+      }
+    ]
+  },
+  "vanity-blue": {
+    "description": "Blueskyのカスタムハンドルを取得できるサービスです。",
+    "faq": [
+      {
+        "question": "Vanity Blueとは何ですか？",
+        "answer": "Vanity Blueは、標準のbsky.socialハンドルの代わりに、academics.blue、programmer.blue、creator.blue、teacher.blueなど、職業や趣味にちなんだドメインでBlueskyのカスタムハンドルを取得できるサービスです。"
+      },
+      {
+        "question": "Vanity Blueのハンドルは無料ですか？",
+        "answer": "はい。サイトによると、すべてのBlueskyハンドルを無料で利用できます。"
+      },
+      {
+        "question": "独自ドメインや技術的な設定は必要ですか？",
+        "answer": "いいえ。Vanity Blueが用意しているドメインから選ぶだけで、サイトによるとドメインや技術的な設定は不要です。"
+      },
+      {
+        "question": "Vanity Blueではどんなハンドルのスタイルがありますか？",
+        "answer": "journalists.blue、creator.blue、gamer.blue、rustacean.blue、potato.engineerなど25種類以上のスタイルがあり、新しいスタイルも定期的に追加されています。新しいスタイルはBlueskyでリクエストできます。"
+      },
+      {
+        "question": "Vanity Blueのハンドルは一度取得すれば終わりですか？",
+        "answer": "はい。ハンドルは一度無料で取得するだけで、サイトではサブスクリプションや隠れた料金のない永久利用と説明されています。"
+      },
+      {
+        "question": "Vanity Blueは誰が運営していますか？",
+        "answer": "Vanity Blueは、Mike Diarmidが開発した無料サービスで、任意の寄付で運営されています。"
+      }
+    ]
+  },
+  "deletem": {
+    "description": "日付やキーワードで絞り込み、ドライランとエクスポートを経てBlueskyの投稿・いいね・リポストを一括削除できるツール。手動削除は無料です。",
+    "faq": [
+      {
+        "question": "Deletemとは？",
+        "answer": "Blueskyの投稿・いいね・リポストを一括削除できるWebツールです。フィルターを設定し、該当する項目をプレビューしてから、まとめて削除します。"
+      },
+      {
+        "question": "Deletemは無料ですか？",
+        "answer": "はい。手動での削除は無料で、任意のチップを受け付けています。"
+      },
+      {
+        "question": "Deletemにパスワードを渡す必要はありますか？",
+        "answer": "いいえ。Blueskyまたはご自身のPDSのOAuthでサインインするため、パスワードはサイトに届きません。投稿やいいねは保存しないとしています。"
+      },
+      {
+        "question": "削除前にプレビューやバックアップはできますか？",
+        "answer": "はい。ドライランで何も削除せずに対象を確認でき、該当する項目を先にCSVまたはJSONでエクスポートできます。"
+      },
+      {
+        "question": "セルフホストのPDSのアカウントでも使えますか？",
+        "answer": "はい。bsky.socialのハンドル、独自ドメインのハンドル、セルフホストのPDSのアカウントに対応しています。"
+      }
+    ]
+  },
+  "bsky-delete": {
+    "description": "Blueskyの投稿・いいね・リポストの一括削除と一括フォロー解除ができるツール。削除前に絞り込みとエクスポートが可能です。",
+    "faq": [
+      {
+        "question": "BskyDeleteとは？",
+        "answer": "Blueskyの投稿・いいね・リポストを確認・絞り込み・エクスポートし、一括削除できるWebアプリです。一括フォロー解除にも対応しています。"
+      },
+      {
+        "question": "BskyDeleteは無料ですか？",
+        "answer": "無料プランでは1日30件まで削除またはフォロー解除ができます。有料プランは月額12ドルまたは年額60ドルで1日の上限がなくなりますが、Bluesky側のAPIレート制限は適用されます。"
+      },
+      {
+        "question": "Blueskyアカウントとはどう連携しますか？",
+        "answer": "AT Protocol公式のOAuthで連携するため、Blueskyのパスワードは求められません。"
+      },
+      {
+        "question": "どんなフィルターがありますか？",
+        "answer": "期間、いいね数、リポスト数、投稿内のキーワード、コンテンツの種類で絞り込み、削除前に結果をプレビューまたはエクスポートできます。"
+      }
+    ]
+  },
+  "redact": {
+    "description": "Blueskyの投稿・返信・引用・リポスト・いいねを一括削除できるデスクトップ・モバイルアプリ。定期的な自動削除にも対応。",
+    "faq": [
+      {
+        "question": "Redactとは？",
+        "answer": "さまざまなサービスのコンテンツを一括削除できるプライバシーアプリです。Blueskyでは投稿・引用・返信・リポスト・いいねを削除できます。"
+      },
+      {
+        "question": "RedactはBlueskyで無料で使えますか？",
+        "answer": "いいえ。Blueskyの削除にはPremiumプランが必要としています。"
+      },
+      {
+        "question": "Redactはどのプラットフォームで使えますか？",
+        "answer": "デスクトップではWindows・macOS・Linux、モバイルではiPhoneとAndroidで使えます。"
+      },
+      {
+        "question": "古いBluesky投稿を自動削除できますか？",
+        "answer": "はい。Disappearing Mode（自動消去モード）や定期クリーンアップで、指定した期間を過ぎた投稿・リポスト・いいねを削除できます。"
+      },
+      {
+        "question": "RedactはBlueskyのログイン情報を保存しますか？",
+        "answer": "サインインは端末とBlueskyの間で行われ、ログイン情報はRedactのサーバーに保存されないとしています。"
+      }
+    ]
+  },
+  "postsweep": {
+    "description": "経過日数、いいねの少なさ、不適切な言葉など、設定したルールに基づいてBlueskyの投稿を定期的に自動削除するツール。",
+    "faq": [
+      {
+        "question": "Postsweepとは？",
+        "answer": "設定したルールに基づいてBlueskyのアクティビティを自動削除するツールです。たとえば指定した日数より古い投稿や、反応の少ない投稿を削除できます。"
+      },
+      {
+        "question": "Postsweepの料金は？",
+        "answer": "執筆時点で月額3.99ドルで、削除数無制限、定期スイープ、ルール3件までが含まれます。サイトではパブリックベータとしています。"
+      },
+      {
+        "question": "どんなフィルターを使えますか？",
+        "answer": "期間、不適切な言葉、エンゲージメント数、ratio（批判的な返信が多い状態）、コンテンツの種類で絞り込めます。"
+      },
+      {
+        "question": "削除された投稿を後で見られますか？",
+        "answer": "はい。投稿アーカイブで、Postsweepが削除した投稿を確認できます。"
+      }
+    ]
+  },
+  "skeeter-deleter": {
+    "description": "Blueskyのデータをアーカイブしてから、古い投稿や拡散した投稿を削除し、いいねを取り消すオープンソースのコマンドラインツール。",
+    "faq": [
+      {
+        "question": "skeeter-deleterとは？",
+        "answer": "Blueskyのデータのアーカイブをダウンロードし、いいねを取り消して、経過日数やリポスト数に応じて投稿を削除するオープンソースのPythonコマンドラインツールです。"
+      },
+      {
+        "question": "skeeter-deleterは無料ですか？",
+        "answer": "はい。MITライセンスのオープンソースです。"
+      },
+      {
+        "question": "残したい投稿はどうすればいいですか？",
+        "answer": "自分の投稿にいいねしておくと保持されます。後でいいねを取り消すと、次回の実行で削除される可能性があります。"
+      },
+      {
+        "question": "自動で実行できますか？",
+        "answer": "はい。GitHub Actionやクラウド関数などで定期実行でき、--yesフラグで確認をスキップできます。"
+      },
+      {
+        "question": "安全に使えますか？",
+        "answer": "READMEには、このコードは非常に破壊的で自己責任で使うよう警告があります。Blueskyのユーザー名とパスワードを環境変数で渡す必要があるため、アプリパスワードの利用を検討してください。"
+      }
+    ]
+  },
+  "bskyviewer-app": {
+    "description": "ログインせずにBlueskyの公開投稿やプロフィールを閲覧でき、公開投稿のいいねの確認や、画像・動画・GIFのダウンロードもできるツール。",
+    "faq": [
+      {
+        "question": "BskyViewer.appとは？",
+        "answer": "Blueskyの公開投稿とプロフィールを閲覧できる無料のWebビューアーです。投稿のリンクやハンドルを入力すると、投稿・メディア・直接の返信や、プロフィールの自己紹介・各種数・最近の投稿を表示します。"
+      },
+      {
+        "question": "Blueskyアカウントは必要ですか？",
+        "answer": "いいえ。Blueskyの公開APIで公開データを読み取るため、パスワードやアプリパスワードは不要です。"
+      },
+      {
+        "question": "Blueskyの動画や画像をダウンロードできますか？",
+        "answer": "はい。投稿の動画をMP4で保存、アニメーション投稿をGIFでダウンロード、添付画像を保存するツールがあります。"
+      },
+      {
+        "question": "誰がいいねしたかを確認できますか？",
+        "answer": "はい。Likes Viewerで、いいねの総数といいねした公開アカウントを確認できます。"
+      },
+      {
+        "question": "キーワードで検索できますか？",
+        "answer": "いいえ。完全なハンドル、または投稿・プロフィールのリンクで調べるツールで、表示名・キーワード・ハッシュタグでの検索には対応していません。"
+      }
+    ]
+  }
+}
