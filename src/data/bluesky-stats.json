@@ -1,0 +1,432 @@
+{
+  "source": {
+    "name": "Bluesky stats by Jaz",
+    "url": "https://bsky.jazco.dev/stats"
+  },
+  "updatedAt": "2026-12-01T19:23:25.713122207Z",
+  "totals": {
+    "month": "2026-12",
+    "date": "2026-12-01",
+    "totalUsers": 47948492,
+    "totalPosts": 3477092743,
+    "totalFollows": 4039373831,
+    "totalLikes": 19399470236
+  },
+  "snapshots": [
+    {
+      "month": "2026-12",
+      "date": "2026-12-01",
+      "totalUsers": 47948492,
+      "totalPosts": 3477092743,
+      "totalFollows": 4039373831,
+      "totalLikes": 19399470236
+    }
+  ],
+  "monthly": [
+    {
+      "month": "2023-03",
+      "days": 31,
+      "avgDailyPosters": 579,
+      "avgDailyPosts": 3733,
+      "avgDailyLikes": 6914,
+      "avgDailyFollows": 4446,
+      "totalPosts": 115717
+    },
+    {
+      "month": "2023-04",
+      "days": 30,
+      "avgDailyPosters": 5645,
+      "avgDailyPosts": 46683,
+      "avgDailyLikes": 127608,
+      "avgDailyFollows": 92481,
+      "totalPosts": 1400482
+    },
+    {
+      "month": "2023-05",
+      "days": 31,
+      "avgDailyPosters": 13139,
+      "avgDailyPosts": 100020,
+      "avgDailyLikes": 311683,
+      "avgDailyFollows": 101127,
+      "totalPosts": 3100631
+    },
+    {
+      "month": "2023-06",
+      "days": 30,
+      "avgDailyPosters": 16408,
+      "avgDailyPosts": 114975,
+      "avgDailyLikes": 387271,
+      "avgDailyFollows": 90304,
+      "totalPosts": 3449249
+    },
+    {
+      "month": "2023-07",
+      "days": 31,
+      "avgDailyPosters": 53400,
+      "avgDailyPosts": 330235,
+      "avgDailyLikes": 1161444,
+      "avgDailyFollows": 383049,
+      "totalPosts": 10237284
+    },
+    {
+      "month": "2023-08",
+      "days": 31,
+      "avgDailyPosters": 82159,
+      "avgDailyPosts": 448603,
+      "avgDailyLikes": 1596668,
+      "avgDailyFollows": 468811,
+      "totalPosts": 13906680
+    },
+    {
+      "month": "2023-09",
+      "days": 30,
+      "avgDailyPosters": 118365,
+      "avgDailyPosts": 593985,
+      "avgDailyLikes": 2227910,
+      "avgDailyFollows": 670060,
+      "totalPosts": 17819547
+    },
+    {
+      "month": "2023-10",
+      "days": 31,
+      "avgDailyPosters": 159479,
+      "avgDailyPosts": 776639,
+      "avgDailyLikes": 3079279,
+      "avgDailyFollows": 904225,
+      "totalPosts": 24075810
+    },
+    {
+      "month": "2023-11",
+      "days": 30,
+      "avgDailyPosters": 146211,
+      "avgDailyPosts": 702496,
+      "avgDailyLikes": 2721096,
+      "avgDailyFollows": 549922,
+      "totalPosts": 21074880
+    },
+    {
+      "month": "2023-12",
+      "days": 31,
+      "avgDailyPosters": 136966,
+      "avgDailyPosts": 647235,
+      "avgDailyLikes": 2483144,
+      "avgDailyFollows": 397262,
+      "totalPosts": 20064270
+    },
+    {
+      "month": "2024-01",
+      "days": 31,
+      "avgDailyPosters": 128840,
+      "avgDailyPosts": 629155,
+      "avgDailyLikes": 2379658,
+      "avgDailyFollows": 237366,
+      "totalPosts": 19503794
+    },
+    {
+      "month": "2024-02",
+      "days": 29,
+      "avgDailyPosters": 256847,
+      "avgDailyPosts": 1081100,
+      "avgDailyLikes": 3824946,
+      "avgDailyFollows": 1059177,
+      "totalPosts": 31351892
+    },
+    {
+      "month": "2024-03",
+      "days": 31,
+      "avgDailyPosters": 193747,
+      "avgDailyPosts": 884486,
+      "avgDailyLikes": 3161727,
+      "avgDailyFollows": 282927,
+      "totalPosts": 27419059
+    },
+    {
+      "month": "2024-04",
+      "days": 30,
+      "avgDailyPosters": 174725,
+      "avgDailyPosts": 849037,
+      "avgDailyLikes": 3102176,
+      "avgDailyFollows": 522983,
+      "totalPosts": 25471109
+    },
+    {
+      "month": "2024-05",
+      "days": 31,
+      "avgDailyPosters": 156526,
+      "avgDailyPosts": 804323,
+      "avgDailyLikes": 2964875,
+      "avgDailyFollows": 211153,
+      "totalPosts": 24934016
+    },
+    {
+      "month": "2024-06",
+      "days": 30,
+      "avgDailyPosters": 164530,
+      "avgDailyPosts": 930251,
+      "avgDailyLikes": 3263625,
+      "avgDailyFollows": 542785,
+      "totalPosts": 27907522
+    },
+    {
+      "month": "2024-07",
+      "days": 31,
+      "avgDailyPosters": 147633,
+      "avgDailyPosts": 818451,
+      "avgDailyLikes": 3139083,
+      "avgDailyFollows": 199260,
+      "totalPosts": 25371978
+    },
+    {
+      "month": "2024-08",
+      "days": 31,
+      "avgDailyPosters": 172580,
+      "avgDailyPosts": 955259,
+      "avgDailyLikes": 3897605,
+      "avgDailyFollows": 1182020,
+      "totalPosts": 29613015
+    },
+    {
+      "month": "2024-09",
+      "days": 30,
+      "avgDailyPosters": 595020,
+      "avgDailyPosts": 3118313,
+      "avgDailyLikes": 12859103,
+      "avgDailyFollows": 3339879,
+      "totalPosts": 93549403
+    },
+    {
+      "month": "2024-10",
+      "days": 31,
+      "avgDailyPosters": 569410,
+      "avgDailyPosts": 2813871,
+      "avgDailyLikes": 13243685,
+      "avgDailyFollows": 4576802,
+      "totalPosts": 87229989
+    },
+    {
+      "month": "2024-11",
+      "days": 30,
+      "avgDailyPosters": 1023239,
+      "avgDailyPosts": 5155782,
+      "avgDailyLikes": 29854984,
+      "avgDailyFollows": 22635530,
+      "totalPosts": 154673459
+    },
+    {
+      "month": "2024-12",
+      "days": 31,
+      "avgDailyPosters": 984478,
+      "avgDailyPosts": 4945968,
+      "avgDailyLikes": 28635946,
+      "avgDailyFollows": 13410662,
+      "totalPosts": 153324999
+    },
+    {
+      "month": "2025-01",
+      "days": 31,
+      "avgDailyPosters": 984978,
+      "avgDailyPosts": 4965508,
+      "avgDailyLikes": 30261021,
+      "avgDailyFollows": 14942915,
+      "totalPosts": 153930753
+    },
+    {
+      "month": "2025-02",
+      "days": 28,
+      "avgDailyPosters": 981274,
+      "avgDailyPosts": 5124285,
+      "avgDailyLikes": 32975295,
+      "avgDailyFollows": 8277780,
+      "totalPosts": 143479980
+    },
+    {
+      "month": "2025-03",
+      "days": 31,
+      "avgDailyPosters": 888735,
+      "avgDailyPosts": 4764180,
+      "avgDailyLikes": 30212197,
+      "avgDailyFollows": 6113524,
+      "totalPosts": 147689588
+    },
+    {
+      "month": "2025-04",
+      "days": 30,
+      "avgDailyPosters": 815047,
+      "avgDailyPosts": 4355478,
+      "avgDailyLikes": 27725027,
+      "avgDailyFollows": 7219460,
+      "totalPosts": 130664330
+    },
+    {
+      "month": "2025-05",
+      "days": 31,
+      "avgDailyPosters": 742925,
+      "avgDailyPosts": 4019920,
+      "avgDailyLikes": 22153996,
+      "avgDailyFollows": 3942306,
+      "totalPosts": 124617506
+    },
+    {
+      "month": "2025-06",
+      "days": 30,
+      "avgDailyPosters": 709951,
+      "avgDailyPosts": 3944662,
+      "avgDailyLikes": 23735642,
+      "avgDailyFollows": 3022210,
+      "totalPosts": 118339848
+    },
+    {
+      "month": "2025-07",
+      "days": 31,
+      "avgDailyPosters": 669999,
+      "avgDailyPosts": 3788804,
+      "avgDailyLikes": 21308959,
+      "avgDailyFollows": 2970992,
+      "totalPosts": 117452926
+    },
+    {
+      "month": "2025-08",
+      "days": 31,
+      "avgDailyPosters": 646744,
+      "avgDailyPosts": 3678279,
+      "avgDailyLikes": 20989636,
+      "avgDailyFollows": 2945006,
+      "totalPosts": 114026645
+    },
+    {
+      "month": "2025-09",
+      "days": 30,
+      "avgDailyPosters": 650598,
+      "avgDailyPosts": 3709597,
+      "avgDailyLikes": 21940079,
+      "avgDailyFollows": 2407866,
+      "totalPosts": 111287899
+    },
+    {
+      "month": "2025-10",
+      "days": 31,
+      "avgDailyPosters": 631770,
+      "avgDailyPosts": 3566588,
+      "avgDailyLikes": 20774806,
+      "avgDailyFollows": 2214479,
+      "totalPosts": 110564226
+    },
+    {
+      "month": "2025-11",
+      "days": 30,
+      "avgDailyPosters": 607097,
+      "avgDailyPosts": 3381990,
+      "avgDailyLikes": 20123395,
+      "avgDailyFollows": 2165237,
+      "totalPosts": 101459691
+    },
+    {
+      "month": "2025-12",
+      "days": 31,
+      "avgDailyPosters": 607616,
+      "avgDailyPosts": 3377892,
+      "avgDailyLikes": 18815744,
+      "avgDailyFollows": 2308329,
+      "totalPosts": 104714659
+    },
+    {
+      "month": "2026-01",
+      "days": 31,
+      "avgDailyPosters": 673433,
+      "avgDailyPosts": 3946559,
+      "avgDailyLikes": 22945008,
+      "avgDailyFollows": 2570533,
+      "totalPosts": 122343316
+    },
+    {
+      "month": "2026-02",
+      "days": 28,
+      "avgDailyPosters": 650114,
+      "avgDailyPosts": 3779240,
+      "avgDailyLikes": 20946875,
+      "avgDailyFollows": 2491815,
+      "totalPosts": 105818723
+    },
+    {
+      "month": "2026-03",
+      "days": 31,
+      "avgDailyPosters": 626414,
+      "avgDailyPosts": 3681351,
+      "avgDailyLikes": 20264643,
+      "avgDailyFollows": 1886784,
+      "totalPosts": 114121867
+    },
+    {
+      "month": "2026-04",
+      "days": 30,
+      "avgDailyPosters": 563669,
+      "avgDailyPosts": 3272547,
+      "avgDailyLikes": 18779564,
+      "avgDailyFollows": 1838549,
+      "totalPosts": 98176419
+    },
+    {
+      "month": "2026-05",
+      "days": 31,
+      "avgDailyPosters": 584253,
+      "avgDailyPosts": 3459930,
+      "avgDailyLikes": 18833846,
+      "avgDailyFollows": 1967714,
+      "totalPosts": 107257815
+    },
+    {
+      "month": "2026-06",
+      "days": 30,
+      "avgDailyPosters": 587347,
+      "avgDailyPosts": 3576503,
+      "avgDailyLikes": 19818609,
+      "avgDailyFollows": 1991621,
+      "totalPosts": 107295091
+    },
+    {
+      "month": "2026-07",
+      "days": 31,
+      "avgDailyPosters": 574010,
+      "avgDailyPosts": 3523114,
+      "avgDailyLikes": 19773569,
+      "avgDailyFollows": 1856440,
+      "totalPosts": 109216537
+    },
+    {
+      "month": "2026-08",
+      "days": 31,
+      "avgDailyPosters": 555232,
+      "avgDailyPosts": 3332376,
+      "avgDailyLikes": 18788160,
+      "avgDailyFollows": 2053826,
+      "totalPosts": 103303648
+    },
+    {
+      "month": "2026-09",
+      "days": 30,
+      "avgDailyPosters": 557994,
+      "avgDailyPosts": 3355887,
+      "avgDailyLikes": 18853470,
+      "avgDailyFollows": 1825903,
+      "totalPosts": 100676604
+    },
+    {
+      "month": "2026-10",
+      "days": 31,
+      "avgDailyPosters": 569618,
+      "avgDailyPosts": 3426371,
+      "avgDailyLikes": 20713440,
+      "avgDailyFollows": 2120382,
+      "totalPosts": 106217503
+    },
+    {
+      "month": "2026-11",
+      "days": 30,
+      "avgDailyPosters": 573776,
+      "avgDailyPosts": 3534018,
+      "avgDailyLikes": 22949316,
+      "avgDailyFollows": 2008097,
+      "totalPosts": 106020552
+    }
+  ]
+}
