@@ -1,0 +1,204 @@
+---
+import { Image, getImage } from "astro:assets";
+
+import Breadcrumbs from "~/components/Breadcrumbs.astro";
+import FaqList from "~/components/FaqList.astro";
+import ToolCard from "~/components/ToolCard.astro";
+import Button from "~/components/ui/Button.astro";
+import Card from "~/components/ui/Card.astro";
+import Grid from "~/components/ui/Grid.astro";
+import Intro from "~/components/ui/Intro.astro";
+import Link from "~/components/ui/Link.astro";
+import { type Locale, localizePath, t } from "~/i18n/ui";
+import Layout from "~/layouts/Layout.astro";
+import { getGuides } from "~/lib/guides";
+import {
+  absoluteUrl,
+  alternativesPath,
+  breadcrumbJsonLd,
+  categoryPath,
+  faqJsonLd,
+  guidePath,
+  toolPath,
+} from "~/lib/seo";
+import {
+  ALTERNATIVES_PAGE_LIMIT,
+  ARCHIVED_CATEGORY,
+  type Tool,
+  getAlternatives,
+  getCategory,
+  getCategoryText,
+  getToolDescription,
+  getToolText,
+  getToolTitle,
+  toolSlug,
+} from "~/lib/tools";
+
+type Props = { tool: Tool; locale: Locale };
+const { tool, locale } = Astro.props;
+const l = (path: string) => localizePath(path, locale);
+const slug = toolSlug(tool);
+const { description, faq } = getToolText(tool, locale);
+
+let screenshot: ImageMetadata | null = null;
+const importedImages = import.meta.glob<{ default: ImageMetadata }>(
+  "~/assets/screenshots/tools/*.webp"
+);
+
+for (const imagePath of Object.keys(importedImages)) {
+  if (imagePath.includes(tool.screenshotPath)) {
+    screenshot = (await importedImages[imagePath]()).default;
+  }
+}
+
+const socialImage = screenshot
+  ? (await getImage({ src: screenshot, width: 1200, format: "jpeg" })).src
+  : undefined;
+
+const alternatives = getAlternatives(tool);
+const allAlternatives = getAlternatives(tool, ALTERNATIVES_PAGE_LIMIT);
+const relatedGuides = (await getGuides(locale)).filter((guide) =>
+  guide.data.relatedTools.includes(slug)
+);
+
+const categoryName = (name: string) => {
+  const category = getCategory(name);
+  return category ? getCategoryText(category, locale).heading : name;
+};
+
+const primaryCategory = tool.archived ? ARCHIVED_CATEGORY : tool.categories[0];
+
+const crumbs = [
+  { name: t(locale, "breadcrumb.home"), path: l("/") },
+  ...(primaryCategory
+    ? [{ name: categoryName(primaryCategory), path: l(categoryPath(primaryCategory)) }]
+    : []),
+  { name: tool.name, path: l(toolPath(tool.name)) },
+];
+
+const jsonLd: Record<string, unknown>[] = [
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    name: tool.name,
+    description,
+    inLanguage: locale,
+    ...(!tool.archived && { url: tool.url }),
+    mainEntityOfPage: absoluteUrl(l(toolPath(tool.name))),
+    applicationCategory: tool.categories.includes("Extensions")
+      ? "BrowserApplication"
+      : "SocialNetworkingApplication",
+    operatingSystem: tool.categories.includes("Extensions") ? "Chrome" : "Web",
+    ...(socialImage && { image: new URL(socialImage, Astro.site).toString() }),
+  },
+  breadcrumbJsonLd(crumbs),
+  ...(faq.length ? [faqJsonLd(faq)] : []),
+];
+---
+
+<Layout
+  title={getToolTitle(tool, locale)}
+  description={getToolDescription(tool, alternatives.length, locale)}
+  image={socialImage}
+  jsonLd={jsonLd}
+>
+  <Breadcrumbs crumbs={crumbs} />
+
+  <div class="flex flex-col gap-12 lg:flex-row">
+    <Intro class="w-full">
+      <Fragment slot="title">{tool.name}</Fragment>
+
+      <Fragment slot="description">
+        {description}
+      </Fragment>
+
+      {
+        !!tool.categories?.length && (
+          <div class="flex flex-wrap items-center gap-x-3 gap-y-2">
+            {tool.categories.map((category) => (
+              <Link href={l(categoryPath(category))}>
+                <span class="opacity-50">#</span>
+                {categoryName(category)}
+              </Link>
+            ))}
+          </div>
+        )
+      }
+
+      {
+        tool.archived ? (
+          <p class="max-w-2xl p-4 rounded-lg border bg-card text-secondary text-pretty">
+            <strong class="text-foreground">{t(locale, "tool.archived.title")}</strong>{" "}
+            {t(locale, "tool.archived.text", { name: tool.name })}{" "}
+            <a href={l(categoryPath(ARCHIVED_CATEGORY))} class="underline hover:no-underline">
+              {t(locale, "tool.archived.link")}
+            </a>
+            {locale === "en" ? "." : "をご覧ください。"}
+          </p>
+        ) : (
+          <a href={tool.url} target="_blank" rel="noopener noreferrer" class="group mt-2">
+            <Button variant="primary">{t(locale, "tool.visit", { name: tool.name })}</Button>
+          </a>
+        )
+      }
+    </Intro>
+
+    {
+      screenshot && (
+        <Image
+          src={screenshot}
+          alt={t(locale, "tool.screenshot", { name: tool.name })}
+          height={720}
+          width={1280}
+          loading="eager"
+          class="w-full border rounded-xl self-start lg:w-3/5"
+        />
+      )
+    }
+  </div>
+
+  {faq.length > 0 && <FaqList title={t(locale, "tool.faq", { name: tool.name })} faq={faq} />}
+
+  {
+    relatedGuides.length > 0 && (
+      <section class="flex flex-col gap-6 sm:gap-4">
+        <h2 class="text-2xl font-bold lg:text-3xl">{t(locale, "tool.relatedGuides")}</h2>
+        <Grid>
+          {relatedGuides.map((guide) => (
+            <Card
+              href={l(guidePath(guide.slug))}
+              name={guide.data.title}
+              description={guide.data.description}
+              buttonText={t(locale, "card.readGuide")}
+            />
+          ))}
+        </Grid>
+      </section>
+    )
+  }
+
+  {
+    alternatives.length > 0 && (
+      <section id="alternatives" class="flex flex-col gap-6 sm:gap-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <h2 class="text-2xl font-bold lg:text-3xl">
+            {t(locale, "tool.alternatives", { name: tool.name })}
+          </h2>
+          {allAlternatives.length >= 3 && (
+            <a href={l(alternativesPath(tool.name))} class="underline hover:no-underline">
+              {t(locale, "tool.allAlternatives", {
+                name: tool.name,
+                count: allAlternatives.length,
+              })}
+            </a>
+          )}
+        </div>
+        <Grid>
+          {alternatives.map((alternative) => (
+            <ToolCard tool={alternative} locale={locale} />
+          ))}
+        </Grid>
+      </section>
+    )
+  }
+</Layout>
