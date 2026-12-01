@@ -1,33 +1,16 @@
 ---
-import slugify from "@sindresorhus/slugify";
-import Intro from "~/components/ui/Intro.astro";
-import Layout from "~/layouts/Layout.astro";
+import { toSlug } from "~/lib/seo";
+import { allCategories } from "~/lib/tools";
+import CategoryPage from "~/views/CategoryPage.astro";
 
-import categories from "~/categories.json";
-import ToolCard from "~/components/ToolCard.astro";
-import Grid from "~/components/ui/Grid.astro";
-import tools from "~/tools.json";
-
-export async function getStaticPaths() {
-  return categories.map((category) => ({
-    params: { category: slugify(category.name, { decamelize: true }) },
+export function getStaticPaths() {
+  return allCategories.map((category) => ({
+    params: { category: toSlug(category.name) },
     props: { category },
   }));
 }
 
 const { category } = Astro.props;
-
-const toolsInCategory = tools.filter(({ categories }) =>
-  categories.includes(category.name)
-);
 ---
 
-<Layout title={`Bluesky ${category.name}`}>
-  <Intro class="w-full">
-    <Fragment slot="title">{`Bluesky ${category.name}`}</Fragment>
-  </Intro>
-
-  <Grid>
-    {toolsInCategory.map((tool) => <ToolCard tool={tool} />)}
-  </Grid>
-</Layout>
+<CategoryPage category={category} locale="en" />
