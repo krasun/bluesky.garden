@@ -736,6 +736,39 @@
     "seoTitle": "BskyDelete: Bulk Delete Bluesky Posts & Mass Unfollow"
   },
   {
+    "name": "BskyViewer.app",
+    "url": "https://bskyviewer.app/",
+    "description": "View public Bluesky posts and profiles without signing in, check likes on public posts, and download supported images, videos, or GIFs.",
+    "screenshotPath": "assets/screenshots/tools/bskyviewer-app.webp",
+    "categories": [
+      "Discovery"
+    ],
+    "faviconPath": "assets/favicons/tools/bskyviewer-app.png",
+    "seoTitle": "BskyViewer.app: View Bluesky Posts & Profiles Without an Account",
+    "faq": [
+      {
+        "question": "What is BskyViewer.app?",
+        "answer": "BskyViewer.app is a free web viewer for public Bluesky posts and profiles. You paste a post link or enter a handle and read the post, its media and direct replies, or a profile's bio, counts and recent posts."
+      },
+      {
+        "question": "Do I need a Bluesky account to use BskyViewer.app?",
+        "answer": "No. It reads public data through Bluesky's public API and never asks for your password or an app password."
+      },
+      {
+        "question": "Can BskyViewer.app download Bluesky videos and images?",
+        "answer": "Yes. It has separate tools to save a post's native video as MP4, download animated posts as GIFs and save attached images."
+      },
+      {
+        "question": "Can I see who liked a Bluesky post?",
+        "answer": "Yes. Its Likes Viewer shows the total likes and the public accounts that liked a post."
+      },
+      {
+        "question": "Can I search Bluesky by keyword with it?",
+        "answer": "No. It looks up a complete handle or a post or profile link; it doesn't search by display name, keyword or hashtag."
+      }
+    ]
+  },
+  {
     "name": "Deletem",
     "url": "https://www.deletem.app",
     "description": "Bulk delete Bluesky posts, likes and reposts with date and keyword filters, a dry run and an export first. Free for manual deletion.",
