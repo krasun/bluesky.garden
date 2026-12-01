@@ -1,0 +1,26 @@
+---
+import Button from "~/components/ui/Button.astro";
+import Intro from "~/components/ui/Intro.astro";
+import { type Locale, localizePath, t } from "~/i18n/ui";
+import Layout from "~/layouts/Layout.astro";
+
+type Props = { locale: Locale };
+const { locale } = Astro.props;
+---
+
+<Layout
+  title={t(locale, "notFound.title")}
+  description={t(locale, "notFound.description")}
+  noindex
+  translated={false}
+>
+  <Intro class="w-full">
+    <Fragment slot="title">{t(locale, "notFound.heading")}</Fragment>
+    <Fragment slot="description">{t(locale, "notFound.text")}</Fragment>
+
+    <div class="flex flex-wrap gap-3">
+      <a href={localizePath("/", locale)}><Button variant="primary">{t(locale, "notFound.tools")}</Button></a>
+      <a href={localizePath("/guides", locale)}><Button>{t(locale, "notFound.guides")}</Button></a>
+    </div>
+  </Intro>
+</Layout>
