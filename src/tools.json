@@ -1625,6 +1625,30 @@
     ]
   },
   {
+    "name": "TheBlue Bluesky Wrap 2026",
+    "url": "https://theblue.social/tools/bluesky-wrap-2026",
+    "description": "A 2026 so-far recap of your connected Bluesky account, with your top posts, most-used hashtag, top emojis and a posting archetype. Each recap shows the dates it covers.",
+    "categories": [
+      "Analytics",
+      "Profile Fun"
+    ],
+    "faviconPath": "assets/favicons/tools/the-blue.png",
+    "faq": [
+      {
+        "question": "What is TheBlue Bluesky Wrap 2026?",
+        "answer": "It is a recap of your Bluesky activity from January 1, 2026 through today, made by TheBlue.social. It shows your posts and replies, top posts, most-used hashtag, top emojis and a posting archetype."
+      },
+      {
+        "question": "Is TheBlue Bluesky Wrap 2026 free?",
+        "answer": "Generating the recap is free. You sign in to TheBlue.social and connect your Bluesky account first."
+      },
+      {
+        "question": "Does it always cover the whole year?",
+        "answer": "Not always. Each recap shows the dates it covers and labels the result as partial history when it could not read your activity back to January 1."
+      }
+    ]
+  },
+  {
     "name": "TheBlue.social",
     "url": "https://theblue.social",
     "description": "Bluesky analytics, post scheduling and tools for Bluesky users.",
