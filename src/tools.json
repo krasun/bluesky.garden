@@ -1928,5 +1928,37 @@
         "answer": "Vanity Blue is a free service built by Mike Diarmid and supported by optional donations."
       }
     ]
+  },
+  {
+    "name": "overads",
+    "url": "https://overads.io/social-media-scheduler/bluesky",
+    "description": "Schedule Bluesky posts alongside six other networks from one queue, with an optional teammate approval before each post publishes.",
+    "screenshotPath": "assets/screenshots/tools/overads.webp",
+    "categories": [
+      "Scheduling"
+    ],
+    "faviconPath": "assets/favicons/tools/overads.png",
+    "faq": [
+      {
+        "question": "What is overads?",
+        "answer": "overads is a marketing tool for small teams that schedules and publishes posts to Bluesky, Instagram, Facebook, LinkedIn, X, Mastodon and Pinterest from one queue. It can also draft recurring posts from a one-sentence instruction."
+      },
+      {
+        "question": "How does overads connect to Bluesky?",
+        "answer": "You create an app password in Bluesky and paste it into overads with your handle. You can revoke it from Bluesky at any time, and your main password is never shared."
+      },
+      {
+        "question": "What can a Bluesky post scheduled with overads contain?",
+        "answer": "Up to 300 graphemes of text with up to 4 images, or 1 mp4 video up to 100 MB and 3 minutes. Links, mentions and hashtags are converted to rich-text facets automatically. Replies, quote posts and threads cannot be scheduled."
+      },
+      {
+        "question": "Can a teammate approve Bluesky posts before they go out?",
+        "answer": "Yes. Approval can be requested per post or required for every post by a workspace rule, and the post publishes only after a teammate approves it."
+      },
+      {
+        "question": "How much does overads cost?",
+        "answer": "overads is a paid tool. Its plan is listed at $59 a month, or $49 a month billed yearly, on the overads pricing page."
+      }
+    ]
   }
 ]
