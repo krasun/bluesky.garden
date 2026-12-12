@@ -1960,5 +1960,23 @@
         "answer": "overads is a paid tool. Its plan is listed at $59 a month, or $49 a month billed yearly, on the overads pricing page."
       }
     ]
+  },
+  {
+    "name": "Bluesky Map",
+    "url": "https://blueskymap.org",
+    "description": "A searchable directory of Bluesky tools and starter packs, browsable by category, tag or keyword.",
+    "categories": [
+      "Discovery"
+    ],
+    "faq": [
+      {
+        "question": "What is Bluesky Map?",
+        "answer": "Bluesky Map is a searchable directory of tools and starter packs for the Bluesky community. Each listing describes the resource so visitors can decide what to explore next."
+      },
+      {
+        "question": "Who is Bluesky Map for?",
+        "answer": "Bluesky users, creators, community managers, and developers looking for ecosystem tools such as clients, schedulers, analytics tools and crossposting services."
+      }
+    ]
   }
 ]
