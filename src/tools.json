@@ -2003,7 +2003,7 @@
   {
     "name": "Veto",
     "url": "https://ve2.app/",
-    "description": "A free web reader for exploring public Bluesky feeds and hiding repeat posts without unfollowing anyone.",
+    "description": "A free web reader for public Bluesky feeds that can set aside posts for review when different people express similar opinions in different words.",
     "categories": [
       "Feeds",
       "Discovery"
@@ -2014,12 +2014,12 @@
         "answer": "No. You can read public Bluesky posts and browse custom feeds without signing in."
       },
       {
-        "question": "What happens when I veto a post?",
-        "answer": "Veto hides the post, its reposts and copies it recognizes in the reader. You can review similar posts separately."
+        "question": "Can Veto recognize a similar opinion from another author?",
+        "answer": "Yes. When you veto a post, you can ask Veto to set aside posts that appear to take the same stance, even if the wording differs. You can review the matches and bring posts back."
       },
       {
-        "question": "Can I undo a veto?",
-        "answer": "Yes. Open Vetoed in your history and choose Undo veto to bring the post back."
+        "question": "Does a veto change what other people see?",
+        "answer": "No. It only changes your feed in Veto. It does not remove anyone’s posts from Bluesky."
       }
     ]
   },
