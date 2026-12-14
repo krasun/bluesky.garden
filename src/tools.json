@@ -2001,6 +2001,29 @@
     ]
   },
   {
+    "name": "Veto",
+    "url": "https://ve2.app/",
+    "description": "A free web reader for exploring public Bluesky feeds and hiding repeat posts without unfollowing anyone.",
+    "categories": [
+      "Feeds",
+      "Discovery"
+    ],
+    "faq": [
+      {
+        "question": "Do I need a Bluesky account to use Veto?",
+        "answer": "No. You can read public Bluesky posts and browse custom feeds without signing in."
+      },
+      {
+        "question": "What happens when I veto a post?",
+        "answer": "Veto hides the post, its reposts and copies it recognizes in the reader. You can review similar posts separately."
+      },
+      {
+        "question": "Can I undo a veto?",
+        "answer": "Yes. Open Vetoed in your history and choose Undo veto to bring the post back."
+      }
+    ]
+  },
+  {
     "name": "overads",
     "url": "https://overads.io/social-media-scheduler/bluesky",
     "description": "Schedule Bluesky posts alongside six other networks from one queue, with an optional teammate approval before each post publishes.",
