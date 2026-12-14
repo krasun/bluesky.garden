@@ -432,6 +432,28 @@
     "archived": true
   },
   {
+    "name": "Bluesky Shadowban Checker by Klipsy",
+    "url": "https://theklipsy.com/tools/bluesky-shadowban-checker",
+    "description": "Checks a Bluesky account for suspension, moderation labels, labelled posts and whether people search finds it.",
+    "categories": [
+      "Moderation"
+    ],
+    "faq": [
+      {
+        "question": "What does the Bluesky Shadowban Checker check?",
+        "answer": "It reads everything public that Bluesky uses to hide an account: suspension or takedown, moderation labels on the account and on its posts, and whether people search finds the handle."
+      },
+      {
+        "question": "Is it free and do I need to log in?",
+        "answer": "It is free with no sign-up. You type a handle; there is no password and nothing to log in to."
+      },
+      {
+        "question": "What can it not check?",
+        "answer": "Whether Bluesky’s feeds rank an account lower, and whether its posts show in post search, which needs a login. It does not show who blocked an account."
+      }
+    ]
+  },
+  {
     "name": "Bluesky Social Profile Statistics",
     "url": "https://bstat.app",
     "description": "A tool that tracks various Bluesky profile statistics.",
@@ -499,6 +521,29 @@
       }
     ],
     "archived": true
+  },
+  {
+    "name": "Bluesky Wrapped by Klipsy",
+    "url": "https://theklipsy.com/tools/bluesky-wrapped",
+    "description": "Your 2026 on Bluesky in one image to share: posts, best post, busiest month, words written and followers.",
+    "categories": [
+      "Analytics",
+      "Profile Fun"
+    ],
+    "faq": [
+      {
+        "question": "What is Bluesky Wrapped by Klipsy?",
+        "answer": "A year-in-review image for any public Bluesky account: posts and replies in 2026, the busiest month, words written, the post with the most likes and followers now."
+      },
+      {
+        "question": "Do I need my Bluesky password?",
+        "answer": "No. It reads only public posts through Bluesky’s public API, with no sign-up and no limit on how many you make."
+      },
+      {
+        "question": "Does Klipsy store my posts?",
+        "answer": "No. Your browser fetches the posts from Bluesky and draws the image on your own device, so your handle and posts never reach Klipsy’s server."
+      }
+    ]
   },
   {
     "name": "Bluesky Wrapped MadebyOlof",
@@ -914,6 +959,32 @@
       {
         "question": "Does Influence show analytics for Bluesky posts?",
         "answer": "Influence includes channel insights such as likes, comments and shares where each platform provides that data."
+      }
+    ]
+  },
+  {
+    "name": "Klipsy",
+    "url": "https://theklipsy.com/bluesky-scheduler",
+    "description": "Schedule Bluesky text, image and video posts up to 12 months ahead, or auto-post on a cadence, with likes and reposts tracked.",
+    "categories": [
+      "Scheduling"
+    ],
+    "faq": [
+      {
+        "question": "How does Klipsy connect to Bluesky?",
+        "answer": "You type your Bluesky handle and sign in on your own Bluesky server, so Klipsy never sees your password and needs no app password. Custom-domain handles and self-hosted servers work too."
+      },
+      {
+        "question": "What can Klipsy post to Bluesky?",
+        "answer": "Text, image and video posts (MP4 up to 300 MB), scheduled in a content calendar for any day up to 12 months ahead or published by an automation on a set cadence."
+      },
+      {
+        "question": "Which Bluesky analytics does Klipsy track?",
+        "answer": "Likes, replies, reposts and quotes for every post, read each hour from Bluesky’s public API."
+      },
+      {
+        "question": "Is Klipsy free?",
+        "answer": "Yes. The free plan connects one social account and allows one calendar post a day."
       }
     ]
   },
