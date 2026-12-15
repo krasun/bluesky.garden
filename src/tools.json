@@ -2025,6 +2025,29 @@
     ]
   },
   {
+    "name": "Veto",
+    "url": "https://ve2.app/",
+    "description": "A free web reader for public Bluesky feeds that can set aside posts for review when different people express similar opinions in different words.",
+    "categories": [
+      "Feeds",
+      "Discovery"
+    ],
+    "faq": [
+      {
+        "question": "Do I need a Bluesky account to use Veto?",
+        "answer": "No. You can read public Bluesky posts and browse custom feeds without signing in."
+      },
+      {
+        "question": "Can Veto recognize a similar opinion from another author?",
+        "answer": "Yes. When you veto a post, you can ask Veto to set aside posts that appear to take the same stance, even if the wording differs. You can review the matches and bring posts back."
+      },
+      {
+        "question": "Does a veto change what other people see?",
+        "answer": "No. It only changes your feed in Veto. It does not remove anyone’s posts from Bluesky."
+      }
+    ]
+  },
+  {
     "name": "overads",
     "url": "https://overads.io/social-media-scheduler/bluesky",
     "description": "Schedule Bluesky posts alongside six other networks from one queue, with an optional teammate approval before each post publishes.",
