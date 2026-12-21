@@ -2096,5 +2096,31 @@
         "answer": "Bluesky users, creators, community managers, and developers looking for ecosystem tools such as clients, schedulers, analytics tools and crossposting services."
       }
     ]
+  },
+  {
+    "name": "Save to TheNote.app",
+    "url": "https://thenote.app/bsky",
+    "description": "Save any Bluesky post to your notes by sending it to @save.thenote.app in chat: text, images, links, or the author's whole thread.",
+    "categories": [
+      "Discovery"
+    ],
+    "faq": [
+      {
+        "question": "What is Save to TheNote.app?",
+        "answer": "Save to TheNote.app is a Bluesky chat bot that turns posts into notes in TheNote, a note-taking app for the web, Mac, iPhone and Android."
+      },
+      {
+        "question": "How do I save a Bluesky post with it?",
+        "answer": "Tap Share under the post, choose \"Send via chat\" and pick @save.thenote.app. The bot marks your message and the post appears in the Inbox folder of your notes."
+      },
+      {
+        "question": "What gets saved?",
+        "answer": "The text, images and links of the post. If the post starts a thread, the author's posts from that thread are saved in one note."
+      },
+      {
+        "question": "Is Save to TheNote.app free?",
+        "answer": "Yes, it is free. You need a free TheNote account to read your notes, and you can sign in with Bluesky. No browser extension is required."
+      }
+    ]
   }
 ]
