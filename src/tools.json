@@ -2131,5 +2131,13 @@
       "Scheduling",
       "Developer"
     ]
+  },
+  {
+    "name": "Publedia",
+    "url": "https://publedia.com",
+    "description": "Plan and schedule Bluesky posts from one calendar, together with other networks. Publedia checks each network's rules before you schedule and shows the result per channel. Free plan available.",
+    "categories": [
+      "Scheduling"
+    ]
   }
 ]
