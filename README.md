@@ -2,6 +2,8 @@
 
 An open directory of Bluesky applications, tools, and resources.
 
+If you like the repository, consider starring it ⭐
+
 ## Submit your tool
 
 To submit your tool, please open a pull request with your changes to `src/tools.json`:
