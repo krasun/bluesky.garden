@@ -2,7 +2,7 @@
 
 An open directory of Bluesky applications, tools, and resources.
 
-If you like the repository, consider starring it ⭐
+If you like the repository, consider starring it 🙏
 
 ## Submit your tool
 
