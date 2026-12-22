@@ -2122,5 +2122,14 @@
         "answer": "Yes, it is free. You need a free TheNote account to read your notes, and you can sign in with Bluesky. No browser extension is required."
       }
     ]
+  },
+  {
+    "name": "Rizamo",
+    "url": "https://rizamo.com/channels/bluesky",
+    "description": "Schedule and publish Bluesky posts, read their numbers and answer comments, from a web app or from AI agents through an MCP server and REST API. Connects by OAuth, no app password. Free for 2 accounts.",
+    "categories": [
+      "Scheduling",
+      "Developer"
+    ]
   }
 ]
