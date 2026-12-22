@@ -23,4 +23,4 @@ jobs:
           GH_REPO: ${{ github.repository }}
           PR_NUMBER: ${{ github.event.pull_request.number }}
         run: |
-          gh pr comment "$PR_NUMBER" --body "Thanks for the pull request! If you like the repository, consider starring it ⭐"
+          gh pr comment "$PR_NUMBER" --body "Thanks for the pull request! If you like the repository, consider starring it 🙏"
