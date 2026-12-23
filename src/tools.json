@@ -1107,6 +1107,28 @@
     ]
   },
   {
+    "name": "Moot",
+    "url": "https://moot.fyi/extension",
+    "description": "Read Bluesky alongside Reddit and X in one chronological browser feed and choose which likes and replies to share on Moot.",
+    "categories": [
+      "Extensions"
+    ],
+    "faq": [
+      {
+        "question": "Does reading Bluesky send my timeline to Moot?",
+        "answer": "No. The extension keeps the feed, filters and read history in your browser."
+      },
+      {
+        "question": "What happens when I like a Bluesky reply?",
+        "answer": "If you enable sharing for likes on that account, Moot brings in the reply and the post it answers. You can pause sharing."
+      },
+      {
+        "question": "Which browsers can I use?",
+        "answer": "The desktop extension is available for Chrome, Edge and Firefox."
+      }
+    ]
+  },
+  {
     "name": "One Click Block",
     "url": "https://chromewebstore.google.com/detail/twitterxlinkedinbluesky-o/ibnghddpkdpbgcfcaajdhpnkfgbdadpp",
     "description": "A chrome extension that adds a block button to each post, to easily manage your feed.",
