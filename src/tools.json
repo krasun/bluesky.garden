@@ -2161,5 +2161,13 @@
     "categories": [
       "Scheduling"
     ]
+  },
+  {
+    "name": "PostCanoe",
+    "url": "https://postcanoe.com/",
+    "description": "Plan and schedule Bluesky posts in a weekly calendar with a free beta for one profile and 20 posts a month.",
+    "categories": [
+      "Scheduling"
+    ]
   }
 ]
