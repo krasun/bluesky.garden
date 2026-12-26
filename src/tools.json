@@ -2161,5 +2161,13 @@
     "categories": [
       "Scheduling"
     ]
+  },
+  {
+    "name": "Set to Send",
+    "url": "https://settosend.com",
+    "description": "Schedules Bluesky posts and threads, with a calendar, approvals, an API and an MCP server.",
+    "categories": [
+      "Scheduling"
+    ]
   }
 ]
