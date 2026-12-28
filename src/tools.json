@@ -1263,6 +1263,28 @@
     ]
   },
   {
+    "name": "PostRoute",
+    "url": "https://postroute.app/sandbox",
+    "description": "Check how links, mentions and hashtags will be marked up in a Bluesky draft before publishing it.",
+    "categories": [
+      "Developer"
+    ],
+    "faq": [
+      {
+        "question": "Does the sandbox publish to Bluesky?",
+        "answer": "No. It checks drafts in your browser without connecting a Bluesky account or sending a post."
+      },
+      {
+        "question": "Why do UTF-8 offsets matter?",
+        "answer": "Bluesky uses byte offsets to mark links and mentions. An emoji before a link can change its byte position even when it looks like a single character."
+      },
+      {
+        "question": "How can I try it?",
+        "answer": "Choose the Bluesky Facets preset, edit the draft and inspect the preflight result. The same validation is available through the PostRoute REST API and MCP server."
+      }
+    ]
+  },
+  {
     "name": "Postsweep",
     "url": "https://postsweep.com",
     "description": "Automatically deletes Bluesky posts by rules you set, such as age, low likes or profanity, on a recurring schedule.",
