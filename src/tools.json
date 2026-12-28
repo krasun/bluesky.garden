@@ -2208,5 +2208,13 @@
       "Analytics",
       "Moderation"
     ]
+  },
+  {
+    "name": "Overdrive Lab Agent",
+    "url": "https://overdrivelab.com/agents",
+    "description": "Draft, review, and schedule Bluesky posts for a connected brand account from a compatible AI app. The hosted plan costs $24.99 per brand per month after a seven-day trial that requires a card.",
+    "categories": [
+      "Scheduling"
+    ]
   }
 ]
