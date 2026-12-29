@@ -2216,5 +2216,31 @@
     "categories": [
       "Scheduling"
     ]
+  },
+  {
+    "name": "BulkPublish",
+    "url": "https://www.bulkpublish.com",
+    "description": "Social media management tool for scheduling and publishing Bluesky posts alongside 14 other networks.",
+    "categories": [
+      "Scheduling"
+    ],
+    "faq": [
+      {
+        "question": "What is BulkPublish?",
+        "answer": "BulkPublish is a social media management tool for drafting, scheduling and publishing posts across 15 networks, including Bluesky. It includes a content calendar, media library, bulk scheduling, inbox and analytics."
+      },
+      {
+        "question": "Does BulkPublish support Bluesky?",
+        "answer": "Yes. Bluesky is one of the 15 networks BulkPublish supports, so Bluesky posts can be scheduled and published together with posts for other connected networks."
+      },
+      {
+        "question": "Does BulkPublish have an API or MCP server?",
+        "answer": "Yes. BulkPublish has a REST API and a hosted MCP server (https://mcp.bulkpublish.com) that AI assistants can use to draft, schedule and publish posts. Both use a BulkPublish API key, and the MCP server also offers sign-in."
+      },
+      {
+        "question": "Is BulkPublish free?",
+        "answer": "BulkPublish has a free plan, and paid plans raise the limits."
+      }
+    ]
   }
 ]
